@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T00:37:34.571271+00:00",
+ "updated": "2026-11-29T08:45:24.215997+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
+   "image": "",
+   "date": "2026-11-29T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
    "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
@@ -59,14 +67,6 @@
    "source": "NASA"
   },
   {
-   "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-   "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-   "summary": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Sup",
-   "image": "",
-   "date": "2026-11-25T19:06:56+00:00",
-   "source": "NASA"
-  },
-  {
    "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
    "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
    "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday,",
@@ -75,9 +75,9 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+   "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
    "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-   "summary": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8",
+   "summary": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a four-hour window that ",
    "image": "",
    "date": "2026-11-28T14:05:09+00:00",
    "source": "Spaceflight Now"
@@ -203,6 +203,14 @@
    "source": "ISRO news"
   },
   {
+   "title": "Karnataka: Indian on Moon by 2040, says ISRO chief Dr V Narayanan - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzg1ZFMzaTFhZFlfeFhpcUM3RGhiajN0NGxpQXpXd090TXpOelVmblF2TlJ3c1Q3Nm1IaVFLeTV2dHpFMy1USG1aMDNxYm1YVl82Q2plTEhfaGpST3QwS1U0c29sSzRCSmV4VDNkZlNJZ2tsOUl2OEV3OEVSclBydVhRZERJT3hVNzdqV0dOellGRllIVHEwXzlGaC1lbjdFZ1JYYm5kejh4UmlNbGduekROeFAyVGEyOUdkLXBGaE5Eb0HSAdABQVVfeXFMTlZzeUp3bGN1ZF9aNXMwQ1dMLWRrc3FMRE9TbTdobUNTWXV0WWlJaWdQRnl0enJaLXI2MmFDTUdUb09yeEJVUEo0VjZBM2NHR3hVNW5vb0hGcm9wT1FIejVVeEpJODlFb0ZLU0w1ZE9Nc0tBLXpHN2ZiMXBJcUdCRDMzN1BwN1VqNHctTWxCaXRCd2xzdS1EUmV4aUREeG9COC1HZ2JVT2tqem56cjVoT2w0R2hZVktiZVNnZlh6bVpxb0FfOWlDWXdhYXB6Vzl6NQ?oc=5",
+   "summary": "Karnataka: Indian on Moon by 2040, says ISRO chief Dr V Narayanan The New Indian Express",
+   "image": "",
+   "date": "2026-11-29T01:27:59+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "ISRO Successfully Tests Gas Generator For High-Thrust LOX-Methane Engine - Deccan Chronicle",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVmtsbVEwRlEtckpzb1RHeGlRSlRhUExSdkp6OVRxbWlOcWZDVktXdEZ3LU52WllQUUhPU29kSVRFYl9LZC1MNGNNUXU4ZDZfUTNlTlN4RkNuY2ZTLWdIM1N1SzlySG1jdG5xMVAzd01xcm5TTEw5a2VFQ0FSSVA1WW1PUWpJZjRyLTVPXzdxWmVTQmVmWUxyd2kxbTBabmlYN21wOXJ4bE1NdmVjN3pZQnMwMEl1RDRjZmljaTlHU2xORnQ5dER0REVDYktxbXhOemthYU50ZzZ2d1HSAeABQVVfeXFMTzNCZy12cTMwbXN3TllyS2NERFBudUItcFFDY0JPbzEtNnV0QWtxU041WHMyQ0dSRkZlLWlkZ0w4Qm0wQkdfc1Y0VVpDVjhiUkZsbG9Oc191SHpuLXp0Y2lENHFRWlRyNlRtSC1PakVXSEs3S3RGcENuYl8xODZnQWVNUS02NmhwS0NyMUtUYzRpMkQySUUzblA4NU0yOWZzckZmQVNxQkN0ZWw5MXFib1c3S2otNTJBc2tRMGF4YzVxc21yZHlFQjhRQXgySDdNTk5HcVFmVDcxWWlPb0ROT1k?oc=5",
    "summary": "ISRO Successfully Tests Gas Generator For High-Thrust LOX-Methane Engine Deccan Chronicle",
@@ -227,14 +235,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "Human spaceflight mission on cards, says ISRO’s Govindaraju - Deccan Herald",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWWNWM0xmaFJnQnRrU2lHblBRSXdSSUNzaU1vNlNoa0dGcTRVeFdiYVlVdUZWdzJOUzMtYm8zbUwzUF9ReVkycTVYRmNfUE1PcWlGajByY3Z1cTQ0NU9ndUVGVVdwMlVZMjFIYnBsYXhNUU9LUjI5WVVhUW92ckoycFZHWGxsTmVoRGlwNzdsbW9RbmxrRzg1dy1WQ3FidkU5dG9JUHA4b0xuNmJ4V2lVTA?oc=5",
-   "summary": "Human spaceflight mission on cards, says ISRO’s Govindaraju Deccan Herald",
-   "image": "",
-   "date": "2026-11-25T17:13:29+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "ISRO successfully tests gas generator for high thrust LOX-Methane engine to power heavy lift launch vehicles - United News of India",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPazRJNTFkamRJX3FIbHZNUkpISzFoNjNEQ2IwOHU4WWpQWU5kSHVTQlQ2RTFFQUJIenJIaFg1MC13Z0lJWDhrR2t4TlQ5UjVHSFlEWWZIWU51Q0ZKMmJUVFkyUm5aTUFyZlNXYlFxd2Ixa2t0RGlNUGp1SllMRWllUi1zUkNZVmotb1hfX19lb1U2M3N3dTJPN295UEt0eVFET3pnVWNlVkQ4SWhiY2IydFdkZ1lUVHprcVYtYkhGcU1aejFubFJrcXFWbGZabm1XT0JPME53T05faXM?oc=5",
    "summary": "ISRO successfully tests gas generator for high thrust LOX-Methane engine to power heavy lift launch vehicles United News of India",
@@ -243,17 +243,17 @@
    "source": "ISRO news"
   },
   {
-   "title": "NVS-03 launched successfully; satellite placed in intended orbit | Highlights - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMVktUGpfejN5cXVRNHdLZDdibmUxZUF1Sl9iZEdHLU1XUHlZMHFoN2pWR01BcWE4bFJFLUo0ZTNhOVZsVUVTNm5OUldtQjM2U2FXMFhORWUzWUJnUkFsck5vWGhNZ0Z2NGJFci1PaUwwRnNpWEJmYk8wQ2NaRkJLenAwYUpoUy1XdHFyVExIY0VTZW54R0lIR001ZVpJXzJfMERtQnlRZHNfcmZ5TERFV2JBUlQtNm0xTTV3ZW1sMG1Mdjl5OTJyWS0wNmItY1lHSFVzeFBsblRxV1NkcW1HRWhTNnJHUdIB7AFBVV95cUxNRmRlZGMyMjZHVFNfaXcwOHhaWklKVVB4TWpmWFBySTBENUd4eXUzTTk2Y3libGFQdXVqRE1VNjFnalJMa0NYMWd3TzdWdzk1NmI3T0ZuZ005anJxUVRlY2gwTzBuTTRzTFVtSHhBVHBDMzFxMzFkZWlDS0ZWN2ZDZ1NGb2hzVEQydFVsNTZXUnJXVWlfVnlBNldnZnVsOXh2TXctaXg0Y2xXZTN0cW9XVW5DQzlyX1lTWldpRlJEc1hRUGxNYVBVZ0J4MGNTR3BGNVh5Q01ERW9MTnNxMTNNcUNUOTFUaTlVZUpqNw?oc=5",
-   "summary": "NVS-03 launched successfully; satellite placed in intended orbit | Highlights The Hindu",
+   "title": "ISRO Successfully Completes 200-Second Gas Generator Test For High-Thrust Methane Engine For Next Generation Launch Vehicle - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGZwRXdZYkM3b29iVFl0a25tNVNQVEZqZkhxTHpXbklRQUJMLUZfZGRwQ3lub3gxRFZPMDY1WTZqNFY3NWRJaTdMVVJPZ1dxUWhaWVEtZzJxaC1tVG9VQVhwb3hwTThTQmpOTFJkMHFpblFyMDlRUHJMNG9DN3g0Ym5kR1MwRjd1dzFhU1VrWXZ5N0VrSDFiY21RTTlGNkltRHp6T0RrTkJKLVRncktSdjNuT2FSbDB3aFVfaGZ6TXNOOVlmN0N3ZlJLOWc4d2dEclJiTlg1dE1qeWZRcjZwMEUzbDNLdEHSAfcBQVVfeXFMT016MmxHUzdWSE8tdVpNY3MwV1JBaGNBLVhXRF9mT2J4VEh1UzBZakptMmVhUUM1ck5EZXdvcW1RM0tEV1VObGhodVN0MUJoNkZ0eGt0QWRKcTd1MjFMZkpXSVlXNjhva0w2anhwVnR0aExhR2w0bmlTNEJia0xKWURsNzFOOXJvZ1ZTT3pOTUtRWUNadDREUVE5SzBZVExqUzQtUWhoUHFlV1l0M3BMYm9rdVFPQ0NkSmU2UnAxMldFRHkwdmFBUGR2NG9kYmk0WmJJcFRzVmFDZDU4bHlyZ2puel9aeXZLVXZXRUk4OExUNUxHRm5RZw?oc=5",
+   "summary": "ISRO Successfully Completes 200-Second Gas Generator Test For High-Thrust Methane Engine For Next Generation Launch Vehicle Swarajya",
    "image": "",
-   "date": "2026-10-30T07:00:00+00:00",
+   "date": "2026-11-29T06:47:46+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Once Called 'Naughty Boy', ISRO Rocket Launches Next-Gen Satellite. Watch - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY09aZVM3UjFhNGNWSTRueWw3WUM1blBnaEw5eWhGbEd5Qm5VQ3duYnVBbjVPYzZZRmI0LVNmZEhfNU1Nbll1dDJJbHZ5TWJoRi14VmdFTFM2NWFPalkxb2FNaEhNRWs1eWV3emRWaERXcGM0S2R0LVVtNks5LTItWHZudU02NTE5WWdvQkhDZlB6TDBZVVpLRzB4WnpJWXZSR0FQN29mcUJtUHNCMmZUVC1oMUVmcm_SAb8BQVVfeXFMUEl2WnFZWHlwaVFBSWZ4dW5BZzZodmZSUDVoSk5FUjR3NFpmYWxwWmVlOTlReElseGE3X3lKU1lLNmstVFd5Uklubjgxb1dGTlNuaThPTHY1Y2tnNUxmdGRxVS0tbVVLVV85VWFiNlV5ZTV2MVh5Nzg1WFhXQ3BUWnFQV0xxTTR5N20wS01HM2tnSzl2RWxCVmQ3Zk50akptbmxuSk9iQW1oMXlHb1loNjdDNlJGWlBwbGUwZVpqczA?oc=5",
-   "summary": "Once Called 'Naughty Boy', ISRO Rocket Launches Next-Gen Satellite. Watch NDTV",
+   "title": "NVS-03 launched successfully; satellite placed in intended orbit | Highlights - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMVktUGpfejN5cXVRNHdLZDdibmUxZUF1Sl9iZEdHLU1XUHlZMHFoN2pWR01BcWE4bFJFLUo0ZTNhOVZsVUVTNm5OUldtQjM2U2FXMFhORWUzWUJnUkFsck5vWGhNZ0Z2NGJFci1PaUwwRnNpWEJmYk8wQ2NaRkJLenAwYUpoUy1XdHFyVExIY0VTZW54R0lIR001ZVpJXzJfMERtQnlRZHNfcmZ5TERFV2JBUlQtNm0xTTV3ZW1sMG1Mdjl5OTJyWS0wNmItY1lHSFVzeFBsblRxV1NkcW1HRWhTNnJHUdIB7AFBVV95cUxNRmRlZGMyMjZHVFNfaXcwOHhaWklKVVB4TWpmWFBySTBENUd4eXUzTTk2Y3libGFQdXVqRE1VNjFnalJMa0NYMWd3TzdWdzk1NmI3T0ZuZ005anJxUVRlY2gwTzBuTTRzTFVtSHhBVHBDMzFxMzFkZWlDS0ZWN2ZDZ1NGb2hzVEQydFVsNTZXUnJXVWlfVnlBNldnZnVsOXh2TXctaXg0Y2xXZTN0cW9XVW5DQzlyX1lTWldpRlJEc1hRUGxNYVBVZ0J4MGNTR3BGNVh5Q01ERW9MTnNxMTNNcUNUOTFUaTlVZUpqNw?oc=5",
+   "summary": "NVS-03 launched successfully; satellite placed in intended orbit | Highlights The Hindu",
    "image": "",
    "date": "2026-10-30T07:00:00+00:00",
    "source": "ISRO news"
@@ -359,7 +359,7 @@
    "link": "https://timesofindia.indiatimes.com/science/a-million-satellites-in-space-spacexs-starmind-plan-sparks-fear-over-earths-future/articleshow/136241042.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136241349,imgsize-50258.cms",
-   "date": "2026-11-29T00:37:34.520048+00:00",
+   "date": "2026-11-29T08:45:24.108110+00:00",
    "source": "Times of India (Science)"
   },
   {
