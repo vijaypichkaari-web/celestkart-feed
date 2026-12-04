@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-03T13:22:56.870789+00:00",
+ "updated": "2026-12-04T08:36:11.125451+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+   "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
+   "image": "",
+   "date": "2026-12-04T05:05:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Major Storm Soaks Southern California",
+   "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+   "image": "",
+   "date": "2026-12-04T05:01:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+   "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+   "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years.",
+   "image": "",
+   "date": "2026-12-03T21:14:28+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+   "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+   "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+   "image": "",
+   "date": "2026-12-03T19:27:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of ",
+   "image": "",
+   "date": "2026-12-03T18:00:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "I Am Artemis: Patricia Ortiz",
+   "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmos",
+   "image": "",
+   "date": "2026-12-03T17:00:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Astronaut Installs IROSA",
+   "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+   "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, i",
+   "image": "",
+   "date": "2026-12-03T15:40:36+00:00",
+   "source": "NASA"
+  },
   {
    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
@@ -11,60 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-   "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully",
+   "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+   "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
    "image": "",
-   "date": "2026-12-03T07:12:31+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-   "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photo",
-   "image": "",
-   "date": "2026-12-03T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "America’s First Homestead Claim",
-   "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-   "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-   "image": "",
-   "date": "2026-12-03T05:01:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-   "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-   "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space",
-   "image": "",
-   "date": "2026-12-02T20:22:56+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Approach Above Africa",
-   "link": "https://www.nasa.gov/image-article/approach-above-africa/",
-   "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock h",
-   "image": "https://www.youtube.com/embed/nCJQZHBkSsU",
-   "date": "2026-12-02T18:18:09+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-   "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-   "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), inc",
-   "image": "https://www.youtube.com/embed/gF7_0QqJLl0",
-   "date": "2026-12-02T17:55:37+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-   "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-   "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 ",
-   "image": "",
-   "date": "2026-12-02T17:04:56+00:00",
-   "source": "NASA"
+   "date": "2026-12-04T01:38:38+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
@@ -123,12 +131,60 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles",
-   "link": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
-   "summary": "NASA announced the purchase of multiple modes of transportation to the Moon’s surface and cis-lunar space to help establish an understanding of what’s needed to execute on their Moon Base program agenda.",
-   "image": "",
-   "date": "2026-11-23T21:49:16+00:00",
-   "source": "Spaceflight Now"
+   "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+   "link": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+   "summary": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
+   "image": "https://cdn.mos.cms.futurecdn.net/cXVsahUUdCBqmGMcaBhT85-1920-80.jpg",
+   "date": "2026-12-03T22:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
+   "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/kMWP9JCc8ge4Y4sB9h43gL-1920-80.jpg",
+   "date": "2026-12-03T20:54:01+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+   "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
+   "image": "https://cdn.mos.cms.futurecdn.net/qmrgKGTC5Hh2bdgtm9KqbF-1920-80.jpg",
+   "date": "2026-12-03T20:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
+   "summary": "\"The fate of the universe rests upon you and your team. Five champions to guard against evil.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/qqXpp2HHEaR83h7PUdjNwe-1920-80.jpg",
+   "date": "2026-12-03T19:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Winter stars seem brighter — but not for the reason you might think",
+   "link": "https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think",
+   "summary": "The winter sky has a reputation for sparkling stars, but does it deserve it?",
+   "image": "https://cdn.mos.cms.futurecdn.net/yBYXxu3D94EanGtUEUuRub-1920-80.jpg",
+   "date": "2026-12-03T17:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Watch the 'PC Gaming Show: Most Wanted' tonight for space and sci-fi game announcements, trailers, & more",
+   "link": "https://www.space.com/entertainment/space-games/watch-the-pc-gaming-show-most-wanted-tonight-for-space-and-sci-fi-game-announcements-trailers-and-more",
+   "summary": "Check out the PC Gaming Show: Most Wanted stream and see the sci-fi and space games you'll be playing in the near future!",
+   "image": "https://cdn.mos.cms.futurecdn.net/bsTnAxrhm7pR7YfAeBDAXo-1920-80.jpg",
+   "date": "2026-12-03T16:51:43+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
+   "link": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026",
+   "summary": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
+   "image": "https://cdn.mos.cms.futurecdn.net/N23nDJ8akSKqWQhhfiGpnR-1920-80.png",
+   "date": "2026-12-03T15:00:00+00:00",
+   "source": "Space.com"
   },
   {
    "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
@@ -139,60 +195,52 @@
    "source": "Space.com"
   },
   {
-   "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
-   "summary": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
-   "image": "https://cdn.mos.cms.futurecdn.net/mpE5cwMqvVwJZ3ypRokwSd-1920-80.jpg",
-   "date": "2026-12-03T11:00:00+00:00",
-   "source": "Space.com"
+   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSW93MVpiamlmWS1qay00U0lnT09XS1N5UVQtUDVLakRRZEhxdUlfWTR2bHI1U2EtWEVQYUFwak5GTGd3VTBBN0NoOGNNQXJqZmNOU2ZOS0JOOGxScWNPandUUjJnNE9KSVc2S0RqdFRtalRNczVuWkJJcW0yVXlaZ0RZN2lmbDNid0ZNNDJxMGFaNDAwcVZIektwX01DLUg0QlRmREZWRHBkWlZIdy1ucnJ5U2ZUek5WSVdiWElSWFdYNDZZOU0zTDc0Z3hHeE9yZFRMS2taLUJsaXh1R3BtWHREMGVzZUnSAe4BQVVfeXFMTTFSQ1hIV0dVVGxFbEsyaWRtc2lFeWtkR1RHSTdwTFN2d2lDNVRpcGl1OXR4c1FZNnZZOGl3S0RvcGpLVEZJbklLbDN5NXFnbGl4cXJEYlZ6Ui1aX1lZMzY1YzhWVFFBbGxKVnBoMTNwRm5YODloSTNfcHJOV2JQWGwxMDZncGZDQVFYNzlOYTh4eTdueVNxMkwxSllNQ0VWcm1wME16QUZMMUZzLUVqc3phR3lwTEgtVHY1UE1hWU5NamxUbm1IaS1fX012ZzVaUVBDS3dyY3AxTjVqaURFTjQ5VXp5ZUVpN1U2Szd5Zw?oc=5",
+   "summary": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted The Hindu",
+   "image": "",
+   "date": "2026-12-04T07:13:07+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
-   "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
-   "image": "https://cdn.mos.cms.futurecdn.net/otUtVdxhPBR3eb8zXCuGQG-1920-80.jpg",
-   "date": "2026-12-02T21:00:00+00:00",
-   "source": "Space.com"
+   "title": "Isro says NavIC positioning services restored as NVS-03 goes operational - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1N5Z2F6ZGYya1NyZ2lkTzJyS3BucWdveC1NTFJ2WHAzX2tDMzA2ZFlwWWpEVm4wMnNfZnRwSHRkem9UN2xXd2xnTEZfcVlXaUlPRGk5QVc3MjdUQnZSR0cyN3QyV1BwTHRndVNKdzR3aUtpVUJ2ZF9fa2pYM255V1J3eFladTZyT3RRTDJlZkVIYm56cW1sdlJTQXgtanRLXzZtbUZuWWtqSzNDajVSYWtOa2s4T0xPUkh3Nm14SzhCUdIBxwFBVV95cUxNVk4ta2hwWVFiTWs0SHJMRkYxQVAzU1dTSjNHN05MUGpnNzlReFQtRE1JY3ItOWkzV0VZVS1UQjUyUGdYdi1CVWlacmdvbHNZcTM2bDBxeWlIcWlkQlNTeDBjeWw2LWFHSHFIdmdzOTA5NklYeDZoY2pidktIekFCWEprVHZrV1JUYkZ3ZVJLY2ozWmpGTUxFQzhhbnBCRl9KSTlGaHlIODBrNWs5Y0VtMWgyMnJmSksxWjByZlFLeWp1emRFbTRr?oc=5",
+   "summary": "Isro says NavIC positioning services restored as NVS-03 goes operational Business Standard",
+   "image": "",
+   "date": "2026-12-04T05:45:10+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "Dark energy may emerge from the same force that holds the universe together",
-   "link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
-   "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
-   "image": "https://cdn.mos.cms.futurecdn.net/vnwnPXcpTnS5362A97RS37-1920-80.png",
-   "date": "2026-12-02T20:00:00+00:00",
-   "source": "Space.com"
+   "title": "India’s 'Desi GPS’ NavIC Back In Action As ISRO’s NVS-03 Navigation Satellite Becomes Operational - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFpqUFJwN0c3d3Y1SU5RQlhvSUhiTllMQXN3OGlkZ2otbjlTbFF3RWs2Z09nZlhBU1c1dWVlZEcwSjBRbllhcEVXZ0dWV05PY2VKY3ZFRTZFeVlFZlp0MGZCLUhvZ0x2SFV0aXAxaDZkZkdLU1VlbkVKQVRYSHh1a1U4TUdLbjE4ejdVY3FmSy1QcGZ3N1JwSGwyb2dVLWlvc3N3ZnBsTXJ3aXIxb0RSanEyaWtTUHdEd1ZBS3A1Z9IBzwFBVV95cUxNdl9CYzVuVFlVZmhQLU1IWWNoSFdXa2d3ZmFkM1otaTFUYkR2MTBBeGtkTmtOMkQzM0hKMEJ0cXhEU21DRjAwaFlhTTA0M3Y2SmhFV3ZGMFd0TTN5cklUQVBfWHRxMG5TbGNNTzlyNGlNRVJFTy1za2VaVEc1UEJyZDM2cW05YWNZUGxyTEFfZEQteUZyREZZNUQ3TFpzQ204R1B6aFNscnVyc2tBcHE4Y08xd3FUWnN2ZkhocVN2eENTR3VweGdVWDZfTVplM2c?oc=5",
+   "summary": "India’s 'Desi GPS’ NavIC Back In Action As ISRO’s NVS-03 Navigation Satellite Becomes Operational Swarajya",
+   "image": "",
+   "date": "2026-12-04T06:05:08+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
-   "summary": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
-   "image": "https://cdn.mos.cms.futurecdn.net/w3ueYUKeSQPmCQikZqNHad-1920-80.jpg",
-   "date": "2026-12-02T19:25:07+00:00",
-   "source": "Space.com"
+   "title": "Isro's NavIC navigation system operational again, desi GPS begins services - India Today",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0dEMWhKNDdtbGhqTTd5a1RqYnowYnNqWnlRVGZNTzhVV0UyZG1DLUZsQWVRbGZ4aEhkbXF3RXRDWXpoWjhrbGc1Y0ZXNllaWWtUbFFTa1h2NzBZMGR3NHJkVldDb1diYUF6TmQxcFY0SG5sRE0xbHJjLW9yZW9tUl9lNzc0ZlFZcmgyZlhnbzk2NlQ5RHhaTHpKRG94YkNucWNYNlYyY2lNZzl0VzFiNHFLVFF5VWZCRDJ6cGNUMnBGZHhla0djdFFOONIB0AFBVV95cUxNQ29COGZwbi1UVWhfZnphRXFYTHRmNkhtbGNqdk5EbXZqMTd6RmFOLTlyT2JubVJjRXVBdW83MkpHd2xNLXN5b19qWGVyRW4zeXdTWGw4SXVNOWNGcHl4dllTdjBybWpTRUVpMTk1YlFaM1BQd0VZUklKOUU1ZFpuUDJfYklQR1V0bU85am5YRElmU0laRklWUU5NWGpxemRxTER0YTRxVy01emJIdTM3VmtnbkM1VzlzQ1dPWEloUE5WTWtlYUFjY182M09hWG9G?oc=5",
+   "summary": "Isro's NavIC navigation system operational again, desi GPS begins services India Today",
+   "image": "",
+   "date": "2026-12-04T05:40:57+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
-   "link": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
-   "summary": "Compressed wood could one day replace aluminum in satellites, reducing the amount of toxic reentry pollution.",
-   "image": "https://cdn.mos.cms.futurecdn.net/5GNbbETbrYEH27HVz5eTW4-1920-80.jpg",
-   "date": "2026-12-02T18:00:00+00:00",
-   "source": "Space.com"
+   "title": "Jitendra Singh praises ISRO's NVS-03 achievement - The Assam Tribune",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkQ3T3lJUXZSbnp4c1U5b0J2dWFPMDNqVm5kZ2tTY1ZqeXdqNmpxczZ0aGVaTXZHV0x2NlhTcmNzbDhZRXEyci1LQkJUbjJBR2R3SXM5QWJINWo0TXZtbkJUN2t0VlYyUmtpMGZ0eWF3aUtjQ1h0SHdOVVBiaS1ZQjNwUmJHLU55VE5KQXAxV1h6SksybWRBbNIBngFBVV95cUxPQnVEaEFJNDBybGhzNFpjcnktNmNObFdzNVJ4a3Z5ZDlsUEVrWjNrQlRwcXUyTHZwa3JPOUd0YWdiWllzd05jcjh5azhFaExuckFVLXFxMGRCcjdEUWgwSDR2OC1lVmZqdldZMk1rZFlpTFVETngwd1IzNGw4QktpcDdPSWVOS0xNc1lveFR6N3AyZDd2aVdrVnpXRHQtUQ?oc=5",
+   "summary": "Jitendra Singh praises ISRO's NVS-03 achievement The Assam Tribune",
+   "image": "",
+   "date": "2026-12-04T08:14:47+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
-   "link": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-   "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
-   "image": "https://cdn.mos.cms.futurecdn.net/P5Q63ZcGDnAP9SkGtm8ek5-1920-80.png",
-   "date": "2026-12-02T16:14:31+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Kids find alien Earths through art | Space photo of the day for Dec. 2, 2026",
-   "link": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026",
-   "summary": "Using the power of art, kids used their creativity to imagine other worlds out in the cosmos.",
-   "image": "https://cdn.mos.cms.futurecdn.net/9d6ExQREomDP5i6j4spPfR-1920-80.png",
-   "date": "2026-12-02T15:00:00+00:00",
-   "source": "Space.com"
+   "title": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkp5RWZER2hrUGdEeTVrRHZTX3hvY0dmT01BRnRDRzBHWFA4TzlsRm5nTk1UTVNxNnk2amluVDhwWjhWQ3ZSZkc1LUpGYjJlSmdxWDNUTlc0d0lUR2hRTlJQcEdQMEQycjJyUHE4LXFuekJUcENVUVYyajlzNFRkdHFaWTU3bFAzUTBRUHN3MVVkd2JSRDlER2dWdUlPYXNYV2hlaUE4S0VSeXl2eVd6ZmVicjlrN21nWF85R3lJdUFpWGRZam1NWURxaFJrdw?oc=5",
+   "summary": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite News On AIR",
+   "image": "",
+   "date": "2026-12-04T04:58:53+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "Uttar Pradesh steps up use of ISRO-based mapping, farm machinery to support sugarcane farmers - ChiniMandi",
@@ -200,46 +248,6 @@
    "summary": "Uttar Pradesh steps up use of ISRO-based mapping, farm machinery to support sugarcane farmers ChiniMandi",
    "image": "",
    "date": "2026-12-03T04:50:09+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "NVS-03 launched successfully; satellite placed in intended orbit | Highlights - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMVktUGpfejN5cXVRNHdLZDdibmUxZUF1Sl9iZEdHLU1XUHlZMHFoN2pWR01BcWE4bFJFLUo0ZTNhOVZsVUVTNm5OUldtQjM2U2FXMFhORWUzWUJnUkFsck5vWGhNZ0Z2NGJFci1PaUwwRnNpWEJmYk8wQ2NaRkJLenAwYUpoUy1XdHFyVExIY0VTZW54R0lIR001ZVpJXzJfMERtQnlRZHNfcmZ5TERFV2JBUlQtNm0xTTV3ZW1sMG1Mdjl5OTJyWS0wNmItY1lHSFVzeFBsblRxV1NkcW1HRWhTNnJHUdIB7AFBVV95cUxNRmRlZGMyMjZHVFNfaXcwOHhaWklKVVB4TWpmWFBySTBENUd4eXUzTTk2Y3libGFQdXVqRE1VNjFnalJMa0NYMWd3TzdWdzk1NmI3T0ZuZ005anJxUVRlY2gwTzBuTTRzTFVtSHhBVHBDMzFxMzFkZWlDS0ZWN2ZDZ1NGb2hzVEQydFVsNTZXUnJXVWlfVnlBNldnZnVsOXh2TXctaXg0Y2xXZTN0cW9XVW5DQzlyX1lTWldpRlJEc1hRUGxNYVBVZ0J4MGNTR3BGNVh5Q01ERW9MTnNxMTNNcUNUOTFUaTlVZUpqNw?oc=5",
-   "summary": "NVS-03 launched successfully; satellite placed in intended orbit | Highlights The Hindu",
-   "image": "",
-   "date": "2026-10-30T07:00:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzRRWmVsSkZsYXUwM1JNY3A3Q3ZkclA4YXBZN1pEN0Y1UHBEdFh6eDRhYkFKSEFHUUlWbkFzNldiTVhoRUtpVGdFWDhvbHdoZnM2SFFRUkhQNURvcjZBRmJ3M2xTU25DS0ZSeDdsYXpOQ2tra3lndUYwUDBTZm9HVEYtRTNoZURpcENKaXdId3VOaVVyaGlDTnpZZHVoMlZsaEV2VXBJU1VDVDl6TGhvbVNHMTF0VWotbzN1bWRQcVhyQ3FlM2U3OWVSaUJkanhhYlRWVlZ5ZXFfYWtWTnAwYmZTV2Q0QlZ1Ty1oVjV30gHzAUFVX3lxTE5tU2pMRXdHTVpZdFBGY0kwLUw3dWZkV1pkRjVrc3VBU3poNUNMcDFqUkpsTE9BQWZZbV8xZDA0VENpeEtsV2Ewa0NHTjUtQjBuUFBQdnItQ283LTV1Z0JtVzJRT09OekxMV3VPUGhzTjQ1MUxBN0dYQmlJUWpwc3BLLUVER0Q2RE1zMUhSaFRaU3pvRzdqenpXaV9ESkpnT0NZbmRHMkwwYkNUTnFORHBLdTRpWGNCbG4wUGROeXA3RnJXcWdnT1Bhd1UxRmp4QlJaWVBUT1Z6M2x2cGtZbTR1OFBUcUdHYUhKM1hDSXFZcURsaw?oc=5",
-   "summary": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth India Today",
-   "image": "",
-   "date": "2026-12-03T05:40:32+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Bengaluru South Corporation to take over civic amenity site in ISRO Layout - Deccan Herald",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWEEySzl6Rk9lT0Z6WGlDTmFMZkM4eS1jd2dnTElSeW1FSWxHNVBuZUhhUmg1QUNVanVJQmtfMExNdGRTVlVKOUNnMTBjd2tsdi1sc3M4WlVfLTZGd3RveXd1QXNkZU9qeEhLQ2E3Vmo1UUpWeG1KOUJjLUpPeVc5eDlkaUJyN3RIdXY3RUNidFZiNE12WG5IY0xUelJHTWszSUJWMmF5ZmRncndCNEVVek14X1Q3Zy1zX0tZOEtRUmJhMkJCZkdjTGhQR3dHWUdxZFJF?oc=5",
-   "summary": "Bengaluru South Corporation to take over civic amenity site in ISRO Layout Deccan Herald",
-   "image": "",
-   "date": "2026-12-01T20:10:05+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "MyGov Organizes Exclusive ISRO Visit for National Space Day Winners - Asianet Newsable",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObVh6U29Za2s3cXpSdkhqNXZrekF5WWJWVFlscW1rMUxNQ3pKTHJLOHBOVzN6M1AwT05SRDFjSmJGcjBON1kwTURwUC1RRUhtcmpyN1l0TVNweWpEVUNTaExKQkJ5MXNnQnN5OTE0MU5MeG1nU0thUm1faU82M3hKWGdrZ0RvODc0RDRyVndRcEVnX0FxWVpQamw5ZGQ4cFc1cTJkV19KTEdlRGlnRHpielZVNi0wWTYyaUVKSTQxdkVmakV6NE9GRNIBzgFBVV95cUxNeV9hY0tsRHRscGFMRUlyUWw4XzFSQ1JualRCeHJLU21VdmktUl9PRllteUc0TjZtWGJQV2JfaGhybE15MVB3Q29mbU15NnB5T0J5dmJWMzBfTVFESkhHd0JsS25vMkZ1UW1qZl8xLTJ5T2M5WFlWRjEwcVFkOHZjYlJWWjlfN0wwcmllcXlQQW14bllwVTJkcDdzWG9VZzRnUHNqR1kzNE51STFkZzZMRldELW9nRUQ2TlNDZXVIR3o1UV9fN0E3c2R5U1I0dw?oc=5",
-   "summary": "MyGov Organizes Exclusive ISRO Visit for National Space Day Winners Asianet Newsable",
-   "image": "",
-   "date": "2026-12-02T15:30:08+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Mission Antariksh: ISRO plans roughly 60% smaller underwater module - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMHJQbUt3UTh4QVE3Mi1zMWd2TVZrbUxiald4UGw3WEg1N1o2Q3dpT2dQMGdLbkxTcWNtVVRUakxMQXdKMDVHeHdzZXZMUzF6Szd2ak40Z05jTGpnNHRnWXY4elhFamxCS3otYjl4clhGelpwWWk5eEJGV2wxMXdNeUVNSU9OM0JpWmozRS1YbXZYcnh0dXBEMEtCNmpQY0FyMk52djdWUHFwRTdiVU9DcEZR?oc=5",
-   "summary": "Mission Antariksh: ISRO plans roughly 60% smaller underwater module NewsBytes",
-   "image": "",
-   "date": "2026-12-03T05:58:37+00:00",
    "source": "ISRO news"
   },
   {
@@ -251,12 +259,12 @@
    "source": "ISRO news"
   },
   {
-   "title": "Ex-ISRO scientist builds a keyboard for 10 Indian languages after years of research - India Today",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ25NQndVZUNabjd4ZHFEVmhUbFlmY0R4bEhRaU0zXzUyM0xlelFDQ0Q0X1dBVjlIUVZxaVFud2RTMEp2SDU4QkNiTlQ3MDZsRk9UYktaYjVpR09idVJRNnlDWHBIekM2RVItbEloRlRlUk41cUFGdWZINUNVOEpUdXFfR3F2WWVvWHRWeDhTZ0dDcUpwX2MySlRyQ244bHljaVJadUZqV1NOUlcyTHltVGQ1eW1GLXQ0b0I5V0pkVlVxd3Qzb09yV2paMmx2cnfSAdQBQVVfeXFMTjBTenBNVmkxZk1DOFoxaG1MeENDc2xoUVo4aE1Sb09ZVXJNeVUzc2xMQ3BtVEhSNmkxUzlFWGN6Slh4OG8tLTBlMGNXVlkzLTBOclJOcXNiamRfWjhBRjEtT3RqRWpyc1BjR09MakprdElaQ3pVNUZLOEFOaF8yWkJHeGZHMXBmQkFSRWdpSUFrQU5qUUVQNTd6Vk5IQXN2VHc1S0xLLWdSZm9NblJLaEl5YXlKNEJOVURORjNBNjVpNGV5N0taWUQ0Sk1YRVlTa1BFX2Y?oc=5",
-   "summary": "Ex-ISRO scientist builds a keyboard for 10 Indian languages after years of research India Today",
-   "image": "",
-   "date": "2026-12-01T12:29:54+00:00",
-   "source": "ISRO news"
+   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+   "link": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+   "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
+   "image": "https://th-i.thgim.com/public/incoming/yt9kmy/article71776199.ece/alternates/LANDSCAPE_1200/20261031070L.jpg",
+   "date": "2026-12-04T07:41:06+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "China tested new space weapon in orbit in October: report",
@@ -315,12 +323,12 @@
    "source": "The Hindu (Science)"
   },
   {
-   "title": "China launches crewed spaceship carrying first Pakistani astronaut to its space station",
-   "link": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-as-first-foreign-astronaut/article71740891.ece",
-   "summary": "Using a Long March-2F rocket, the spacecraft took ‌off at 8:18 a.m. (0018 GMT) ‌from ⁠the Jiuquan Satellite Launch Centre ⁠in northwest China",
-   "image": "https://th-i.thgim.com/public/incoming/8pqbj7/article71740892.ece/alternates/LANDSCAPE_1200/China_Space_1_23_.jpg",
-   "date": "2026-11-25T06:11:02+00:00",
-   "source": "The Hindu (Science)"
+   "title": "JSW Motors enters auto market with ₹40.99-lakh Combat SUV, targets 10 lakh sales by 2030",
+   "link": "https://www.thehindu.com/business/Industry/jsw-motors-enters-auto-market-with-4099-lakh-combat-suv-targets-10-lakh-sales-by-2030/article71774364.ece",
+   "summary": "It aims to launch one new model every quarter, taking its portfolio to four vehicles in 2027.",
+   "image": "https://th-i.thgim.com/public/business/j7sjju/article71774385.ece/alternates/LANDSCAPE_1200/jsw.jpg",
+   "date": "2026-12-03T17:05:06+00:00",
+   "source": "The Hindu (Industry)"
   },
   {
    "title": "Axis Bank targets 1,200 deep-tech startups in three years",
@@ -363,12 +371,28 @@
    "source": "The Hindu (Industry)"
   },
   {
-   "title": "NASA scientists grew strawberries, cucumbers and melons in chambers mimicking life on the International Space Station, with CO2 at seven times Earth's levels, and only the cucumbers coped with the stress",
-   "link": "https://timesofindia.indiatimes.com/science/discovery/nasas-groundbreaking-research-cucumbers-thrive-as-space-crops-while-strawberries-and-melons-struggle-in-high-co2-conditions/articleshow/136329078.cms",
-   "summary": "NASA is investigating the potential of growing cucumbers and melons in space for long-duration missions. Researchers recreated space conditions to test how these crops respond to environmental stress. While cucumbers pro",
-   "image": "https://static.toiimg.com/photo/msid-136329078,imgsize-133566.cms",
-   "date": "2026-12-03T13:22:56.779942+00:00",
+   "title": "A small object about 2 metres wide has been circling Earth as a temporary mini-moon since April, giving the first real evidence of an orbit predicted in 1878, and it is due to leave for good on December 7",
+   "link": "https://timesofindia.indiatimes.com/science/space/a-small-object-about-2-metres-wide-has-been-circling-earth-as-a-temporary-mini-moon-since-april-giving-the-first-real-evidence-of-an-orbit-predicted-in-1878-and-it-is-due-to-leave-for-good-on-december-7/articleshow/136370581.cms",
+   "summary": "Astronomers have made an exciting discovery, observing a small asteroid named 2026 QQ8 that has been temporarily captured by Earth's gravitational pull. This asteroid has been in orbit for around 225 days, outlasting pre",
+   "image": "https://static.toiimg.com/photo/msid-136370581,imgsize-283264.cms",
+   "date": "2026-12-04T08:36:10.925559+00:00",
    "source": "Times of India (Science)"
+  },
+  {
+   "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+   "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+   "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Ci",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&amp;ssl=1",
+   "date": "2026-12-03T18:19:00+00:00",
+   "source": "SpaceNews"
+  },
+  {
+   "title": "The threats to space and the space industry in 2027",
+   "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+   "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the spac",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&amp;ssl=1",
+   "date": "2026-12-03T16:44:38+00:00",
+   "source": "SpaceNews"
   },
   {
    "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
@@ -416,22 +440,6 @@
    "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfull",
    "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&amp;ssl=1",
    "date": "2026-11-30T14:00:00+00:00",
-   "source": "SpaceNews"
-  },
-  {
-   "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-   "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-   "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The ",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/novaspace-square.png?fit=1021%2C1024&amp;ssl=1",
-   "date": "2026-11-27T15:35:22+00:00",
-   "source": "SpaceNews"
-  },
-  {
-   "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-   "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-   "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/space-minds-podcast-space-comm-marhsall-2000-1500.jpg?fit=1024%2C768&amp;ssl=1",
-   "date": "2026-11-26T17:53:00+00:00",
    "source": "SpaceNews"
   }
  ]
