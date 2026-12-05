@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-05T09:01:35.791768+00:00",
- "errors": [
-  "ISRO news: HTTP Error 429: Too Many Requests"
- ],
+ "updated": "2026-12-05T17:58:12.279203+00:00",
+ "errors": [],
  "items": [
   {
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -133,6 +131,30 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+   "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+   "image": "https://cdn.mos.cms.futurecdn.net/hKcVb3g4zwyUkFRWXnz8ZL-1920-80.jpg",
+   "date": "2026-12-05T15:50:33+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Where do fast radio bursts come from?",
+   "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+   "summary": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
+   "image": "https://cdn.mos.cms.futurecdn.net/BH47LZtAviugYSfdh6qvd3-1920-80.jpg",
+   "date": "2026-12-05T15:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
+   "link": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+   "summary": "The haze that conceals many exoplanet surfaces could also offer important clues — and may even contribute — to their habitability, a new study reports.",
+   "image": "https://cdn.mos.cms.futurecdn.net/BLFHpM3BRmb3FWrmK2CuPi-1920-80.jpg",
+   "date": "2026-12-05T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
    "link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
    "summary": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
@@ -173,28 +195,68 @@
    "source": "Space.com"
   },
   {
-   "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
-   "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
-   "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
-   "image": "https://cdn.mos.cms.futurecdn.net/DzbjAMWzqP8Q7N2QaR497W-1920-80.jpg",
-   "date": "2026-12-04T15:23:43+00:00",
-   "source": "Space.com"
+   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSW93MVpiamlmWS1qay00U0lnT09XS1N5UVQtUDVLakRRZEhxdUlfWTR2bHI1U2EtWEVQYUFwak5GTGd3VTBBN0NoOGNNQXJqZmNOU2ZOS0JOOGxScWNPandUUjJnNE9KSVc2S0RqdFRtalRNczVuWkJJcW0yVXlaZ0RZN2lmbDNid0ZNNDJxMGFaNDAwcVZIektwX01DLUg0QlRmREZWRHBkWlZIdy1ucnJ5U2ZUek5WSVdiWElSWFdYNDZZOU0zTDc0Z3hHeE9yZFRMS2taLUJsaXh1R3BtWHREMGVzZUnSAe4BQVVfeXFMTTFSQ1hIV0dVVGxFbEsyaWRtc2lFeWtkR1RHSTdwTFN2d2lDNVRpcGl1OXR4c1FZNnZZOGl3S0RvcGpLVEZJbklLbDN5NXFnbGl4cXJEYlZ6Ui1aX1lZMzY1YzhWVFFBbGxKVnBoMTNwRm5YODloSTNfcHJOV2JQWGwxMDZncGZDQVFYNzlOYTh4eTdueVNxMkwxSllNQ0VWcm1wME16QUZMMUZzLUVqc3phR3lwTEgtVHY1UE1hWU5NamxUbm1IaS1fX012ZzVaUVBDS3dyY3AxTjVqaURFTjQ5VXp5ZUVpN1U2Szd5Zw?oc=5",
+   "summary": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted The Hindu",
+   "image": "",
+   "date": "2026-12-04T07:13:07+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
-   "link": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
-   "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
-   "image": "https://cdn.mos.cms.futurecdn.net/7zifCvqonMag6rRn5agmXo-1920-80.png",
-   "date": "2026-12-04T14:00:00+00:00",
-   "source": "Space.com"
+   "title": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkp5RWZER2hrUGdEeTVrRHZTX3hvY0dmT01BRnRDRzBHWFA4TzlsRm5nTk1UTVNxNnk2amluVDhwWjhWQ3ZSZkc1LUpGYjJlSmdxWDNUTlc0d0lUR2hRTlJQcEdQMEQycjJyUHE4LXFuekJUcENVUVYyajlzNFRkdHFaWTU3bFAzUTBRUHN3MVVkd2JSRDlER2dWdUlPYXNYV2hlaUE4S0VSeXl2eVd6ZmVicjlrN21nWF85R3lJdUFpWGRZam1NWURxaFJrdw?oc=5",
+   "summary": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite News On AIR",
+   "image": "",
+   "date": "2026-12-05T15:18:10+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-   "summary": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
-   "image": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1920-80.png",
-   "date": "2026-12-04T13:41:46+00:00",
-   "source": "Space.com"
+   "title": "ISRO’s nav sat NVS-03 active, yet far from service - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFRT3BTNUpkLXMzdUI0clNpRVNDV1E4X2NQSWxLWl9ScUVSVkNmT2dRSlB3ZXdiVzVuYkhOMU92R0NwRy1JOUJnUENxRG56bUFkWG5uQ210c085U3hWVlJONG1MdUZMNTBoY3U2Q3c5Qng3ZW5zZVNiRTY0b3dMT0w4V0NlSGxvT2VCR3RuZzN1aVNlOFdja1E5ODNoTVhEMUpkcm52a3Bwa3dvb1pZ0gG8AUFVX3lxTE0tc2RfMzBxZU0tVEZicDBaQXBrQ29TMmtCcFQtN1A2b2V2TmtPWEtmQW5MTUxaRlhoU1h3VEFFTWVmdG0xV1BSd1JnVFhmci1nZTJXMHRNUHZCRjY5aThpaWkwN2Y5YnFLMmVKVEs0NmdTNFptY3ByTUJWOW5wME96SkU5WWE0QnpQWnBzaExhUVNJbWM4OXFOLWpDcnM3SXhJTTNEMVpPQ1lqOXNBSkM2aHhnUC1XWXhSZlpy?oc=5",
+   "summary": "ISRO’s nav sat NVS-03 active, yet far from service The New Indian Express",
+   "image": "",
+   "date": "2026-12-05T02:27:41+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Isro's NavIC navigation system operational again, desi GPS begins services - India Today",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0dEMWhKNDdtbGhqTTd5a1RqYnowYnNqWnlRVGZNTzhVV0UyZG1DLUZsQWVRbGZ4aEhkbXF3RXRDWXpoWjhrbGc1Y0ZXNllaWWtUbFFTa1h2NzBZMGR3NHJkVldDb1diYUF6TmQxcFY0SG5sRE0xbHJjLW9yZW9tUl9lNzc0ZlFZcmgyZlhnbzk2NlQ5RHhaTHpKRG94YkNucWNYNlYyY2lNZzl0VzFiNHFLVFF5VWZCRDJ6cGNUMnBGZHhla0djdFFOONIB0AFBVV95cUxNQ29COGZwbi1UVWhfZnphRXFYTHRmNkhtbGNqdk5EbXZqMTd6RmFOLTlyT2JubVJjRXVBdW83MkpHd2xNLXN5b19qWGVyRW4zeXdTWGw4SXVNOWNGcHl4dllTdjBybWpTRUVpMTk1YlFaM1BQd0VZUklKOUU1ZFpuUDJfYklQR1V0bU85am5YRElmU0laRklWUU5NWGpxemRxTER0YTRxVy01emJIdTM3VmtnbkM1VzlzQ1dPWEloUE5WTWtlYUFjY182M09hWG9G?oc=5",
+   "summary": "Isro's NavIC navigation system operational again, desi GPS begins services India Today",
+   "image": "",
+   "date": "2026-12-04T05:40:57+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "PM Modi advised us to launch 50 sats every yr with pvt sector collaboration: Isro chief; says ‘we’re building 2 more launchpads’ - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORVRoZWR2Ulk1d3l5Y2V1WW0zUFQyTXVic3p5bjJCdW1VQUpITkZPdWhmM2t3M0NkS09paVVUOEFLclFyUnVBU3ZrZ2I5UjJGd0hrVDNwamJiUWdWNFhlZi1OZU5wRGozYnc1aG5naVRGRWxHZ0I2QXp1TWh2ZGtJZUtyMkVtTUVhV0NmaGxUMzJsMkhOWUMzTzg3SnU5cXpKbUVSOHotbWJUcnVlSExTd2xzTDk4eHlYejg5T3dUTXhRT2lka2FUejhfQ0UzU09oMmNCZjVESjltR1lTRkZMbS1wUXFwM3pQNkp4XzNVX2VLS2xjYU56ZFlvTDI5c1R0T2hvRGpkMlNKd0pEYmtDdnhoZnRuSnpsZXNyQ0YzWUZpR01W?oc=5",
+   "summary": "PM Modi advised us to launch 50 sats every yr with pvt sector collaboration: Isro chief; says ‘we’re building 2 more launchpads’ The Times of India",
+   "image": "",
+   "date": "2026-12-04T16:29:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Uttar Pradesh steps up use of ISRO-based mapping, farm machinery to support sugarcane farmers - ChiniMandi",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUdtQkhwdHpVMUFEZUlvS0JXdk9vN1p5b1JGbzRhV0xKOG1qeXBFVkFjWUFnTzc1b0NuNXExM19CcUJUajVtZkpyX05zWmZwUDh1SHhxbDVGdkR4NGVEVXF5ZzFLUWVCMkNlcHZWNEowM3pRMnF2RlpibktmcXVDUHBTXzdWNnkxTDV5X3F6Yl9iZTFESmxiVHRUY0gyZDZYN3NabXBQRHpWX3A0a1o1RmplcUJyajBNdlVBWQ?oc=5",
+   "summary": "Uttar Pradesh steps up use of ISRO-based mapping, farm machinery to support sugarcane farmers ChiniMandi",
+   "image": "",
+   "date": "2026-12-03T04:50:09+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzRRWmVsSkZsYXUwM1JNY3A3Q3ZkclA4YXBZN1pEN0Y1UHBEdFh6eDRhYkFKSEFHUUlWbkFzNldiTVhoRUtpVGdFWDhvbHdoZnM2SFFRUkhQNURvcjZBRmJ3M2xTU25DS0ZSeDdsYXpOQ2tra3lndUYwUDBTZm9HVEYtRTNoZURpcENKaXdId3VOaVVyaGlDTnpZZHVoMlZsaEV2VXBJU1VDVDl6TGhvbVNHMTF0VWotbzN1bWRQcVhyQ3FlM2U3OWVSaUJkanhhYlRWVlZ5ZXFfYWtWTnAwYmZTV2Q0QlZ1Ty1oVjV30gHzAUFVX3lxTE5tU2pMRXdHTVpZdFBGY0kwLUw3dWZkV1pkRjVrc3VBU3poNUNMcDFqUkpsTE9BQWZZbV8xZDA0VENpeEtsV2Ewa0NHTjUtQjBuUFBQdnItQ283LTV1Z0JtVzJRT09OekxMV3VPUGhzTjQ1MUxBN0dYQmlJUWpwc3BLLUVER0Q2RE1zMUhSaFRaU3pvRzdqenpXaV9ESkpnT0NZbmRHMkwwYkNUTnFORHBLdTRpWGNCbG4wUGROeXA3RnJXcWdnT1Bhd1UxRmp4QlJaWVBUT1Z6M2x2cGtZbTR1OFBUcUdHYUhKM1hDSXFZcURsaw?oc=5",
+   "summary": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth India Today",
+   "image": "",
+   "date": "2026-12-03T05:40:32+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "From working with APJ Abdul Kalam at ISRO to scaling a $5-billion business in US: This Kerala-born... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPb2NwWmJpVVl2R0VTWDNXbmctRTVXWnEzTXRvelZ1V183cEVnNlNzY2dyZXVBYWVveGRMVkd3aU8tcWNGN1pXZE1yNXhtR0t5T2tmaUw5RTVLQjFZTl9GRGhsU1lJSnk0N256a1pFcDNEOEl3TWJCcEsyd1hRYlZoNEMwSU5iVHNfbDBLcmFNQ1hfUEtUQUppdVlnSnNMaEZJOHRmalJCRjByY2ZNX1kzLU1jWFJUbWk2Ty1SQ3o5d0NJbHMyNmcxNTVCdmFVOGk2Q3J4d0RnZDZtZDFreG1qb3JMUEV1eUNJQTVxbmNYa0dzek1pMDctRmh2RlltWGtqQ1FmSXdlM1RFOU5MT2w4WWVXRlAxNy1TVlY2Z2tMY3lrYlk1MHBoS9IBrgJBVV95cUxPNmpBak1Sc3BqaHVwM0RYT2lxb3JwSGFpdlA2V01Qdk5nYjNNSHJqaXJKcHdRZE5LQ0tocFFrLXFkMm85TkNkamJHU1N3MWYtTDh3MGM4N3dGWjZBTVQ2blVtNVEwYmZBWmNnYXVHOU03MUwzejA4YVdOTm5ybTg2d2ZRaTZGcU01S3hjazEzTndUMmpnVF85UDRqWnY4bTZEUkVRbDJkdEU3VWF1aHY4bW1RbjR1WFJpWmxpdVlmWDMtUkNKMFZrcVpDa01qMy13SGVvNW5vSjUwZmRkN1ZSTjRTWjI1Ui1xRk9sbXYtYjNsOC1YR0xjcGpPZExzaVpGajc3Nk5fTndqc04wSWxFQnUwdm1QQWtRa1E5SHpXMk8zMVlBTlNleDNHd0V3dw?oc=5",
+   "summary": "From working with APJ Abdul Kalam at ISRO to scaling a $5-billion business in US: This Kerala-born... Moneycontrol.com",
+   "image": "",
+   "date": "2026-12-04T10:15:52+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
