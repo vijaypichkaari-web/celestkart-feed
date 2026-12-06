@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-06T00:01:49.592688+00:00",
- "errors": [
-  "ISRO news: HTTP Error 429: Too Many Requests"
- ],
+ "updated": "2026-12-06T07:29:34.253141+00:00",
+ "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or ph",
+   "image": "",
+   "date": "2026-12-06T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
    "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
@@ -61,15 +67,7 @@
    "source": "NASA"
   },
   {
-   "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-   "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-   "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years.",
-   "image": "",
-   "date": "2026-12-03T21:14:28+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+   "title": "SpaceX launches intelligence-gathering satellites for the NRO",
    "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
    "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
    "image": "",
@@ -133,6 +131,14 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+   "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
+   "image": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+   "date": "2026-12-06T02:37:57+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
    "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
@@ -189,12 +195,68 @@
    "source": "Space.com"
   },
   {
-   "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
-   "link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
-   "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
-   "image": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
-   "date": "2026-12-04T19:00:00+00:00",
-   "source": "Space.com"
+   "title": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkp5RWZER2hrUGdEeTVrRHZTX3hvY0dmT01BRnRDRzBHWFA4TzlsRm5nTk1UTVNxNnk2amluVDhwWjhWQ3ZSZkc1LUpGYjJlSmdxWDNUTlc0d0lUR2hRTlJQcEdQMEQycjJyUHE4LXFuekJUcENVUVYyajlzNFRkdHFaWTU3bFAzUTBRUHN3MVVkd2JSRDlER2dWdUlPYXNYV2hlaUE4S0VSeXl2eVd6ZmVicjlrN21nWF85R3lJdUFpWGRZam1NWURxaFJrdw?oc=5",
+   "summary": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite News On AIR",
+   "image": "",
+   "date": "2026-12-04T04:56:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcE5aQjYtT2VkREJaUUR4MjZtVUtCR0t0RGUtZDA5bjdTZ1p4aDd0S203djhOUWNuYUdEcTNqZVFFQWs5MVAzRVVMYldEQXBHbFY4MWV4YXlyMmh1TWVEZV9RT3YyRUlCeFp0LXhTM0Q1UkRqazU0YzY4QkRYeUNjaGFwWXZpUW5aM0tzcTBaU3FhWlU4b0VxdmMtZkdLbkVtT1RBaUZCbG5VQlFGYzAxQTRHbVhkby1KaGV2M19DSmJxNldUUzBUSUY3NFNEcEIxc0MxRU1kSDUzQldnUk54R1BnMjBxdXVaZ0I5OC0yN3JyQdIB-AFBVV95cUxQZWoyVENFYWhoSlhQaGlpeDFzSVlYYmtzZHpOejNCbFdRVWlUVTFpS3g5NFRKOWNNTm9nNEpFbVBPeFE3SWxWNy1feTNuRGpCOTU1bzlzWEp0MFVRcl9PbUhUZHhDcWJXMXJXcmVKVVZJak04OXpxMnNaellidlNuV1p6V3BZdDRNV2xvTmo0SG5SVGtPZ1gwaFlTSWRNeFdXVl9mM1gwSFZWVWtUaDdocTYyX3JZdUpSQzQxbWl6cHdiUUc0Y255bzFxZTZrSU5HcGNqLXBVa1FIdjljc2xTYld5RDh6T1M5eExmdE5BZWM5ak5HX0lsVw?oc=5",
+   "summary": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted The Hindu",
+   "image": "",
+   "date": "2026-12-04T07:13:07+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO’s nav sat NVS-03 active, yet far from service - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFRT3BTNUpkLXMzdUI0clNpRVNDV1E4X2NQSWxLWl9ScUVSVkNmT2dRSlB3ZXdiVzVuYkhOMU92R0NwRy1JOUJnUENxRG56bUFkWG5uQ210c085U3hWVlJONG1MdUZMNTBoY3U2Q3c5Qng3ZW5zZVNiRTY0b3dMT0w4V0NlSGxvT2VCR3RuZzN1aVNlOFdja1E5ODNoTVhEMUpkcm52a3Bwa3dvb1pZ0gG8AUFVX3lxTE0tc2RfMzBxZU0tVEZicDBaQXBrQ29TMmtCcFQtN1A2b2V2TmtPWEtmQW5MTUxaRlhoU1h3VEFFTWVmdG0xV1BSd1JnVFhmci1nZTJXMHRNUHZCRjY5aThpaWkwN2Y5YnFLMmVKVEs0NmdTNFptY3ByTUJWOW5wME96SkU5WWE0QnpQWnBzaExhUVNJbWM4OXFOLWpDcnM3SXhJTTNEMVpPQ1lqOXNBSkM2aHhnUC1XWXhSZlpy?oc=5",
+   "summary": "ISRO’s nav sat NVS-03 active, yet far from service The New Indian Express",
+   "image": "",
+   "date": "2026-12-05T02:27:41+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Isro's NavIC navigation system operational again, desi GPS begins services - India Today",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0dEMWhKNDdtbGhqTTd5a1RqYnowYnNqWnlRVGZNTzhVV0UyZG1DLUZsQWVRbGZ4aEhkbXF3RXRDWXpoWjhrbGc1Y0ZXNllaWWtUbFFTa1h2NzBZMGR3NHJkVldDb1diYUF6TmQxcFY0SG5sRE0xbHJjLW9yZW9tUl9lNzc0ZlFZcmgyZlhnbzk2NlQ5RHhaTHpKRG94YkNucWNYNlYyY2lNZzl0VzFiNHFLVFF5VWZCRDJ6cGNUMnBGZHhla0djdFFOONIB0AFBVV95cUxNQ29COGZwbi1UVWhfZnphRXFYTHRmNkhtbGNqdk5EbXZqMTd6RmFOLTlyT2JubVJjRXVBdW83MkpHd2xNLXN5b19qWGVyRW4zeXdTWGw4SXVNOWNGcHl4dllTdjBybWpTRUVpMTk1YlFaM1BQd0VZUklKOUU1ZFpuUDJfYklQR1V0bU85am5YRElmU0laRklWUU5NWGpxemRxTER0YTRxVy01emJIdTM3VmtnbkM1VzlzQ1dPWEloUE5WTWtlYUFjY182M09hWG9G?oc=5",
+   "summary": "Isro's NavIC navigation system operational again, desi GPS begins services India Today",
+   "image": "",
+   "date": "2026-12-04T05:40:57+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "PM Modi advised us to launch 50 sats every yr with pvt sector collaboration: Isro chief; says ‘we’re building 2 more launchpads’ - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORVRoZWR2Ulk1d3l5Y2V1WW0zUFQyTXVic3p5bjJCdW1VQUpITkZPdWhmM2t3M0NkS09paVVUOEFLclFyUnVBU3ZrZ2I5UjJGd0hrVDNwamJiUWdWNFhlZi1OZU5wRGozYnc1aG5naVRGRWxHZ0I2QXp1TWh2ZGtJZUtyMkVtTUVhV0NmaGxUMzJsMkhOWUMzTzg3SnU5cXpKbUVSOHotbWJUcnVlSExTd2xzTDk4eHlYejg5T3dUTXhRT2lka2FUejhfQ0UzU09oMmNCZjVESjltR1lTRkZMbS1wUXFwM3pQNkp4XzNVX2VLS2xjYU56ZFlvTDI5c1R0T2hvRGpkMlNKd0pEYmtDdnhoZnRuSnpsZXNyQ0YzWUZpR01W?oc=5",
+   "summary": "PM Modi advised us to launch 50 sats every yr with pvt sector collaboration: Isro chief; says ‘we’re building 2 more launchpads’ The Times of India",
+   "image": "",
+   "date": "2026-12-04T16:29:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "From UPI to ISRO: Why American entrepreneur Balaji Srinivasan believes India is ‘fractally getting better’ - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUDZZUGVVQkJOdjBFN3RGRzBiS0tlbXdvTWFzem02alZzNDdwNHV2R3cxcERQRDREcG9PMXc3OE9wVG9ienZOcElqanFGd1hxWnJaTjZTR0RHRzFtTWJaRDFkQmQwYVhBS2lfbnpmM0Q1SG5FOVF2NGFDSzRSNVJjUDlmckt0MVVWN2c0ZkZFOU1NYjF2UTFXbmV6dkZKdFppcEYweGh3RGYzcU80RGstU19QZXNXTGcxVzFXa2tTcmVCUFhWelRjbTNaQXo4ZEVPVGMxTFFnNGd1bEE1dF9IMHRoMmlBdnlIUEQwaFJ2OVNlWGV10gH6AUFVX3lxTFBsQXpHOHc0ZEZCS1RPLWdnUm9XdHV0MHl2bVpTLTNZSmxBV0JHYzV6blZZbUdrcHZsZ2dyYVpMS0ZuaWJocFVaUS1qS1l3RE9DX1QtdmQ0TlF4cE5YTFBwYTNJeXk4Q1VrbVJocDVidVlfYUk1RjdMLWJGaS1QcllmbjRVU2Y0TU9KNXpxUGlCVVZ5Z1JYa0NKQXFoVW5kbERUXzdJVmRCWl85azFsMmc0TmtYOWRkbG9ZaUNlM3UyV0gzN1Z6ektrM0NSV0hXdXc2VmNLRGtrSnFuX0p2YkY0UXhFRE8wMGNEay04Nmpoa3RZa3lNMjB1RWc?oc=5",
+   "summary": "From UPI to ISRO: Why American entrepreneur Balaji Srinivasan believes India is ‘fractally getting better’ Business Today",
+   "image": "",
+   "date": "2026-12-04T11:39:11+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzRRWmVsSkZsYXUwM1JNY3A3Q3ZkclA4YXBZN1pEN0Y1UHBEdFh6eDRhYkFKSEFHUUlWbkFzNldiTVhoRUtpVGdFWDhvbHdoZnM2SFFRUkhQNURvcjZBRmJ3M2xTU25DS0ZSeDdsYXpOQ2tra3lndUYwUDBTZm9HVEYtRTNoZURpcENKaXdId3VOaVVyaGlDTnpZZHVoMlZsaEV2VXBJU1VDVDl6TGhvbVNHMTF0VWotbzN1bWRQcVhyQ3FlM2U3OWVSaUJkanhhYlRWVlZ5ZXFfYWtWTnAwYmZTV2Q0QlZ1Ty1oVjV30gHzAUFVX3lxTE5tU2pMRXdHTVpZdFBGY0kwLUw3dWZkV1pkRjVrc3VBU3poNUNMcDFqUkpsTE9BQWZZbV8xZDA0VENpeEtsV2Ewa0NHTjUtQjBuUFBQdnItQ283LTV1Z0JtVzJRT09OekxMV3VPUGhzTjQ1MUxBN0dYQmlJUWpwc3BLLUVER0Q2RE1zMUhSaFRaU3pvRzdqenpXaV9ESkpnT0NZbmRHMkwwYkNUTnFORHBLdTRpWGNCbG4wUGROeXA3RnJXcWdnT1Bhd1UxRmp4QlJaWVBUT1Z6M2x2cGtZbTR1OFBUcUdHYUhKM1hDSXFZcURsaw?oc=5",
+   "summary": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth India Today",
+   "image": "",
+   "date": "2026-12-03T05:40:32+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "\"Minor issue\" in ISRO PSLV PS3 ground test; next test soon: ISRO Chief - WION",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnppVzlSMWx5TnQxZXNvQnIwc1psU1ZEa2ktUEhvamdWdUxsMUV4M1RDMER0MFdpeGswN0hTOW1vcU4wanRYa0RoblozdWpJMTJqeUlhU1FjUzlZUEgwREI0TTNCd3BBZEU2QTRNeC1WNXIzSWVpbzlkZGdHTkpOT1pmajZuSG44VEtXbDZ6Z3NaZUpITzVYUjNHdS0ycE5IYmxEbWpVZ2ppRkZTN1lTcWdOTDRVd9IBuwFBVV95cUxPVUgwSXFQMnNqWGUyeXp3Zjc1aTJGeUhKYnBCdmNWcU1HdnpRbmo2M2g2b2I2WXhSS2ZaY3FRYWtWdE96Y2FvdUh0bkRwT1FyWEtoV2c4a1VyMEMyc0p4cXc1ZFB6VXBicGpyYUh3V1kzMWFkWktOZGgxUWRkUGdxUDZZTG9LLXVaOHkyYS16elcwbzJmNm4zRVBLVXF4UlRvZmdxZHQxSnliTnlneXBSdjVtT2hDVTJpSzVR?oc=5",
+   "summary": "\"Minor issue\" in ISRO PSLV PS3 ground test; next test soon: ISRO Chief WION",
+   "image": "",
+   "date": "2026-12-04T16:01:00+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
