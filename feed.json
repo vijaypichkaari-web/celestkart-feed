@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T23:20:51.474764+00:00",
+ "updated": "2026-12-07T08:06:41.845935+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 7 – Deep Andromeda",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+   "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph ",
+   "image": "",
+   "date": "2026-12-07T05:05:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "A Greener Anatahan",
+   "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+   "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+   "image": "",
+   "date": "2026-12-07T05:00:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
@@ -48,22 +64,6 @@
    "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected",
    "image": "",
    "date": "2026-12-04T15:01:22+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-   "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-04T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Major Storm Soaks Southern California",
-   "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-   "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-   "image": "",
-   "date": "2026-12-04T05:01:00+00:00",
    "source": "NASA"
   },
   {
@@ -203,11 +203,35 @@
    "source": "ISRO news"
   },
   {
-   "title": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajQ2bjNTV1ZMVlA1WlNMX0lSSE40QnFLZGpjZ0xQX1VFYnBEd2RObEtsRmljRE1CTmRWam5jZDZrdmpaTURYcXRmY2FTT0hZMjZWbmZ2VDNhczNkTWNacHRha1lBanlnLVN4V3VvMnk4RVdtbkhVSjJqUnVyc2VLblNKZ2ZrSWNUU3ZSSHducEZmTFJvVFg1QWlvVFc0eno5YzdqMTlFazM5VUJRY1N5MGVSM0RDQzZhYm5uNFRHVGV2TV9ZRjZsRUxYMXdXWjZJYlE2ZjhYNFZ3bVB0WExXNDU4TlBzVDFqamZLcFZqRVQ1c3hEN1I00gH-AUFVX3lxTFBibDFZRlZiR09fbGRmTjB3MG5pZVhvSjFqSml2SkQ2blRwMUljc2JKdE05MG9xeC1jSzRlU0RPNGgyZno0dU5Iazc2MnJrdDQydGtDYkh5VmxUSDV6NGJHRExGNnI1bnRQaGR2VEt4aHg3ODE3Nl9faVdMSTQxcWF4bHZHS3puYWxjcFZFOE1nZGdoejQ2bE9ZaThvdEFSVjcyZDRNNFJ4NUtFbVRJNVlMMkR4aE14SEYtU2hOMFFGeVRwbzA5RlluUGFzZlJiNmNsLVRMdEdWZUFtX0lwWVU2NUV1ZXJOMWQ2Mk1nWHQ1ZC00MEZOWG9kcmhrc1d3?oc=5",
-   "summary": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts The Hindu",
+   "title": "Significant growth in cryogenic field in India since 1990s: Isro chief - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWNYS1dHRkdrYTRyMjZRejNKU0o2YmdETHZoTk9lUjQxR1RyU0xtZnBtWWlDUjdETkxwemFmanJ4c1pUbmJQY1JqaEZIanZ6LVI5Tk8wS0JENW5VWG5UZHNPYkQwUlBKMnRrWVBZaEpBRTVSN3pWRFlvQkw1al9WVUIwZEFNZWtIQWl1c2ItWVBsVHl3TXAxZDhYNk1hOXB0ZXhaX05nOEFCWTFGTXAta1VMU2lSZlNINTEzd1VOaWpPQ2pZZHFyaG9DeEVWU3PSAdQBQVVfeXFMUGZIVUY2NWlEUGVYWFZzZE5xLTViTm0yeVM2WTJwellHVGtaQ2lwRVVVcTRTR05TSjhwT1M2ZlFKSkVSMVZpX1Y0WXZXcEx1Q3lTbU9ZUXVwYW9oMmFvN1BMUnMzWG9aTE9kOXg2OWZOMWgxS1NVWEZkb1Q0YXZoOE1KOWF0Vm91a2FqdllMYndFSk1zVmE2Q2hOT0hNYUtIQnAzSTdYOFRkX1E2VF9yMjdrTkNFMVNZUzFEU0xOYlFlVlF1UHQ1WEprSjhZT1ZHWk80MEo?oc=5",
+   "summary": "Significant growth in cryogenic field in India since 1990s: Isro chief Business Standard",
    "image": "",
-   "date": "2026-12-04T09:49:54+00:00",
+   "date": "2026-12-07T07:35:25+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO Has Developed 3 Cryogenic Propulsion Systems: Chairman V Narayanan - Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGF2eHBEbzg3NlhCejF1SUJrUHBNY0p2bnFjdkgxLUozQjFZZ3lsb0JRNkhQMlktbDk1V3pBcVRvcTkwWVdzc25MWGotckRxNzlKTVA0MFMtN3VWLVpOTUtnMzBpX2hQanZZeUdyWWZiQm1OaVVfTlFwWWxWcXU0ZFQzLXJOUVJrU0UwNTFvd3ZJTTdzSDlPUlI4cVdnSWhhTS1rZ3dPY9IBrAFBVV95cUxPR0pwMnpLS0dnU2lpcjBfUDNNRV9KSVBtR0oxZW1KXy13N0dYbVVnRHJKMkFqeXJRSzhBelBOY0tBRm1xNDZlbENWTUUwd1l1a0pEb081eU9PYU03N0l0NnNWTGlMbFNwa2tURUNqYWhyTnl3dlN1R3JtampIcjMxYWhKOTd0dlQxYXozQzlrQ0Y5VXlMc2hqSi0yTDhCalhsSWVHY1FyRjFEdVZw?oc=5",
+   "summary": "ISRO Has Developed 3 Cryogenic Propulsion Systems: Chairman V Narayanan Deccan Chronicle",
+   "image": "",
+   "date": "2026-12-07T07:53:06+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO chairman V Narayanan: India has 3 cryogenic propulsion systems - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFVtRTBYZHBJNlZCaG9nak9LbkVpUU1TWFBOSzJybjdDYU0xRkRSd29XTlhrSVloQ1ZQN29jcjZ1aUY5VEVkV2l6VmZ4XzEyWTZhUnlMRlRiclpRTTVRbDZWUUhDd2tuTDhwX2NtOGxpN2ZiS3p0SllZWjhadExVZ3FDaGU2MGdJUDUyTXBJWDNWQlhsbGE2SktZOUhVXzRtcFZNSE85eGUtekVsVXI5R2RIdw?oc=5",
+   "summary": "ISRO chairman V Narayanan: India has 3 cryogenic propulsion systems NewsBytes",
+   "image": "",
+   "date": "2026-12-07T07:45:09+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOVhvREFKTGFLb3YtdVQzczVYTUxmMHhlNkk0bWN0SUFYZXBITnFsMkdSRHkwTnRkQ3hCOXZveWFmRlVGSHd0YXhSS28ydWFqQ0M4WXZscTJYcWt1X29KaHoxQTBJRDFDV1dXdUw5SGwtYXlxNnJmWXdPUkhNSmxROElWbmVHdHN5eFNnZWNhOFBfeFR6ZXlCcFdqOHFNbG9wWG5tSXJtNkRsbEJOTzF1TF9TRnk1QmxsN1l5Zm5VcFRmX01qQ00wZF9UZVFudGdNUzNpOWlGanYzVTljY21yeTFn0gHnAUFVX3lxTE9YZ1ltSjNDd09FSDJjLWh6a2FuYThhVUs5ZldhRkl3a00zR0tuVENJdXZLWGl2MjJIeU5lSWFmQU0zaTR2aHdnU1Q0Yy01S2lJY3Q2eXFVbHVRS3AzVEltZzNxYmNXa1hvLW1FLXp5Z2Jfd21ZLXFqRkQyZ1Z6XzZIN09zb2R2VmlMOEtveUV1UGdrbk9aYTNuM3NqZmNKcmk3UU42NlE0ZDJfN0taUE1jVVlmb2ZNV1FCbVIxSnY4S1RXY2xSdHIycW0ydzR0OEhGZ1JZNFFMRmtUdFdpLW8xbWFYTjZTYw?oc=5",
+   "summary": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain India Today",
+   "image": "",
+   "date": "2026-12-07T07:57:20+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,22 +243,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite - News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkp5RWZER2hrUGdEeTVrRHZTX3hvY0dmT01BRnRDRzBHWFA4TzlsRm5nTk1UTVNxNnk2amluVDhwWjhWQ3ZSZkc1LUpGYjJlSmdxWDNUTlc0d0lUR2hRTlJQcEdQMEQycjJyUHE4LXFuekJUcENVUVYyajlzNFRkdHFaWTU3bFAzUTBRUHN3MVVkd2JSRDlER2dWdUlPYXNYV2hlaUE4S0VSeXl2eVd6ZmVicjlrN21nWF85R3lJdUFpWGRZam1NWURxaFJrdw?oc=5",
-   "summary": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite News On AIR",
-   "image": "",
-   "date": "2026-12-04T04:56:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO’s nav sat NVS-03 active, yet far from service - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFRT3BTNUpkLXMzdUI0clNpRVNDV1E4X2NQSWxLWl9ScUVSVkNmT2dRSlB3ZXdiVzVuYkhOMU92R0NwRy1JOUJnUENxRG56bUFkWG5uQ210c085U3hWVlJONG1MdUZMNTBoY3U2Q3c5Qng3ZW5zZVNiRTY0b3dMT0w4V0NlSGxvT2VCR3RuZzN1aVNlOFdja1E5ODNoTVhEMUpkcm52a3Bwa3dvb1pZ0gG8AUFVX3lxTE0tc2RfMzBxZU0tVEZicDBaQXBrQ29TMmtCcFQtN1A2b2V2TmtPWEtmQW5MTUxaRlhoU1h3VEFFTWVmdG0xV1BSd1JnVFhmci1nZTJXMHRNUHZCRjY5aThpaWkwN2Y5YnFLMmVKVEs0NmdTNFptY3ByTUJWOW5wME96SkU5WWE0QnpQWnBzaExhUVNJbWM4OXFOLWpDcnM3SXhJTTNEMVpPQ1lqOXNBSkM2aHhnUC1XWXhSZlpy?oc=5",
-   "summary": "ISRO’s nav sat NVS-03 active, yet far from service The New Indian Express",
-   "image": "",
-   "date": "2026-12-05T02:27:41+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "PM Modi advised us to launch 50 sats every yr with pvt sector collaboration: Isro chief; says ‘we’re building 2 more launchpads’ - The Times of India",
    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORVRoZWR2Ulk1d3l5Y2V1WW0zUFQyTXVic3p5bjJCdW1VQUpITkZPdWhmM2t3M0NkS09paVVUOEFLclFyUnVBU3ZrZ2I5UjJGd0hrVDNwamJiUWdWNFhlZi1OZU5wRGozYnc1aG5naVRGRWxHZ0I2QXp1TWh2ZGtJZUtyMkVtTUVhV0NmaGxUMzJsMkhOWUMzTzg3SnU5cXpKbUVSOHotbWJUcnVlSExTd2xzTDk4eHlYejg5T3dUTXhRT2lka2FUejhfQ0UzU09oMmNCZjVESjltR1lTRkZMbS1wUXFwM3pQNkp4XzNVX2VLS2xjYU56ZFlvTDI5c1R0T2hvRGpkMlNKd0pEYmtDdnhoZnRuSnpsZXNyQ0YzWUZpR01W?oc=5",
    "summary": "PM Modi advised us to launch 50 sats every yr with pvt sector collaboration: Isro chief; says ‘we’re building 2 more launchpads’ The Times of India",
@@ -243,19 +251,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "From working with APJ Abdul Kalam at ISRO to scaling a $5-billion business in US: This Kerala-born... - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPb2NwWmJpVVl2R0VTWDNXbmctRTVXWnEzTXRvelZ1V183cEVnNlNzY2dyZXVBYWVveGRMVkd3aU8tcWNGN1pXZE1yNXhtR0t5T2tmaUw5RTVLQjFZTl9GRGhsU1lJSnk0N256a1pFcDNEOEl3TWJCcEsyd1hRYlZoNEMwSU5iVHNfbDBLcmFNQ1hfUEtUQUppdVlnSnNMaEZJOHRmalJCRjByY2ZNX1kzLU1jWFJUbWk2Ty1SQ3o5d0NJbHMyNmcxNTVCdmFVOGk2Q3J4d0RnZDZtZDFreG1qb3JMUEV1eUNJQTVxbmNYa0dzek1pMDctRmh2RlltWGtqQ1FmSXdlM1RFOU5MT2w4WWVXRlAxNy1TVlY2Z2tMY3lrYlk1MHBoS9IBrgJBVV95cUxPNmpBak1Sc3BqaHVwM0RYT2lxb3JwSGFpdlA2V01Qdk5nYjNNSHJqaXJKcHdRZE5LQ0tocFFrLXFkMm85TkNkamJHU1N3MWYtTDh3MGM4N3dGWjZBTVQ2blVtNVEwYmZBWmNnYXVHOU03MUwzejA4YVdOTm5ybTg2d2ZRaTZGcU01S3hjazEzTndUMmpnVF85UDRqWnY4bTZEUkVRbDJkdEU3VWF1aHY4bW1RbjR1WFJpWmxpdVlmWDMtUkNKMFZrcVpDa01qMy13SGVvNW5vSjUwZmRkN1ZSTjRTWjI1Ui1xRk9sbXYtYjNsOC1YR0xjcGpPZExzaVpGajc3Nk5fTndqc04wSWxFQnUwdm1QQWtRa1E5SHpXMk8zMVlBTlNleDNHd0V3dw?oc=5",
-   "summary": "From working with APJ Abdul Kalam at ISRO to scaling a $5-billion business in US: This Kerala-born... Moneycontrol.com",
+   "title": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkp5RWZER2hrUGdEeTVrRHZTX3hvY0dmT01BRnRDRzBHWFA4TzlsRm5nTk1UTVNxNnk2amluVDhwWjhWQ3ZSZkc1LUpGYjJlSmdxWDNUTlc0d0lUR2hRTlJQcEdQMEQycjJyUHE4LXFuekJUcENVUVYyajlzNFRkdHFaWTU3bFAzUTBRUHN3MVVkd2JSRDlER2dWdUlPYXNYV2hlaUE4S0VSeXl2eVd6ZmVicjlrN21nWF85R3lJdUFpWGRZam1NWURxaFJrdw?oc=5",
+   "summary": "Science Minister Dr Jitendra Singh congratulates ISRO team on successful in-orbit tests of NVS-03 satellite News On AIR",
    "image": "",
-   "date": "2026-12-04T10:15:52+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "From UPI to ISRO: Why American entrepreneur Balaji Srinivasan believes India is ‘fractally getting better’ - Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUDZZUGVVQkJOdjBFN3RGRzBiS0tlbXdvTWFzem02alZzNDdwNHV2R3cxcERQRDREcG9PMXc3OE9wVG9ienZOcElqanFGd1hxWnJaTjZTR0RHRzFtTWJaRDFkQmQwYVhBS2lfbnpmM0Q1SG5FOVF2NGFDSzRSNVJjUDlmckt0MVVWN2c0ZkZFOU1NYjF2UTFXbmV6dkZKdFppcEYweGh3RGYzcU80RGstU19QZXNXTGcxVzFXa2tTcmVCUFhWelRjbTNaQXo4ZEVPVGMxTFFnNGd1bEE1dF9IMHRoMmlBdnlIUEQwaFJ2OVNlWGV10gH6AUFVX3lxTFBsQXpHOHc0ZEZCS1RPLWdnUm9XdHV0MHl2bVpTLTNZSmxBV0JHYzV6blZZbUdrcHZsZ2dyYVpMS0ZuaWJocFVaUS1qS1l3RE9DX1QtdmQ0TlF4cE5YTFBwYTNJeXk4Q1VrbVJocDVidVlfYUk1RjdMLWJGaS1QcllmbjRVU2Y0TU9KNXpxUGlCVVZ5Z1JYa0NKQXFoVW5kbERUXzdJVmRCWl85azFsMmc0TmtYOWRkbG9ZaUNlM3UyV0gzN1Z6ektrM0NSV0hXdXc2VmNLRGtrSnFuX0p2YkY0UXhFRE8wMGNEay04Nmpoa3RZa3lNMjB1RWc?oc=5",
-   "summary": "From UPI to ISRO: Why American entrepreneur Balaji Srinivasan believes India is ‘fractally getting better’ Business Today",
-   "image": "",
-   "date": "2026-12-04T11:39:11+00:00",
+   "date": "2026-12-04T04:56:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -315,14 +315,6 @@
    "source": "The Hindu (Science)"
   },
   {
-   "title": "New images reveal crater on asteroid hit by NASA’s DART planetary defence mission",
-   "link": "https://www.thehindu.com/sci-tech/science/new-images-reveal-crater-on-asteroid-struck-by-dart-spacecraft/article71745339.ece",
-   "summary": "The DART, short for Double Asteroid Redirection ⁠Test, spacecraft collided with Dimorphos on September 26, 2022; asteroid tumbles in space, with boulders flying around",
-   "image": "https://th-i.thgim.com/public/incoming/8mhjqe/article71745348.ece/alternates/LANDSCAPE_1200/2026-11-25T182129Z_159918729_RC25VOA58I23_RTRMADP_3_SPACE-ASTEROID.JPG",
-   "date": "2026-11-26T05:45:16+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
    "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
    "link": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
    "summary": "German firm that supplies specialised adhesives, composites, sealants, coatings, and surface treatments to the aerospace and defence sector sees huge market opportunity in Karnataka",
@@ -361,14 +353,6 @@
    "image": "https://th-i.thgim.com/public/incoming/x1gz5k/article71761019.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_U3963UEQT_R1562255756_0_3c3b3934-b374-4679-b385-241622e310f7.jpg",
    "date": "2026-11-30T14:54:55+00:00",
    "source": "The Hindu (Industry)"
-  },
-  {
-   "title": "Australia has launched a three-day bluebottle forecast covering more than 250 beaches;",
-   "link": "https://timesofindia.indiatimes.com/science/earth/australia-has-launched-a-three-day-bluebottle-forecast-covering-more-than-250-beaches-the-ai-model-combines-wind-ocean-currents-and-sting-records-as-lifesavers-treat-about-40000-bluebottle-stings-every-year/articleshow/136446345.cms",
-   "summary": "Cutting-edge AI is now being harnessed to predict the presence of bluebottles on Australian shores. By meticulously examining past sting reports alongside various environmental factors, researchers have crafted a model t",
-   "image": "https://static.toiimg.com/photo/msid-136446593,imgsize-122889.cms",
-   "date": "2026-12-06T23:20:51.354684+00:00",
-   "source": "Times of India (Science)"
   },
   {
    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
