@@ -1,71 +1,9 @@
 {
- "updated": "2026-12-08T07:41:09.717168+00:00",
- "errors": [],
+ "updated": "2026-12-08T20:24:49.563584+00:00",
+ "errors": [
+  "NASA: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
-  {
-   "title": "NASA’s Roman Space Telescope First Images Revealed",
-   "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of th",
-   "image": "",
-   "date": "2026-12-07T23:12:16+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outs",
-   "image": "",
-   "date": "2026-12-07T20:37:09+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp ",
-   "image": "",
-   "date": "2026-12-07T20:36:30+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movi",
-   "image": "",
-   "date": "2026-12-07T20:36:13+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-   "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-   "image": "",
-   "date": "2026-12-07T20:34:40+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-   "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-   "image": "",
-   "date": "2026-12-07T20:32:40+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-   "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-   "image": "",
-   "date": "2026-12-07T20:31:28+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-   "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation ",
-   "image": "",
-   "date": "2026-12-07T20:31:11+00:00",
-   "source": "NASA"
-  },
   {
    "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
    "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
@@ -131,67 +69,67 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
+   "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+   "summary": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
+   "image": "https://cdn.mos.cms.futurecdn.net/WkHd9i7Aj7ZbxURyRsFhMk-1920-80.png",
+   "date": "2026-12-08T20:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Mars was habitable multiple times in its history. Could life still be there?",
+   "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
+   "summary": "Mars has had plentiful opportunities for life to arise over the Red Planet’s long history, but while those opportunities have grown more infrequent, some could still exist, a new review into Mars’ habitability has conclu",
+   "image": "https://cdn.mos.cms.futurecdn.net/i8p6CpVZSDfvjbS9Nm7EhH-1920-80.png",
+   "date": "2026-12-08T19:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+   "summary": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
+   "image": "https://cdn.mos.cms.futurecdn.net/AjxLrgTioZbWTuu6knjwxP-1920-80.jpg",
+   "date": "2026-12-08T17:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
+   "link": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
+   "summary": "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+   "date": "2026-12-08T15:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+   "link": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+   "summary": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
+   "image": "https://cdn.mos.cms.futurecdn.net/sDpeZWhVC83ctf2eEFBy74-1920-80.jpg",
+   "date": "2026-12-08T14:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
+   "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+   "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
+   "image": "https://cdn.mos.cms.futurecdn.net/7XkEDJVaeFuy7e6BH3DPbG-1920-80.png",
+   "date": "2026-12-08T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+   "link": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+   "summary": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
+   "image": "https://cdn.mos.cms.futurecdn.net/29WRSNFLAY3ULbvRcWXu9C-1920-80.jpg",
+   "date": "2026-12-08T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
    "link": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
    "summary": "How to watch \"Klara and the Sun\", the sci-fi adaptation starring Jenna Ortega, Amy Adams and Natasha Lyonne. Cheapest options, where to watch in US, UK, Canada, Australia and beyond.",
    "image": "https://cdn.mos.cms.futurecdn.net/qZPT9CEEyb7eFK4JuBWEEN-1920-80.png",
    "date": "2026-12-08T00:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
-   "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/h4yUQzw7Ys5cZ7xY8jfvpS-1920-80.jpg",
-   "date": "2026-12-07T22:09:30+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
-   "link": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
-   "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
-   "image": "https://cdn.mos.cms.futurecdn.net/mU6Uj6zFSLUib5Rc9gTZVb-1920-80.png",
-   "date": "2026-12-07T21:17:11+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video",
-   "summary": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
-   "image": "https://cdn.mos.cms.futurecdn.net/ueDebJMwxmeBboCMQTizXF-1920-80.png",
-   "date": "2026-12-07T19:55:48+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-   "link": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-   "summary": "China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xgzmukTyAn3XdauLks5hFc-1920-80.jpg",
-   "date": "2026-12-07T17:19:31+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-   "summary": "SpaceX launched 32 satellites to orbit from California on Monday (Dec. 7), kicking off the \"renewal\" of a European internet constellation.",
-   "image": "https://cdn.mos.cms.futurecdn.net/PMq8LJUD9yijEwWvdxhUeG-1920-80.png",
-   "date": "2026-12-07T16:10:08+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
-   "link": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-   "summary": "Russia's Progress 97 cargo spacecraft makes its way to the ISS above Algeria on Nov. 26, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/XQtuNVYbCnfMYkVsHRdLB4-1920-80.jpg",
-   "date": "2026-12-07T15:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-   "link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-   "summary": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Y2b9XP3PZ2w8rCDW9psmjS-1920-80.jpg",
-   "date": "2026-12-07T13:00:00+00:00",
    "source": "Space.com"
   },
   {
@@ -203,19 +141,19 @@
    "source": "ISRO news"
   },
   {
+   "title": "Chandrayaan-4: Isro scientist demonstrates how it will pick up soil from the Moon - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSVdFcmh4OTJEWDBWaW1YMEktVlFERGtVZFhiXzIxZkVwZmhOc24yODZkOUc4MU1TUHFXMF9xendXcEttTG5PRXlMRUFFRU5HYkZTU3RYWm90aXlyYmtlbTk2ZkotOTdlNUIzbThoaTZ6dW9xTW5hYW9Jb3pHUnRhWmFEZHFYZVRyRVV6alc4MjZ6LUlGSnV4T2tZV2hSNjRhUl9mNjVrY2Vpbm1xREozNXlYUXZZdEhwdkxOSk5XWC1vWFEwY3dEeUNaZlJkMlpDVWFFcEZFcjJsZDhvNGdMbEw5dTBpaGJFYUF5T2VBZU9QazjSAfgBQVVfeXFMUHVaSWd5Q3d0RHM2Y2RSajN3ZVZBUmZCOHdjMVpzNng3ZkFSRkoxSGxQNGczcTNOWkNUM1AtWk9FdlJ3UkZJUUNGS0s2MUozYS1TY3h5VGtkcThXTnQ4bi1tTTBVM05lMmlWUTJuNm5BSnNpNThsdWlDbEtNa0RPZU5PcGhqNkY2a19HcWdHLUE4RHFQS0J2azJaT2l2WVAxV2U5SXRQWFJRNGxmMjlDVzhlWm1BVUhyX1JGOWI2aWhOODMzV0lqQlFvMnk0NXl6MWhxel9XdlpGdERiemdtRWdmM2JWRFk2dnJxR1RYLWZ5R2I3bDdVdm4?oc=5",
+   "summary": "Chandrayaan-4: Isro scientist demonstrates how it will pick up soil from the Moon India Today",
+   "image": "",
+   "date": "2026-12-08T08:08:49+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "Significant growth in cryogenic field in India since 1990s: Isro chief - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWNYS1dHRkdrYTRyMjZRejNKU0o2YmdETHZoTk9lUjQxR1RyU0xtZnBtWWlDUjdETkxwemFmanJ4c1pUbmJQY1JqaEZIanZ6LVI5Tk8wS0JENW5VWG5UZHNPYkQwUlBKMnRrWVBZaEpBRTVSN3pWRFlvQkw1al9WVUIwZEFNZWtIQWl1c2ItWVBsVHl3TXAxZDhYNk1hOXB0ZXhaX05nOEFCWTFGTXAta1VMU2lSZlNINTEzd1VOaWpPQ2pZZHFyaG9DeEVWU3PSAdQBQVVfeXFMUGZIVUY2NWlEUGVYWFZzZE5xLTViTm0yeVM2WTJwellHVGtaQ2lwRVVVcTRTR05TSjhwT1M2ZlFKSkVSMVZpX1Y0WXZXcEx1Q3lTbU9ZUXVwYW9oMmFvN1BMUnMzWG9aTE9kOXg2OWZOMWgxS1NVWEZkb1Q0YXZoOE1KOWF0Vm91a2FqdllMYndFSk1zVmE2Q2hOT0hNYUtIQnAzSTdYOFRkX1E2VF9yMjdrTkNFMVNZUzFEU0xOYlFlVlF1UHQ1WEprSjhZT1ZHWk80MEo?oc=5",
    "summary": "Significant growth in cryogenic field in India since 1990s: Isro chief Business Standard",
    "image": "",
    "date": "2026-12-07T07:35:25+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOVhvREFKTGFLb3YtdVQzczVYTUxmMHhlNkk0bWN0SUFYZXBITnFsMkdSRHkwTnRkQ3hCOXZveWFmRlVGSHd0YXhSS28ydWFqQ0M4WXZscTJYcWt1X29KaHoxQTBJRDFDV1dXdUw5SGwtYXlxNnJmWXdPUkhNSmxROElWbmVHdHN5eFNnZWNhOFBfeFR6ZXlCcFdqOHFNbG9wWG5tSXJtNkRsbEJOTzF1TF9TRnk1QmxsN1l5Zm5VcFRmX01qQ00wZF9UZVFudGdNUzNpOWlGanYzVTljY21yeTFn0gHnAUFVX3lxTE9YZ1ltSjNDd09FSDJjLWh6a2FuYThhVUs5ZldhRkl3a00zR0tuVENJdXZLWGl2MjJIeU5lSWFmQU0zaTR2aHdnU1Q0Yy01S2lJY3Q2eXFVbHVRS3AzVEltZzNxYmNXa1hvLW1FLXp5Z2Jfd21ZLXFqRkQyZ1Z6XzZIN09zb2R2VmlMOEtveUV1UGdrbk9aYTNuM3NqZmNKcmk3UU42NlE0ZDJfN0taUE1jVVlmb2ZNV1FCbVIxSnY4S1RXY2xSdHIycW0ydzR0OEhGZ1JZNFFMRmtUdFdpLW8xbWFYTjZTYw?oc=5",
-   "summary": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain India Today",
-   "image": "",
-   "date": "2026-12-07T07:57:20+00:00",
    "source": "ISRO news"
   },
   {
@@ -227,35 +165,35 @@
    "source": "ISRO news"
   },
   {
+   "title": "ISRO Advances Chandrayaan-4, Venus Mission, Space Station Plans; 440+ Startups Enter Space Sector - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZFJhM2ZlSDRZdGQ4b2hSbnN4aG9feUtBTGlVcVpUUnZ0XzhjM2xXMHljSnlPS0w1bU1YdUZwNlJhZ3VJa05jdGhlSDgySFRrVzMyVHFLMlJ1N1FlMXFkTEtZSTJRQTN5U0FIdjMwbWJpRmFOUFBhWnVoaHY5RWZic2QxV0lLZENsQzdJRkF3TFFmWjdWQ2EwMDJJdmRtaGl3bHBaUmdac3psc2wxVTdNRVFPdTBxNGRrVVJWaHRsQjNWMHQ2TzhkaHpGckFpR2ZrQmo0Rm5pcFlLQWk5TExNQUJER1FnNGVPTVpNQkw3MV9kSndwcDFvdzVYb2c?oc=5",
+   "summary": "ISRO Advances Chandrayaan-4, Venus Mission, Space Station Plans; 440+ Startups Enter Space Sector Business Today",
+   "image": "",
+   "date": "2026-12-08T05:23:34+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "From denial to mastery: India’s cryogenic triumph - The Week",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUVpUYWF0ei16QUFBOEljQUM4WGhvZzRqSm1tUURpLW16R2Jqak9ZOWNZOENEaWF6VmJubllyNEt5LUxOSk4zb0lJNDczWWFkSVpTSTVfenlfOWhoS0lobmtEVWhOdm1IWE41NURwMWxSRW5aQWY3VGVqaFVfaE55aHlXVTlFT2txTVlqM2xIOWZqVlczTWxGb3F30gGfAUFVX3lxTFBWb3JrdHhYWkdDQ0czdkV0b1FFUnRqYTZJdjVuUlpoN20zUkVvOEl5VDRkOWVQN25ISUNKcnR5WS1XUmF5Q0pMWTUzci1oTGs5NGwtaWJHUk9TYTVQR0JxN3JLNUNWblA4Yk5JS1IwbFFIdHhBX3VZeGJqTzAxaEY3Mlo3MF9UanptdDhYa0Jsb3VFR2RyeDVDX3lZZnE5RQ?oc=5",
+   "summary": "From denial to mastery: India’s cryogenic triumph The Week",
+   "image": "",
+   "date": "2026-12-08T09:47:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdG5ESXdCSEtkS1phSlk3WjlzYzZXTkV6UWE1WkFQSUY2SHpESnh1emNrbnR1RlVCc3lvUzRQemctV1ZYZHdCMGJQYlFWZzBFN3RRRVFpdWhfdXhVU0FJajhFeWRHUDJBNHQwR2hYVDJXYkpKeV9LSU9jMFhOSU4yRzFrUVMxYkFSa0stUGFuMjFSeTAwbGlxaWNqeTZxSGNNWHNIekJZQkdFbVAxQzZndENYcWNBcnFEczBQV3lrZjNpUHU0dVhtWXpsM1JKanEtUzRDYWpVM0NoMUJVQlZBNtIB5gFBVV95cUxPcVNSZjRvQTZVbXdQSXZtNFViMFJ0aXZFazg0MGZkWVBiWUZwbzZvUHlJQmRoaWtmZlIxWjU4dmpfczVyMndVd1UxaVgwazRMejRQbTFiaGdkQU5GdHhyT2wzWlVGTkNCQWZibm5MYXdxQVItenNiNGNXZ0lzM0V2ejY5U3VMWDRvOTVvendEZ1UtS1VtRm9CTWJQQkVtNTNJMUJ5bUYtUG85U3ZtSk5iTnRMSU13d3dHWXo4Ni1WWDlEdlVGTVllM3loanh4ZHhnRHBJOGMxZEZHVGJXUlJKZTVfUU13dw?oc=5",
+   "summary": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm Moneycontrol.com",
+   "image": "",
+   "date": "2026-12-08T09:13:29+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "ISRO Has Developed 3 Cryogenic Propulsion Systems: Chairman V Narayanan - Deccan Chronicle",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGF2eHBEbzg3NlhCejF1SUJrUHBNY0p2bnFjdkgxLUozQjFZZ3lsb0JRNkhQMlktbDk1V3pBcVRvcTkwWVdzc25MWGotckRxNzlKTVA0MFMtN3VWLVpOTUtnMzBpX2hQanZZeUdyWWZiQm1OaVVfTlFwWWxWcXU0ZFQzLXJOUVJrU0UwNTFvd3ZJTTdzSDlPUlI4cVdnSWhhTS1rZ3dPY9IBrAFBVV95cUxPR0pwMnpLS0dnU2lpcjBfUDNNRV9KSVBtR0oxZW1KXy13N0dYbVVnRHJKMkFqeXJRSzhBelBOY0tBRm1xNDZlbENWTUUwd1l1a0pEb081eU9PYU03N0l0NnNWTGlMbFNwa2tURUNqYWhyTnl3dlN1R3JtampIcjMxYWhKOTd0dlQxYXozQzlrQ0Y5VXlMc2hqSi0yTDhCalhsSWVHY1FyRjFEdVZw?oc=5",
    "summary": "ISRO Has Developed 3 Cryogenic Propulsion Systems: Chairman V Narayanan Deccan Chronicle",
    "image": "",
    "date": "2026-12-07T07:53:06+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "India advanced in cryogenic tech despite denial by foreign nations: ISRO Chairman - EdexLive",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDhjNVRaQ0F6amFZTXhEM0pKcWhfTkpXa1VJbjE4VFZSWUpXR0VrZUU2YjlNc1ZCRjkwV01YbnFnN3B5clR1a0VCc0pubjdGSGdwSFptSUpjUGZjNmJNZ0lJWnRNLWlaX20xRld4UmxfSWUzdGg0RW80d3pKVEpKVzVPcHgyU1V0eXQwSVZMVV9DSlUxSWJjZDhHcXZMaGtrOFNQdXFITEdteF9ac1VZ0gG8AUFVX3lxTFAwS3M3Q2hJWXhsX3JZeXB3LXRsV2dLQ2E2cXZDWUhWakU4a2RWMkQ0Ykhpcnd0cnpEQWp6MVRhaHd1OWdJRm1HVFQtVW9Qc1pGaENibUhlOGVLNGFnUWh5WHFzRmJfWG5NVHdwWUFaa2RlczhqZ0RaZzlkX0dYbzRjbnpxaGw2ejEzQkFiV0RuUTNwMkkxZFowc2kzMGZiVEVfM0tObV9QaWQzVktnMzFHYV9lbk9LSzM3U1hI?oc=5",
-   "summary": "India advanced in cryogenic tech despite denial by foreign nations: ISRO Chairman EdexLive",
-   "image": "",
-   "date": "2026-12-07T16:45:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSExjbmpueTd2SE54NE9jNzkzRzhzZTV5eUpiNGpIeHlEbEdvTThvNVNrM3lPUmNqb1pWTUpOUlBZdUdJU3VpTmRUOVJScFF3UHJJSkhXd3poSjd0anBZejNLVm9OVFZPaUR1VVhub3VUaHNRUTdoSm1SYXE0cXdobVpMZ1hOalJUYTAzNlZYSmdRTGNramhHMlRJM3dmX3lXZmc2SVhVWFRLSHhxR1RMS0FidjMyYkdia0M5VFdyUTZiTERKYlBzenZVa3Z2dUJiOUd5atIB2gFBVV95cUxNZmlwTV8ya0tZcFY2ME9DbXNIYTYxblFzU1RWdWJaczVHZGxGdHBMakgySURRX3F0RTFXQno4ak55cGY1eEVKcG5IbHpvQTY0MGxtbFBZV3dPbG5OcXoyQVN5Q2JBcURlQmdaLTR0SHZjeHpnXzFqLVZRUWxvbjY4UlJVME14Q1hjQVQycVJRT2JiUTlnbDQ3b3Q1NWJ2a3dFUGpJdm1MNDI5RllLcVNhYUgxMXBoYng1OHhReHFHbzYyRkVpUFhTRDJnbnlESWg4MEJrbHRFdDZhQQ?oc=5",
-   "summary": "Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions The Economic Times",
-   "image": "",
-   "date": "2026-12-07T09:31:20+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5",
-   "summary": "ISRO invites Indian industry to develop human spaceflight analog simulation facility The Hindu",
-   "image": "",
-   "date": "2026-11-28T08:00:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -327,7 +265,7 @@
    "link": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
    "summary": "The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.",
    "image": "https://th-i.thgim.com/public/news/national/zc9l6a/article71788375.ece/alternates/LANDSCAPE_1200/IMG-20261207-WA0005_20261207194729_6dc2d0.jpg",
-   "date": "2026-12-07T17:35:29+00:00",
+   "date": "2026-12-08T07:15:42+00:00",
    "source": "The Hindu (Industry)"
   },
   {
@@ -363,19 +301,19 @@
    "source": "The Hindu (Industry)"
   },
   {
-   "title": "BIF bats for more satcom operators; says it ought to boost competition, connectivity",
-   "link": "https://www.thehindu.com/business/Industry/bif-bats-for-more-satcom-operators-says-it-ought-to-boost-competition-connectivity/article71760950.ece",
-   "summary": "T. V. Ramachandran said that satellite communication can improve connectivity in remote regions, particularly where terrestrial networks are difficult to deploy; calls for stronger fixed broadband infrastructure",
-   "image": "https://th-i.thgim.com/public/incoming/x1gz5k/article71761019.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_U3963UEQT_R1562255756_0_3c3b3934-b374-4679-b385-241622e310f7.jpg",
-   "date": "2026-11-30T14:54:55+00:00",
-   "source": "The Hindu (Industry)"
+   "title": "Indian-origin NASA astronaut Anil Menon runs Memphis marathon in space in 3 hours 47 minutes",
+   "link": "https://timesofindia.indiatimes.com/science/space/indian-origin-nasa-astronaut-anil-menon-joined-thousands-of-runners-taking-part-in-a-marathon-in-memphis-while-orbiting-earth-strapped-to-a-treadmill-aboard-the-space-station-he-finished-in-3-hours-and-47-minutes/articleshow/136558388.cms",
+   "summary": "NASA astronaut Anil Menon made history by running the St. Jude Memphis Marathon from aboard the International Space Station. Completing the grueling 26.2 miles in 3 hours and 47 minutes, he highlighted the crucial need f",
+   "image": "https://static.toiimg.com/photo/msid-136558565,imgsize-158126.cms",
+   "date": "2026-12-08T20:24:49.439025+00:00",
+   "source": "Times of India (Science)"
   },
   {
    "title": "Nasa unveils first images from Roman Space Telescope, captures 300m stars in Milky Way",
    "link": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms",
    "summary": "Nasa has unveiled initial images from the Nancy Grace Roman Space Telescope, highlighting its capability to explore the universe. This telescope aims to map cosmic structures, search for exoplanets, and investigate dark ",
    "image": "https://static.toiimg.com/photo/msid-136544462,imgsize-333048.cms",
-   "date": "2026-12-08T07:41:09.642978+00:00",
+   "date": "2026-12-08T20:24:49.439418+00:00",
    "source": "Times of India (Science)"
   },
   {
@@ -383,8 +321,16 @@
    "link": "https://timesofindia.indiatimes.com/science/made-in-india-storage-cylinders-fuelling-uss-outer-space-ambitions/articleshow/136541633.cms",
    "summary": "INOX India is providing cryogenic storage tanks and subcoolers for a significant space program. The tanks are designed for SpaceX's Starship missions, which include satellite deployments and lunar missions. Two tanks hav",
    "image": "https://static.toiimg.com/photo/msid-136541654,imgsize-105612.cms",
-   "date": "2026-12-08T07:41:09.643033+00:00",
+   "date": "2026-12-08T20:24:49.439485+00:00",
    "source": "Times of India (Science)"
+  },
+  {
+   "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+   "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+   "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher pe",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&amp;ssl=1",
+   "date": "2026-12-08T16:09:19+00:00",
+   "source": "SpaceNews"
   },
   {
    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -440,14 +386,6 @@
    "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post",
    "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&amp;ssl=1",
    "date": "2026-12-01T11:00:00+00:00",
-   "source": "SpaceNews"
-  },
-  {
-   "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-   "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-   "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfull",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&amp;ssl=1",
-   "date": "2026-11-30T14:00:00+00:00",
    "source": "SpaceNews"
   }
  ]
