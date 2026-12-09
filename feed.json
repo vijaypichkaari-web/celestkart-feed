@@ -1,9 +1,71 @@
 {
- "updated": "2026-12-08T20:24:49.563584+00:00",
- "errors": [
-  "NASA: HTTP Error 429: Too Many Requests"
- ],
+ "updated": "2026-12-09T05:42:46.632979+00:00",
+ "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+   "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot",
+   "image": "",
+   "date": "2026-12-09T05:05:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Hunting for Hidden Fires in the Amazon",
+   "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+   "image": "",
+   "date": "2026-12-09T05:01:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was ",
+   "image": "",
+   "date": "2026-12-09T02:03:37+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation",
+   "image": "",
+   "date": "2026-12-08T22:09:10+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "December 2026 Satellite Puzzler",
+   "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+   "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+   "image": "",
+   "date": "2026-12-08T22:08:54+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Selects First Vendors for Space Weather Constellation",
+   "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take meas",
+   "image": "",
+   "date": "2026-12-08T21:00:31+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hil",
+   "image": "",
+   "date": "2026-12-08T18:04:11+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble crea",
+   "image": "",
+   "date": "2026-12-08T18:00:51+00:00",
+   "source": "NASA"
+  },
   {
    "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
    "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
@@ -69,6 +131,38 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+   "summary": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter. Here's why the gravity boost flyby mattered for the spacecraft.",
+   "image": "https://cdn.mos.cms.futurecdn.net/B4eePptJEQ7C58cReFeJck-1920-80.jpg",
+   "date": "2026-12-08T22:06:32+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+   "summary": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
+   "image": "https://cdn.mos.cms.futurecdn.net/adCYSpMRvJTeDsXTaMb4LE-1920-80.jpg",
+   "date": "2026-12-08T21:37:02+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+   "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+   "summary": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+   "image": "https://cdn.mos.cms.futurecdn.net/946hfi6JutTE5s5nL4jApA-1920-80.png",
+   "date": "2026-12-08T21:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+   "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+   "summary": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+   "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+   "date": "2026-12-08T20:30:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
    "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
    "summary": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
@@ -101,36 +195,28 @@
    "source": "Space.com"
   },
   {
-   "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
-   "link": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
-   "summary": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
-   "image": "https://cdn.mos.cms.futurecdn.net/sDpeZWhVC83ctf2eEFBy74-1920-80.jpg",
-   "date": "2026-12-08T14:00:00+00:00",
-   "source": "Space.com"
+   "title": "ISRO racing against time for launches - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1ByYzFGLTNoam55RnhBZVFrbWRDSnhPQ2JndjNrMnN2bDFtSkpnSUVSZS11c0tTTU5DZFNCM09QQVRYOHpDWDVJYVR5cWpxNU1rd2NCYS1ObWREWnc4XzNqRFd4eEhuSGFIZVJRVU9ad0pFcnlScUVxSWRwbXJYN2h0UG1iNktBVnVCTUFiRGRiYk5hSkRFSEJpcTFXZE1T0gGuAUFVX3lxTFBiYUU1WjJUbnJGckJXa0NQdWlseDU1c2IyWmo0Znd0Tk96QzlWV2tqTXRZeUFTRWw4YzF5X09zV1hia2NIaFVGRXAtZE9hNmZxdTBDY0JvWlJnaTBkMUFmMlFITnJEZGhVTlJ5OG01UEVyVGxxVzdYM1V1QWRLM2FUY2lSVE5sWXJhYW9pLTBjcHpDVmQtczB6ZTA3TmlMdXVydE10bkZUZ1ozYVVfUQ?oc=5",
+   "summary": "ISRO racing against time for launches The New Indian Express",
+   "image": "",
+   "date": "2026-12-09T00:47:31+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-   "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-   "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
-   "image": "https://cdn.mos.cms.futurecdn.net/7XkEDJVaeFuy7e6BH3DPbG-1920-80.png",
-   "date": "2026-12-08T13:00:00+00:00",
-   "source": "Space.com"
+   "title": "Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSExjbmpueTd2SE54NE9jNzkzRzhzZTV5eUpiNGpIeHlEbEdvTThvNVNrM3lPUmNqb1pWTUpOUlBZdUdJU3VpTmRUOVJScFF3UHJJSkhXd3poSjd0anBZejNLVm9OVFZPaUR1VVhub3VUaHNRUTdoSm1SYXE0cXdobVpMZ1hOalJUYTAzNlZYSmdRTGNramhHMlRJM3dmX3lXZmc2SVhVWFRLSHhxR1RMS0FidjMyYkdia0M5VFdyUTZiTERKYlBzenZVa3Z2dUJiOUd5atIB2gFBVV95cUxNZmlwTV8ya0tZcFY2ME9DbXNIYTYxblFzU1RWdWJaczVHZGxGdHBMakgySURRX3F0RTFXQno4ak55cGY1eEVKcG5IbHpvQTY0MGxtbFBZV3dPbG5OcXoyQVN5Q2JBcURlQmdaLTR0SHZjeHpnXzFqLVZRUWxvbjY4UlJVME14Q1hjQVQycVJRT2JiUTlnbDQ3b3Q1NWJ2a3dFUGpJdm1MNDI5RllLcVNhYUgxMXBoYng1OHhReHFHbzYyRkVpUFhTRDJnbnlESWg4MEJrbHRFdDZhQQ?oc=5",
+   "summary": "Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions The Economic Times",
+   "image": "",
+   "date": "2026-12-07T09:31:20+00:00",
+   "source": "ISRO news"
   },
   {
-   "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
-   "link": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
-   "summary": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
-   "image": "https://cdn.mos.cms.futurecdn.net/29WRSNFLAY3ULbvRcWXu9C-1920-80.jpg",
-   "date": "2026-12-08T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
-   "link": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
-   "summary": "How to watch \"Klara and the Sun\", the sci-fi adaptation starring Jenna Ortega, Amy Adams and Natasha Lyonne. Cheapest options, where to watch in US, UK, Canada, Australia and beyond.",
-   "image": "https://cdn.mos.cms.futurecdn.net/qZPT9CEEyb7eFK4JuBWEEN-1920-80.png",
-   "date": "2026-12-08T00:00:00+00:00",
-   "source": "Space.com"
+   "title": "ISRO Advances Chandrayaan-4, Venus Mission, Space Station Plans; 440+ Startups Enter Space Sector - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZFJhM2ZlSDRZdGQ4b2hSbnN4aG9feUtBTGlVcVpUUnZ0XzhjM2xXMHljSnlPS0w1bU1YdUZwNlJhZ3VJa05jdGhlSDgySFRrVzMyVHFLMlJ1N1FlMXFkTEtZSTJRQTN5U0FIdjMwbWJpRmFOUFBhWnVoaHY5RWZic2QxV0lLZENsQzdJRkF3TFFmWjdWQ2EwMDJJdmRtaGl3bHBaUmdac3psc2wxVTdNRVFPdTBxNGRrVVJWaHRsQjNWMHQ2TzhkaHpGckFpR2ZrQmo0Rm5pcFlLQWk5TExNQUJER1FnNGVPTVpNQkw3MV9kSndwcDFvdzVYb2c?oc=5",
+   "summary": "ISRO Advances Chandrayaan-4, Venus Mission, Space Station Plans; 440+ Startups Enter Space Sector Business Today",
+   "image": "",
+   "date": "2026-12-08T05:23:34+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "A special journey fom ISRO to cricket ft. Vijay Srinivasan PS - BCCI",
@@ -138,6 +224,22 @@
    "summary": "A special journey fom ISRO to cricket ft. Vijay Srinivasan PS BCCI",
    "image": "",
    "date": "2026-12-03T15:30:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Isro to outsource assembly, integration & testing of 30 satellites - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDdFSERlUGJhdzlKUVBTZlVFZXJydlozMXU4aGdpRHpWYzc1TkNpbDRqTWJ1bEFHVVliS3VrVk9kcmVXR2M2bElhSmdaRzNlM2l0TnZIbURORWZ2R3pUTUxscUdCOWFTNlE1OGwtU0N3a3djTGQwdlg0V0M4OE15Rmo4SVZ6MXFLOVJaOFZOdU1Ka2ZmZ3dPVmd6anhRNmFwdkZmeHhHaFliaElRMFZBTzdDWUxsMzJ1QWdnZElmOVIwcVZJRVNqQ3N2YmRQd9IB0wFBVV95cUxOd3dxRGJVYnlfSUIzd2lQQkZvVS1NU1RRTVQ5UjBXUHFtbms2UkhkX0RkMkRPT21HRGs2dFpqeXhBVy1COEJMdWFjano4aEV1bHp6MzBndUt0T1NvZGhpNHREaElOcGZmZndFR2w0ME52TWh4b1FtbnBjZ2Y5YkN1azA3ZWJBVDVUOUFSY2Jxc0lrZ0QxRlBLaVZXb1NfSGh1VHBsZzA3U2hYcVBDT181UmRKZEtOTEtucXpuWTJsTGdkQnNGUUpsTm1abzB4TjNWSjBz?oc=5",
+   "summary": "Isro to outsource assembly, integration & testing of 30 satellites The Times of India",
+   "image": "",
+   "date": "2026-12-08T22:49:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO RISAT-1 satellite that aided surgical strikes, Balakot planning falls back to Earth after 14 years in - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSldBb3o4a0JKMVlXQUp4SG1FamtnUXBscVdNc0lrcG5HNXZEOFBLbW1JM1JFVmRla0pMSzk3OWdzUkRpVlVjNUIxSHRTZFRtVVMtbVBYclpQQlJOWk1hTUZZTnBEMFBQNFFJaWFROVRFMmtqY2hIeEg4Ujh4ZHlNZWw0bDV0dlFFRnlhSldEYS0ydG50SjMzMFZhbkQ0RWZKRkVSR3pZYXJVLVpKSE5VdDZLMWc1d3NCN1BkRUYwUW9DbW10QzQ5TERPazBrTGFLZTR2TmN4RVV6ZmJDZERNbEw5SmJEbEg0akZlM2FtSVJoSWxwcFE1ZjIwa0FKZ0t4cEJhX3ZtR29ZZ9IBjwJBVV95cUxOdUZUY2t2MWZ4VVY0VE91ZXhmTExLQjlnbTAzWmxaVmdkZWg1Z0hzeEJFbFJZWEp2dkJuMGdzVVk0WThkaVQ1X2dRcnd3cC1Yc1I3SHRPUjVWSHhlMGE0aXRkWk5scUNfbTVOYlROdlJwWTlvWlNxU053U2M2TFl2VkpyV3hEMFdLY0FHVDVaUVRjRTNSNFFPS1NHSkludndkZWRqVmQ5Ql9Lb1VuT2s1YmlCVHcwelFzVkpwS3hqdWRIWkRkYmZZLXBLZDJ5QUZZSDZJcHlTS0J1LXlHRlFCNDFtem9ZZnJmREV0NDd4RWlaTVZUanJhTDljekNjRndDazI3Rk5ZdERRaW9HR2JR?oc=5",
+   "summary": "ISRO RISAT-1 satellite that aided surgical strikes, Balakot planning falls back to Earth after 14 years in The Economic Times",
+   "image": "",
+   "date": "2026-12-08T03:59:06+00:00",
    "source": "ISRO news"
   },
   {
@@ -154,46 +256,6 @@
    "summary": "Significant growth in cryogenic field in India since 1990s: Isro chief Business Standard",
    "image": "",
    "date": "2026-12-07T07:35:25+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO RISAT-1 satellite that aided surgical strikes, Balakot planning falls back to Earth after 14 years in - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSldBb3o4a0JKMVlXQUp4SG1FamtnUXBscVdNc0lrcG5HNXZEOFBLbW1JM1JFVmRla0pMSzk3OWdzUkRpVlVjNUIxSHRTZFRtVVMtbVBYclpQQlJOWk1hTUZZTnBEMFBQNFFJaWFROVRFMmtqY2hIeEg4Ujh4ZHlNZWw0bDV0dlFFRnlhSldEYS0ydG50SjMzMFZhbkQ0RWZKRkVSR3pZYXJVLVpKSE5VdDZLMWc1d3NCN1BkRUYwUW9DbW10QzQ5TERPazBrTGFLZTR2TmN4RVV6ZmJDZERNbEw5SmJEbEg0akZlM2FtSVJoSWxwcFE1ZjIwa0FKZ0t4cEJhX3ZtR29ZZ9IBjwJBVV95cUxOdUZUY2t2MWZ4VVY0VE91ZXhmTExLQjlnbTAzWmxaVmdkZWg1Z0hzeEJFbFJZWEp2dkJuMGdzVVk0WThkaVQ1X2dRcnd3cC1Yc1I3SHRPUjVWSHhlMGE0aXRkWk5scUNfbTVOYlROdlJwWTlvWlNxU053U2M2TFl2VkpyV3hEMFdLY0FHVDVaUVRjRTNSNFFPS1NHSkludndkZWRqVmQ5Ql9Lb1VuT2s1YmlCVHcwelFzVkpwS3hqdWRIWkRkYmZZLXBLZDJ5QUZZSDZJcHlTS0J1LXlHRlFCNDFtem9ZZnJmREV0NDd4RWlaTVZUanJhTDljekNjRndDazI3Rk5ZdERRaW9HR2JR?oc=5",
-   "summary": "ISRO RISAT-1 satellite that aided surgical strikes, Balakot planning falls back to Earth after 14 years in The Economic Times",
-   "image": "",
-   "date": "2026-12-08T03:59:06+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO Advances Chandrayaan-4, Venus Mission, Space Station Plans; 440+ Startups Enter Space Sector - Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZFJhM2ZlSDRZdGQ4b2hSbnN4aG9feUtBTGlVcVpUUnZ0XzhjM2xXMHljSnlPS0w1bU1YdUZwNlJhZ3VJa05jdGhlSDgySFRrVzMyVHFLMlJ1N1FlMXFkTEtZSTJRQTN5U0FIdjMwbWJpRmFOUFBhWnVoaHY5RWZic2QxV0lLZENsQzdJRkF3TFFmWjdWQ2EwMDJJdmRtaGl3bHBaUmdac3psc2wxVTdNRVFPdTBxNGRrVVJWaHRsQjNWMHQ2TzhkaHpGckFpR2ZrQmo0Rm5pcFlLQWk5TExNQUJER1FnNGVPTVpNQkw3MV9kSndwcDFvdzVYb2c?oc=5",
-   "summary": "ISRO Advances Chandrayaan-4, Venus Mission, Space Station Plans; 440+ Startups Enter Space Sector Business Today",
-   "image": "",
-   "date": "2026-12-08T05:23:34+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "From denial to mastery: India’s cryogenic triumph - The Week",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUVpUYWF0ei16QUFBOEljQUM4WGhvZzRqSm1tUURpLW16R2Jqak9ZOWNZOENEaWF6VmJubllyNEt5LUxOSk4zb0lJNDczWWFkSVpTSTVfenlfOWhoS0lobmtEVWhOdm1IWE41NURwMWxSRW5aQWY3VGVqaFVfaE55aHlXVTlFT2txTVlqM2xIOWZqVlczTWxGb3F30gGfAUFVX3lxTFBWb3JrdHhYWkdDQ0czdkV0b1FFUnRqYTZJdjVuUlpoN20zUkVvOEl5VDRkOWVQN25ISUNKcnR5WS1XUmF5Q0pMWTUzci1oTGs5NGwtaWJHUk9TYTVQR0JxN3JLNUNWblA4Yk5JS1IwbFFIdHhBX3VZeGJqTzAxaEY3Mlo3MF9UanptdDhYa0Jsb3VFR2RyeDVDX3lZZnE5RQ?oc=5",
-   "summary": "From denial to mastery: India’s cryogenic triumph The Week",
-   "image": "",
-   "date": "2026-12-08T09:47:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdG5ESXdCSEtkS1phSlk3WjlzYzZXTkV6UWE1WkFQSUY2SHpESnh1emNrbnR1RlVCc3lvUzRQemctV1ZYZHdCMGJQYlFWZzBFN3RRRVFpdWhfdXhVU0FJajhFeWRHUDJBNHQwR2hYVDJXYkpKeV9LSU9jMFhOSU4yRzFrUVMxYkFSa0stUGFuMjFSeTAwbGlxaWNqeTZxSGNNWHNIekJZQkdFbVAxQzZndENYcWNBcnFEczBQV3lrZjNpUHU0dVhtWXpsM1JKanEtUzRDYWpVM0NoMUJVQlZBNtIB5gFBVV95cUxPcVNSZjRvQTZVbXdQSXZtNFViMFJ0aXZFazg0MGZkWVBiWUZwbzZvUHlJQmRoaWtmZlIxWjU4dmpfczVyMndVd1UxaVgwazRMejRQbTFiaGdkQU5GdHhyT2wzWlVGTkNCQWZibm5MYXdxQVItenNiNGNXZ0lzM0V2ejY5U3VMWDRvOTVvendEZ1UtS1VtRm9CTWJQQkVtNTNJMUJ5bUYtUG85U3ZtSk5iTnRMSU13d3dHWXo4Ni1WWDlEdlVGTVllM3loanh4ZHhnRHBJOGMxZEZHVGJXUlJKZTVfUU13dw?oc=5",
-   "summary": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm Moneycontrol.com",
-   "image": "",
-   "date": "2026-12-08T09:13:29+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO Has Developed 3 Cryogenic Propulsion Systems: Chairman V Narayanan - Deccan Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGF2eHBEbzg3NlhCejF1SUJrUHBNY0p2bnFjdkgxLUozQjFZZ3lsb0JRNkhQMlktbDk1V3pBcVRvcTkwWVdzc25MWGotckRxNzlKTVA0MFMtN3VWLVpOTUtnMzBpX2hQanZZeUdyWWZiQm1OaVVfTlFwWWxWcXU0ZFQzLXJOUVJrU0UwNTFvd3ZJTTdzSDlPUlI4cVdnSWhhTS1rZ3dPY9IBrAFBVV95cUxPR0pwMnpLS0dnU2lpcjBfUDNNRV9KSVBtR0oxZW1KXy13N0dYbVVnRHJKMkFqeXJRSzhBelBOY0tBRm1xNDZlbENWTUUwd1l1a0pEb081eU9PYU03N0l0NnNWTGlMbFNwa2tURUNqYWhyTnl3dlN1R3JtampIcjMxYWhKOTd0dlQxYXozQzlrQ0Y5VXlMc2hqSi0yTDhCalhsSWVHY1FyRjFEdVZw?oc=5",
-   "summary": "ISRO Has Developed 3 Cryogenic Propulsion Systems: Chairman V Narayanan Deccan Chronicle",
-   "image": "",
-   "date": "2026-12-07T07:53:06+00:00",
    "source": "ISRO news"
   },
   {
@@ -261,6 +323,14 @@
    "source": "The Hindu (Science)"
   },
   {
+   "title": "Microsoft wants governments to have power to block dangerous AI models before launch",
+   "link": "https://www.thehindu.com/business/Industry/microsoft-wants-governments-to-have-power-to-block-dangerous-ai-models-before-launch/article71792840.ece",
+   "summary": "Brad Smith warns AI is slipping beyond human control, with systems evading monitoring and enabling increasingly potent cyberattacks; calls for mandatory government safety evaluations of frontier models",
+   "image": "https://th-i.thgim.com/public/incoming/wb2hlc/article71794109.ece/alternates/LANDSCAPE_1200/2026-12-08T120016Z_976230605_RC2VOJAWLVWI_RTRMADP_3_AI-MICROSOFT-SMITH.JPG",
+   "date": "2026-12-09T03:54:56+00:00",
+   "source": "The Hindu (Industry)"
+  },
+  {
    "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
    "link": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
    "summary": "The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.",
@@ -305,23 +375,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/indian-origin-nasa-astronaut-anil-menon-joined-thousands-of-runners-taking-part-in-a-marathon-in-memphis-while-orbiting-earth-strapped-to-a-treadmill-aboard-the-space-station-he-finished-in-3-hours-and-47-minutes/articleshow/136558388.cms",
    "summary": "NASA astronaut Anil Menon made history by running the St. Jude Memphis Marathon from aboard the International Space Station. Completing the grueling 26.2 miles in 3 hours and 47 minutes, he highlighted the crucial need f",
    "image": "https://static.toiimg.com/photo/msid-136558565,imgsize-158126.cms",
-   "date": "2026-12-08T20:24:49.439025+00:00",
-   "source": "Times of India (Science)"
-  },
-  {
-   "title": "Nasa unveils first images from Roman Space Telescope, captures 300m stars in Milky Way",
-   "link": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms",
-   "summary": "Nasa has unveiled initial images from the Nancy Grace Roman Space Telescope, highlighting its capability to explore the universe. This telescope aims to map cosmic structures, search for exoplanets, and investigate dark ",
-   "image": "https://static.toiimg.com/photo/msid-136544462,imgsize-333048.cms",
-   "date": "2026-12-08T20:24:49.439418+00:00",
-   "source": "Times of India (Science)"
-  },
-  {
-   "title": "Made-in-India storage cylinders fuelling US’s outer space ambitions",
-   "link": "https://timesofindia.indiatimes.com/science/made-in-india-storage-cylinders-fuelling-uss-outer-space-ambitions/articleshow/136541633.cms",
-   "summary": "INOX India is providing cryogenic storage tanks and subcoolers for a significant space program. The tanks are designed for SpaceX's Starship missions, which include satellite deployments and lunar missions. Two tanks hav",
-   "image": "https://static.toiimg.com/photo/msid-136541654,imgsize-105612.cms",
-   "date": "2026-12-08T20:24:49.439485+00:00",
+   "date": "2026-12-09T05:42:46.618672+00:00",
    "source": "Times of India (Science)"
   },
   {
