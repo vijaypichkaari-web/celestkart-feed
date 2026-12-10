@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-09T20:55:16.163421+00:00",
+ "updated": "2026-12-10T09:34:32.187373+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
+   "image": "",
+   "date": "2026-12-10T05:05:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "A Wet Turnaround for the Four Corners",
+   "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+   "image": "",
+   "date": "2026-12-10T05:01:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+   "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study",
+   "image": "",
+   "date": "2026-12-09T23:16:19+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial provide",
+   "image": "",
+   "date": "2026-12-09T21:58:09+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+   "image": "",
+   "date": "2026-12-09T20:41:16+00:00",
+   "source": "NASA"
+  },
   {
    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
    "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
@@ -27,44 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "A Colorful View from the International Space Station",
-   "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-   "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the sp",
+   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+   "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.",
    "image": "",
-   "date": "2026-12-09T18:50:48+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-   "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-   "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. ",
-   "image": "",
-   "date": "2026-12-09T18:14:54+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-   "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-   "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’",
-   "image": "",
-   "date": "2026-12-09T17:33:54+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This s",
-   "image": "",
-   "date": "2026-12-09T17:30:08+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Europa Clipper Captures Crescent Earth",
-   "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-   "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Ear",
-   "image": "",
-   "date": "2026-12-09T17:29:13+00:00",
-   "source": "NASA"
+   "date": "2026-12-10T02:03:43+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
@@ -123,12 +131,20 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-   "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-   "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday,",
-   "image": "",
-   "date": "2026-11-28T19:17:04+00:00",
-   "source": "Spaceflight Now"
+   "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
+   "summary": "\"It does feel like we could really win an award with this one\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/3LUbd4wCK9YbcEks3JY6K6-1920-80.png",
+   "date": "2026-12-09T22:37:30+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
+   "summary": "On Dec. 9, 2006, the first-ever Swedish astronaut launched to the International Space Station. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/VQYYzd4BCgY3ny2XCAWvFD-1920-80.jpg",
+   "date": "2026-12-09T21:03:22+00:00",
+   "source": "Space.com"
   },
   {
    "title": "SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video)",
@@ -163,9 +179,9 @@
    "source": "Space.com"
   },
   {
-   "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+   "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
    "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
-   "summary": "The two spacecraft that comprise the BepiColombo mission are scheduled to separate in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
+   "summary": "The two spacecraft that comprise the BepiColombo mission separated in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
    "image": "https://cdn.mos.cms.futurecdn.net/5BHEyFQ47fQz56hRnnohgk-1920-80.jpg",
    "date": "2026-12-09T17:00:00+00:00",
    "source": "Space.com"
@@ -179,20 +195,12 @@
    "source": "Space.com"
   },
   {
-   "title": "Spacecraft snaps a selfie with Mercury's north pole | Space photo of the day for Dec. 9, 2026",
-   "link": "https://www.space.com/astronomy/mercury/spacecraft-snaps-a-selfie-with-mercurys-north-pole-space-photo-of-the-day-for-dec-9-2026",
-   "summary": "BepiColombo snapped a selfie above Mercury's northern pole region on January 8, 2025.",
-   "image": "https://cdn.mos.cms.futurecdn.net/bdog7iTh3MSqzhKUJPYqJL-1920-80.png",
-   "date": "2026-12-09T15:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
-   "link": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
-   "summary": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
-   "image": "https://cdn.mos.cms.futurecdn.net/XSFinYL8EUbVn7vAnd8ETF-1920-80.jpg",
-   "date": "2026-12-09T13:00:00+00:00",
-   "source": "Space.com"
+   "title": "India's eyes in the sky: How Isro's satellites power your everyday life - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdmhBY0QwVkp0Q1M4dzdnOG5wYUJkYVBOYWdQcGxndmw5V0gzV0lTTFF6THBoYzdCNFpEMURqRmFfNlo4b0k4ZTM1UGozNWRDQU00bVVSb0phcTN3aHh4WmVKRkM5LTJ0bXJqZm00S0tqcF9xcWRuSmp6blNpQjIyMkE2aGhrS1ZPbEZvaFJza2tOandidlJxM0NVUkJTT2x3ZGlISmhOMG92RFZEcmFkcVBtR3k2RTNwMmU5VVVCZ2J6TzdxMkR5RUl6NjkzajBNUGRsVU9JczBvTm1vSGtyRWJyOW5aNU9Pb0YwSHlQMnFjZ2dUNVlZ?oc=5",
+   "summary": "India's eyes in the sky: How Isro's satellites power your everyday life The Times of India",
+   "image": "",
+   "date": "2026-12-10T08:25:16+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru - The Hindu",
@@ -211,19 +219,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "Isro to outsource assembly, integration & testing of 30 satellites - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDdFSERlUGJhdzlKUVBTZlVFZXJydlozMXU4aGdpRHpWYzc1TkNpbDRqTWJ1bEFHVVliS3VrVk9kcmVXR2M2bElhSmdaRzNlM2l0TnZIbURORWZ2R3pUTUxscUdCOWFTNlE1OGwtU0N3a3djTGQwdlg0V0M4OE15Rmo4SVZ6MXFLOVJaOFZOdU1Ka2ZmZ3dPVmd6anhRNmFwdkZmeHhHaFliaElRMFZBTzdDWUxsMzJ1QWdnZElmOVIwcVZJRVNqQ3N2YmRQd9IB0wFBVV95cUxOd3dxRGJVYnlfSUIzd2lQQkZvVS1NU1RRTVQ5UjBXUHFtbms2UkhkX0RkMkRPT21HRGs2dFpqeXhBVy1COEJMdWFjano4aEV1bHp6MzBndUt0T1NvZGhpNHREaElOcGZmZndFR2w0ME52TWh4b1FtbnBjZ2Y5YkN1azA3ZWJBVDVUOUFSY2Jxc0lrZ0QxRlBLaVZXb1NfSGh1VHBsZzA3U2hYcVBDT181UmRKZEtOTEtucXpuWTJsTGdkQnNGUUpsTm1abzB4TjNWSjBz?oc=5",
-   "summary": "Isro to outsource assembly, integration & testing of 30 satellites The Times of India",
+   "title": "Land For ISRO's Scientific Research Is An Investment In India's Future: Karnataka High Court Upholds Land ... - Live Law",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVZxcHFNSHNkMkplRUVhWHVGM25GUlNkZGtuLWt0RHRCS2w5bTFnX2tFLVBNQXdyZ080c0o1MnQxNXZLRi11SXcxWndZb3N3cFotdFZSWlV6elJ1SDZEdC1jTFJCSzFhODBHUHZFTEIwUkdIdks2c0JmUG9CSFFWUm9Xb1RsbXNqTy1reHJUMW5qVjJrd2QxSmdvU2pzOGN3RUF5V1NrS0I0RkNXWW0tTkk0ZjdOWXB0dFVOTlkxTkRQeEdCbjZWbnJSVVJscnJRanFIcE93YVhqTGhQTG0tcm5FNDZFZlJZMHAxYVR0RdIB9AFBVV95cUxOX3RtcTFPc0t0OHU5aDRZeWlONFhZdnRfTlcxMzhvb1k3NEREaU5lTk82cHJkSlhmZWY4SGI0aGNtYUlzZGc1T1JmZVRyaW5sMmVLX1JxYXZKUGMzV0FnU01EQlQ0em9nS19UX1R5RmFiNlc5TnNSamE1S2s3V3pQWlB0RmtOMmRaU25JVnhCMHRvOWZUUlVmUWgyNVU0amszSmwtWEFlWTdhbGpEeEpSUFZtUGJkdTVZc1Bhb2xza1FyZjNQX0dOR1AtZ203Sk9uTVBqWUlJR3JuWFI2TEZzMWZDNlRxZ1k3Mkx3R3NqbUVEakpT?oc=5",
+   "summary": "Land For ISRO's Scientific Research Is An Investment In India's Future: Karnataka High Court Upholds Land ... Live Law",
    "image": "",
-   "date": "2026-12-08T22:49:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Chandrayaan-4: Isro scientist demonstrates how it will pick up soil from the Moon - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSVdFcmh4OTJEWDBWaW1YMEktVlFERGtVZFhiXzIxZkVwZmhOc24yODZkOUc4MU1TUHFXMF9xendXcEttTG5PRXlMRUFFRU5HYkZTU3RYWm90aXlyYmtlbTk2ZkotOTdlNUIzbThoaTZ6dW9xTW5hYW9Jb3pHUnRhWmFEZHFYZVRyRVV6alc4MjZ6LUlGSnV4T2tZV2hSNjRhUl9mNjVrY2Vpbm1xREozNXlYUXZZdEhwdkxOSk5XWC1vWFEwY3dEeUNaZlJkMlpDVWFFcEZFcjJsZDhvNGdMbEw5dTBpaGJFYUF5T2VBZU9QazjSAfgBQVVfeXFMUHVaSWd5Q3d0RHM2Y2RSajN3ZVZBUmZCOHdjMVpzNng3ZkFSRkoxSGxQNGczcTNOWkNUM1AtWk9FdlJ3UkZJUUNGS0s2MUozYS1TY3h5VGtkcThXTnQ4bi1tTTBVM05lMmlWUTJuNm5BSnNpNThsdWlDbEtNa0RPZU5PcGhqNkY2a19HcWdHLUE4RHFQS0J2azJaT2l2WVAxV2U5SXRQWFJRNGxmMjlDVzhlWm1BVUhyX1JGOWI2aWhOODMzV0lqQlFvMnk0NXl6MWhxel9XdlpGdERiemdtRWdmM2JWRFk2dnJxR1RYLWZ5R2I3bDdVdm4?oc=5",
-   "summary": "Chandrayaan-4: Isro scientist demonstrates how it will pick up soil from the Moon India Today",
-   "image": "",
-   "date": "2026-12-08T08:08:49+00:00",
+   "date": "2026-12-10T05:50:54+00:00",
    "source": "ISRO news"
   },
   {
@@ -235,11 +235,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO chief flags India's big leap in cryogenic technology - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejdyajZKRTltUEpJMXY4amR3amNvZ21VUWJkRG92WWtET19fbEZLVGxtbWc4Y0Y2Tlg1NUNlX3JmZ2QzdUwzV3dJVjdwUF95M2RiXzMtZDQwMV9vTGNHamk2U2Y1MHBVNzF0ekdWblVzX3BxTUtqYUZUZHl0R25udnJlR0RJYUh1UE1FMWFwUl93MEFISVFIc3Z3R1pNWmpXNW5Kd2FvaDhjVWt5UjhGSEd4Z2hnZHNwTGhnMXVjQlPSAcYBQVVfeXFMT0dMWk5wVlhsR0p3TkcwSXMxbDRrZTlYYm54ZEprbEdneG9TTGNXZkhicm91RXowNXByUFp6NjFwU280dUQyVXRlaFVXakxUNTlKTEpGeHkybXlEWXpSbElvalRjTzlJakNBcnEwMGRaU0p6Z0xSREFvUVhCOUxPNW9VTGlQbE9LNk9sZnYzWVhXV0lmdXQ2NlU5TVlkc2pRQVJlbW15WU5LYWFUTTFMUnRrRU5pbWROS0pkdHNPc09uMUFYck53?oc=5",
-   "summary": "ISRO chief flags India's big leap in cryogenic technology The Economic Times",
+   "title": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOVhvREFKTGFLb3YtdVQzczVYTUxmMHhlNkk0bWN0SUFYZXBITnFsMkdSRHkwTnRkQ3hCOXZveWFmRlVGSHd0YXhSS28ydWFqQ0M4WXZscTJYcWt1X29KaHoxQTBJRDFDV1dXdUw5SGwtYXlxNnJmWXdPUkhNSmxROElWbmVHdHN5eFNnZWNhOFBfeFR6ZXlCcFdqOHFNbG9wWG5tSXJtNkRsbEJOTzF1TF9TRnk1QmxsN1l5Zm5VcFRmX01qQ00wZF9UZVFudGdNUzNpOWlGanYzVTljY21yeTFn0gHnAUFVX3lxTE9YZ1ltSjNDd09FSDJjLWh6a2FuYThhVUs5ZldhRkl3a00zR0tuVENJdXZLWGl2MjJIeU5lSWFmQU0zaTR2aHdnU1Q0Yy01S2lJY3Q2eXFVbHVRS3AzVEltZzNxYmNXa1hvLW1FLXp5Z2Jfd21ZLXFqRkQyZ1Z6XzZIN09zb2R2VmlMOEtveUV1UGdrbk9aYTNuM3NqZmNKcmk3UU42NlE0ZDJfN0taUE1jVVlmb2ZNV1FCbVIxSnY4S1RXY2xSdHIycW0ydzR0OEhGZ1JZNFFMRmtUdFdpLW8xbWFYTjZTYw?oc=5",
+   "summary": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain India Today",
    "image": "",
-   "date": "2026-12-07T07:26:39+00:00",
+   "date": "2026-12-07T07:57:20+00:00",
    "source": "ISRO news"
   },
   {
@@ -251,12 +251,20 @@
    "source": "ISRO news"
   },
   {
-   "title": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOVhvREFKTGFLb3YtdVQzczVYTUxmMHhlNkk0bWN0SUFYZXBITnFsMkdSRHkwTnRkQ3hCOXZveWFmRlVGSHd0YXhSS28ydWFqQ0M4WXZscTJYcWt1X29KaHoxQTBJRDFDV1dXdUw5SGwtYXlxNnJmWXdPUkhNSmxROElWbmVHdHN5eFNnZWNhOFBfeFR6ZXlCcFdqOHFNbG9wWG5tSXJtNkRsbEJOTzF1TF9TRnk1QmxsN1l5Zm5VcFRmX01qQ00wZF9UZVFudGdNUzNpOWlGanYzVTljY21yeTFn0gHnAUFVX3lxTE9YZ1ltSjNDd09FSDJjLWh6a2FuYThhVUs5ZldhRkl3a00zR0tuVENJdXZLWGl2MjJIeU5lSWFmQU0zaTR2aHdnU1Q0Yy01S2lJY3Q2eXFVbHVRS3AzVEltZzNxYmNXa1hvLW1FLXp5Z2Jfd21ZLXFqRkQyZ1Z6XzZIN09zb2R2VmlMOEtveUV1UGdrbk9aYTNuM3NqZmNKcmk3UU42NlE0ZDJfN0taUE1jVVlmb2ZNV1FCbVIxSnY4S1RXY2xSdHIycW0ydzR0OEhGZ1JZNFFMRmtUdFdpLW8xbWFYTjZTYw?oc=5",
-   "summary": "Isro satellite captures cyclone-like buildup. India, Sri Lanka brace for rain India Today",
+   "title": "ISRO gets Karnataka HC approval for expansion in Devanahalli - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFY2aTRRR042WVQtY0g0akt5OWxkLUdoMmJlSkMwN2p6MXRELUFCT1ozd20zRjB4YnlobWxkZzBhdkZtVURSTGMtUGVrZmlSeFlKUVQtMjJCTDhrZHRYdHJ0U3dfN0oyc3dXTWVPalpBYlNUeDN0NXZtSlpDdEtoR0o1LVNtZ3JrUlFEWDdIQTdYaTdodDBWZlF1bGNTZnRPdzE0R3ZZVDdWUzVuV3UxX1dfekQwOUNycFJndVJTZ9IBzAFBVV95cUxNZm1sVkNlVU9TRDBsd1Aza183WmF6ektIZEQteGU2U2hCbzVJYzNSTmU0NVA4eE1PVTF6UlUxTC1yLU91c3hTbl9xcS1FR1hLTHFIclM5d3M3WnRsemVzUXpFOHZsMHlmemFNWnM1ZjZ0bzM5WFhFaDhySGZ4eXV3ckUxTm4yQUhXdXViT0FBUFNKeXhQbmhtR1Z2ZGRMZFhaTFZVQmRJeFJEd0ttNHlEbE43NDZLOUthR3QzdGJjaVg5T1llSUZQRFBpZDQ?oc=5",
+   "summary": "ISRO gets Karnataka HC approval for expansion in Devanahalli The New Indian Express",
    "image": "",
-   "date": "2026-12-07T07:57:20+00:00",
+   "date": "2026-12-10T02:01:23+00:00",
    "source": "ISRO news"
+  },
+  {
+   "title": "Resistance mounts to SpaceX Starmind megaconstellation of 1M satellites",
+   "link": "https://www.thehindu.com/sci-tech/science/resistance-mounts-to-spacex-starmind-megaconstellation-of-1m-satellites/article71798431.ece",
+   "summary": "The International Astronomical Union has warned that Starmind could undermine billions of dollars’ worth of public investments in astronomical facilities worldwide",
+   "image": "https://th-i.thgim.com/public/sci-tech/science/26pgu4/article71798438.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-10%20at%2010.43.46%E2%80%AFAM.png",
+   "date": "2026-12-10T05:24:25+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
@@ -315,14 +323,6 @@
    "source": "The Hindu (Science)"
   },
   {
-   "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
-   "link": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
-   "summary": "The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.",
-   "image": "https://th-i.thgim.com/public/incoming/ytx4rg/article71753890.ece/alternates/LANDSCAPE_1200/IMG_BAS_Render_NSpDay_20_2_1_VQDGSRE6.jpg",
-   "date": "2026-11-29T10:30:34+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
    "title": "VECV targets 15% heavy-duty truck market share, bets on new Eicher range",
    "link": "https://www.thehindu.com/business/Industry/vecv-targets-15-heavy-duty-truck-market-share-bets-on-new-eicher-range/article71795578.ece",
    "summary": "Eicher launches Pro 7000 Series heavy duty trucks for long-haul ecommerce, logistics segments",
@@ -377,6 +377,30 @@
    "image": "https://th-i.thgim.com/public/business/k411np/article71769701.ece/alternates/LANDSCAPE_1200/Honda%20Alpha.jpg",
    "date": "2026-12-02T15:12:31+00:00",
    "source": "The Hindu (Industry)"
+  },
+  {
+   "title": "A Chinese spacecraft has collected samples from an asteroid that follows Earth around the Sun",
+   "link": "https://timesofindia.indiatimes.com/science/space/a-chinese-spacecraft-has-collected-samples-from-an-asteroid-that-follows-earth-around-the-sun-scientists-hope-the-mysterious-quasi-moon-could-reveal-whether-it-is-a-lost-piece-of-our-moon/articleshow/136596520.cms",
+   "summary": "The Tianwen-2 mission from China has successfully gathered samples from asteroid Kamoʻoalewa, believed to be a remnant of the Moon. Its reflective properties indicate a resemblance to lunar rock. Scientists anticipate th",
+   "image": "https://static.toiimg.com/photo/msid-136596733,imgsize-27528.cms",
+   "date": "2026-12-10T09:34:32.009449+00:00",
+   "source": "Times of India (Science)"
+  },
+  {
+   "title": "Earth's record setting temporary moon was nearly mistaken for space debris",
+   "link": "https://timesofindia.indiatimes.com/science/space/astronomers-nearly-lost-track-of-earths-temporary-moon-after-mistaking-it-for-possible-space-debris-the-1-4-metre-asteroid-eventually-became-the-longest-staying-flyby-mini-moon-on-record/articleshow/136580883.cms",
+   "summary": "Asteroid 2026 QQ8 served as a temporary companion to Earth for 225 days before drifting away. Hungarian astronomer Krisztián Sárneczky discovered the object in August 2026 using a telescope. It presented a unique chance ",
+   "image": "https://static.toiimg.com/photo/msid-136581012,imgsize-182272.cms",
+   "date": "2026-12-10T09:34:32.009560+00:00",
+   "source": "Times of India (Science)"
+  },
+  {
+   "title": "China's Tianwen-2 collects samples from Earth's mysterious quasi-moon asteroid",
+   "link": "https://timesofindia.indiatimes.com/science/space/chinas-tianwen-2-spacecraft-collects-first-samples-from-asteroid-2016-ho3-a-mysterious-space-rock-that-travels-alongside-earth-heres-why-scientists-are-so-interested-in-studying-it/articleshow/136587062.cms",
+   "summary": "China's space mission Tianwen-2 has triumphantly collected samples from the elusive asteroid 2016 HO3, affectionately dubbed Kamo'oalewa. Executed on December 5, 2026, this operation showcased the spacecraft's autonomous",
+   "image": "https://static.toiimg.com/photo/msid-136587170,imgsize-504484.cms",
+   "date": "2026-12-10T09:34:32.009959+00:00",
+   "source": "Times of India (Science)"
   },
   {
    "title": "Finding the gaps in space situational awareness",
