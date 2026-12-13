@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-13T02:52:53.645186+00:00",
+ "updated": "2026-12-13T17:38:07.984424+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+   "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. Th",
+   "image": "",
+   "date": "2026-12-13T16:59:26+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
+   "image": "",
+   "date": "2026-12-13T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
@@ -51,20 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "Aircraft Motion – Newton’s first law",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His fi",
+   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
    "image": "",
-   "date": "2026-12-11T17:03:30+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Aircraft Translations",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, ",
-   "image": "",
-   "date": "2026-12-11T17:03:11+00:00",
-   "source": "NASA"
+   "date": "2026-12-13T12:59:40+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
@@ -123,12 +131,36 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-   "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
-   "image": "",
-   "date": "2026-12-04T01:38:38+00:00",
-   "source": "Spaceflight Now"
+   "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
+   "summary": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/T2J7Fbkajc97Uhyk6UBmQ-1920-80.jpg",
+   "date": "2026-12-13T15:32:31+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+   "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
+   "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
+   "image": "https://cdn.mos.cms.futurecdn.net/chHbVvJ9zMuHYk5mVYJC5o-1920-80.jpg",
+   "date": "2026-12-13T15:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
+   "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
+   "summary": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
+   "image": "https://cdn.mos.cms.futurecdn.net/q72LkVCiUEiVAPVxp859zQ-1920-80.jpg",
+   "date": "2026-12-13T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+   "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+   "summary": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xa7DiEqWQKMgcq4q6ExwRF-1920-80.png",
+   "date": "2026-12-13T11:00:00+00:00",
+   "source": "Space.com"
   },
   {
    "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
@@ -163,36 +195,12 @@
    "source": "Space.com"
   },
   {
-   "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
-   "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/nJphYzY8HF76Ee7eBRWGx6-1920-80.png",
-   "date": "2026-12-11T21:01:24+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
-   "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
-   "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cbzitVC499hBtmTmU56JiC-1920-80.jpg",
-   "date": "2026-12-11T21:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
-   "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
-   "summary": "Happy Hanukkah!",
-   "image": "https://cdn.mos.cms.futurecdn.net/KH9o3WvqRGCXcJjgHvVJS3-1920-80.jpg",
-   "date": "2026-12-11T19:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Watch the Geminid meteor shower peak online with these free livestreams",
-   "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-   "summary": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
-   "image": "https://cdn.mos.cms.futurecdn.net/aQy3RRbgQB8JBafJZey9bK-1920-80.jpg",
-   "date": "2026-12-11T18:00:00+00:00",
-   "source": "Space.com"
+   "title": "From DRDO to ISRO, Naidu’s tech dream team puts Andhra Pradesh’s industrial ambitions into orbit - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2ZGMlZCaU5zX05xVGY4UFJLOWppNXBXT2c3ZTBPeE9VQ2dYWXV5RGVHNHRxaWdUOTNZV29BeEtwUGlNUmEtZjBXM2stRDdZMUozVTNIVGpEbDBaWUw2dlhxOFpNUlRJUG9kV0pReGR2dXFsSkZvYjhNMUE2Q016YjRHWEJtbUo0Y0N1cDBXQkNvaUJfVE9VTThTVTBDMFJOcnpqaWdGV0VYV0hEOW9PZDRkVGUyRmk4cDN3d2xOb2c0ZXgtbERvY184UWlhYmhxQ3hMS1Nn0gHbAUFVX3lxTE1LTVJTcnJhTm42eWZ5bUk0aVB5UUIyZnZqVHVlRlJkdE1uT0V0TFlZZ0pvbVFYLTljd3pBV3gtLWFVY2FFMm1mM1Z1S2FXMDRSN2dfNU4yTkZYWDU1bHFoUTVDTlhsdDdYU3NNSm5CRHZUR0hjcXZCN1REZ3dnVlo1N3Z2QzNYdGt6Wkc5ZXE4ZUs1WWk2NEFiM1h1YkItMDBzZUxLTUJ2Rk5qQWFndTcwMUd5eFBDNnlCcldjNm40b20yam9nanVPMU1vUU5DbWNhZnBuU1lEZDFGWQ?oc=5",
+   "summary": "From DRDO to ISRO, Naidu’s tech dream team puts Andhra Pradesh’s industrial ambitions into orbit ThePrint",
+   "image": "",
+   "date": "2026-12-11T11:47:17+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "Gaganyaan, space station, private sector boom: Next Isro chief will have his plate full - India Today",
@@ -207,39 +215,15 @@
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdmhBY0QwVkp0Q1M4dzdnOG5wYUJkYVBOYWdQcGxndmw5V0gzV0lTTFF6THBoYzdCNFpEMURqRmFfNlo4b0k4ZTM1UGozNWRDQU00bVVSb0phcTN3aHh4WmVKRkM5LTJ0bXJqZm00S0tqcF9xcWRuSmp6blNpQjIyMkE2aGhrS1ZPbEZvaFJza2tOandidlJxM0NVUkJTT2x3ZGlISmhOMG92RFZEcmFkcVBtR3k2RTNwMmU5VVVCZ2J6TzdxMkR5RUl6NjkzajBNUGRsVU9JczBvTm1vSGtyRWJyOW5aNU9Pb0YwSHlQMnFjZ2dUNVlZ?oc=5",
    "summary": "India's eyes in the sky: How Isro's satellites power your everyday life The Times of India",
    "image": "",
-   "date": "2026-12-10T08:25:16+00:00",
+   "date": "2026-12-10T08:00:00+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "From DRDO to ISRO, Naidu’s tech dream team puts Andhra Pradesh’s industrial ambitions into orbit - ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2ZGMlZCaU5zX05xVGY4UFJLOWppNXBXT2c3ZTBPeE9VQ2dYWXV5RGVHNHRxaWdUOTNZV29BeEtwUGlNUmEtZjBXM2stRDdZMUozVTNIVGpEbDBaWUw2dlhxOFpNUlRJUG9kV0pReGR2dXFsSkZvYjhNMUE2Q016YjRHWEJtbUo0Y0N1cDBXQkNvaUJfVE9VTThTVTBDMFJOcnpqaWdGV0VYV0hEOW9PZDRkVGUyRmk4cDN3d2xOb2c0ZXgtbERvY184UWlhYmhxQ3hMS1Nn0gHbAUFVX3lxTE1LTVJTcnJhTm42eWZ5bUk0aVB5UUIyZnZqVHVlRlJkdE1uT0V0TFlZZ0pvbVFYLTljd3pBV3gtLWFVY2FFMm1mM1Z1S2FXMDRSN2dfNU4yTkZYWDU1bHFoUTVDTlhsdDdYU3NNSm5CRHZUR0hjcXZCN1REZ3dnVlo1N3Z2QzNYdGt6Wkc5ZXE4ZUs1WWk2NEFiM1h1YkItMDBzZUxLTUJ2Rk5qQWFndTcwMUd5eFBDNnlCcldjNm40b20yam9nanVPMU1vUU5DbWNhZnBuU1lEZDFGWQ?oc=5",
-   "summary": "From DRDO to ISRO, Naidu’s tech dream team puts Andhra Pradesh’s industrial ambitions into orbit ThePrint",
+   "title": "ISRO opens free online space training for 2027: How schools, students can apply - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzVEenpZckRMT3laRmhTQWVjU3BjeVk4cVZMSUlzTWlXYlZDWlhjWHZ2Z0xDRGVfTGpFbDFXWHJ6Wk9BQWFkeC1nMDBCaGtIWFppcjlIeTBLbGttdmlOWFBZekxFd09ILUxtelFnM3lwYVJuYWJRX0VmSnJJc1ZsT01BRlFWaVFGbTNlSFNOUWJvOHkwS3U2STJnZVlrNmlvdnlhbFlCdjhFQThzMjJESFpSZ1F2RDJXRU1KMHdQdG1wWXNVYmQwMmNuSWJGX044QjFxTHZOOXBaeDlsTFVFanVXbFNhV0luaTRXUV9R0gH0AUFVX3lxTFBURGJYZFg2OGdLMEYxelJzV242U0VvZjNnWFkwOUVNT0VJZGc2b2lNWnBzSXRkTDRFV09mbEhmTVZOTzNzN0ppRll6YTRYMXhEZWcxaXJWVVNGUTgycEUwaHFydVZBemVhdElPTG5aV2JnU3ZCZkVwX3ZIMGxkMl8xMktJZGtnTnlPMjVXRGxNaEs4NlhwYks5UVBJX0lUd1lYVEhHbFBoakZWal9zbnRSN3A0aGdqcWh5T1NBZ2NhOVpBOHhMWE40YmZPc0p2MktEWDUwWnN6ZktkMUx1U0d1b1VWM2c2QzV2bm5zZlQ1dUlBczQ?oc=5",
+   "summary": "ISRO opens free online space training for 2027: How schools, students can apply The Indian Express",
    "image": "",
-   "date": "2026-12-11T11:47:17+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Karnataka High Court Upholds 81-Acre Land Acquisition For ISRO After 15-Year Legal Battle - Swarajya",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlVQeVZ2RlZTRTRRZ0hjdlRfNGZWdlcxa2R2cmRZWWtxODR4eTJpOUhzS1dCelN4U2tWdHM0U1hManJLajBTXzUyNE4yYVVCa25sRzB3TGpCZmFNQXJsTGt2c21IWkdTdUxyR2x0Qkh0OVRDYW1BX1h0TVc1YUtjWWF4eXZRT0hLZE9DQ0lucVY5eTQ5YTBnTjZ2Rmp2UnhiWFFWaG5VeloyR2ZJT3hFMkhGM29aOHlOZGFwbW43bGJFd9IB0gFBVV95cUxORzlLX096Y25la3pfYXdqRHdYTDdvQWZJLTZnVENaVUhuYTNvX3hjWWdiOTBBVkxUbU1TamU5eUU5STRsYmU2T1pCN0ZfbTJLdmEtamlPVWNOVzVFQS05Zm40d3JGY3Zab2JHWklVMUpIeWZ4NDlJd0c2SEU1SnN2aTRtektPREUxZDlUOE1YV1ZFdHkzWkJvMjViT2czeFFWVk9NM3BLNF9NeS1SYU9NbVFBcHlXNTUtNGtDM1FzWl96WEtsb3A4cFBQLWtfSnE0WFE?oc=5",
-   "summary": "Karnataka High Court Upholds 81-Acre Land Acquisition For ISRO After 15-Year Legal Battle Swarajya",
-   "image": "",
-   "date": "2026-12-12T10:50:12+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "'ISRO's Progress A Matter Of National Pride': Karnataka HC Upholds 81-Acre Land Acquisition For... - LawBeat",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODJ4UldNRVpaUnRxOFRoSG1fQzNaV1RpVXNsSXh0VFVBbHRuYmYzQkZVbWlMRmJ5dVNXMDhHT3V2eFk5bmdGVlRrcWpQRU9ES3VrTkFfMFpWVWFDeFIwVm9QSlF0MEVfY2t3Ty1FYjBFb180bmdTTFdtVVY4ekprSzRsTEs5RWNPS1lWcDU5eHZvZ2doNzdNRm5heXBTVUtFMVBTRnpYTm1SblRKdVIzVnRVS2kzTXRoa2hVU0gtMUhuRlJsVHAwbk5kR2JBR0FjRFNtcUs2UVJ0cERadldlYUxhV1DSAeoBQVVfeXFMTmZDdkE2dFZSUFl6cmxHLUx6amF0U0FscFd6WVRnTVhwZE9iYW5jaHBoc2NOQU1HMVNBemUxS0ZjbFEwR2RLSjllNGRKcXVEaTlTa0R5SzlKZFdndnRWR0NtLTgxaDVEbnMxdHRJN1ZILXJJOFVkNEZnM242SUVMbUpReDViM0JZMzhfYk9SMDJvOTczNTFzRFltYktycVdIcVBQMW5ZNVZncV9PWVdnQlZQSEV3WGRfeWNrNGNNTWt4eHQ5eTRoSTZsX2FkSFNSS0pfZVhEODZ0SW5vZkF3Y0dXMENYMnBLODBR?oc=5",
-   "summary": "'ISRO's Progress A Matter Of National Pride': Karnataka HC Upholds 81-Acre Land Acquisition For... LawBeat",
-   "image": "",
-   "date": "2026-12-10T14:08:52+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUXZqZGVWUlk2MWtRQ2pUTmp4WTh1dWc1ZWJseS1UODdINWtRWVlTRXVGbXEwZDJCSkdqLVBvWUZpTWk0eE5VeXpYN1RISV9pcXJNOGNqeF9OdC1MdUlDeDN4czN4eVRBUGdNVTFDR1ViZVpNUEtMOUJNU1pfQWVFelZ0TWhOVjR2ZWxLcVRLN2pkTXNLa3hZVlZFQ0NOcmpETVotZkh2cDNabkM1TDRmeEdVb3JqRmxlQWJlcDdtV2h5Q0dIVUxqRWhnQ2M5S05VZ2I3bFlsTkFNaWUwTVdVUWNQUGpwNjNIMVhCM3ZkQURBcXRZRUFiS1ZSOC1OWmRhNkNnbkUtZ2tEdjgtYTlSN3BYSUFfQUxEMU1WdkFtS2lBenNlUTJaeWsyclIwN3FmYy0tNTlWRy1WTXfSAcICQVVfeXFMTVdQWS0wS3hhbUVNWXVpMEpiSWxjUE5VV01xeUtSRkIxcDd2OWJIR0RnVUt0UW9BQm12dnB5R0JmSWJKS2FjVHRHRHZ2RUVTVDlwei15V1lnamJPcWFUZC1pVlA0a2tkckFKYjdLaWxfazBnSnU0MWFPZDFROHZscmhuTHRuWldNY0ozdjhqXzdrSC1CTmFoWmJIVzIwUGZSWXFnalltaE9kaTE4S2dsLWM0eHJ0Y29aclc4QTl3R0d6eF9zYXh3WDM0Qkt6V0F3NFNxa3ptTTliLWVIUEVkaWZlX1Q1WUtsWjVEcDB5ZVBMeWhTNTZaWFJMUmRzQzRTQXc3T0VUakx3a05NdVgwNEVURXRpSUlyUVpqRWhQZzRJQXJBdmZiVWR4YzhVX1VGVlp3RGFseGlaV05IeWVRTzQzQQ?oc=5",
-   "summary": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru The Hindu",
-   "image": "",
-   "date": "2026-12-09T16:19:17+00:00",
+   "date": "2026-12-12T13:19:37+00:00",
    "source": "ISRO news"
   },
   {
@@ -251,11 +235,27 @@
    "source": "ISRO news"
   },
   {
+   "title": "ISRO opens doors to space for students with this free online programme - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOUdEZ3lWYW5fYzZ5Wld5MFBPSldNNXJ6aHVMTFcwYlBtS2JVUGt1c1p0UTFmYUJBN3pnYkxINFRlSlBrWTk3OF8teUs0M1dhNTlDZkxWYWlEcm1XY0UtUVVXaktYUEE4ZnBZemRlcnE4MzN3dHhiMzFsUTV6am9iTUVvdnFJWFBieHVjamZXSmtSUXhqb3p1MHB2Z2ZteTlCajRGWmNXWVc5ZW1JdjNkWTBPcFRjREVfUFVjZ0Q5SEJMa2p0dDloOENTS0dJVnFhbnVjRlFrbEhlN2JBNmNJbdIB5gFBVV95cUxQSy1wV1dOOHRQWnNFM3oycmpjU0V1T0NFcm1JMjVEQ2p6R2QyRFpjR0N1TUxyM2V0UUcyQzhKdFYyS0s2UFkzeW95SzgxSl9zZlktNTBKOUU2MU03ekN6c0NURVNUdlJXbWc4RlN3QmJXMjVFM1AtbkVpZTB5S0pHaHBVbXkzMUY5TkZkaVZvcTcwMzhpLWFUNXZ6UlI5eUpKQWxDZEdSc01ibklXbDNCcFNrSHJrTllZd0ljTklCUzUzenVnQ3ZhcDVNWlRub1Y5MzhJUUVGWnNOcl82YVh5aTJqa3Qzdw?oc=5",
+   "summary": "ISRO opens doors to space for students with this free online programme India Today",
+   "image": "",
+   "date": "2026-12-13T06:39:45+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "Former ISRO scientist stresses technology education, social awareness in schools - Telangana Today",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAySDFVWW5sOU9PU0s0WFE3MjZpTEdiM0VPRjhTeGdOTTdsSFhFLWZfUUVzMmN6ckV4ZDFBZUJhMmxpbERKZzV1YXB5N293a21rcDZBUjNEa3pVQmV0UHYxSy1remgybjF0eVA4WTdhNE1EMnc2S2Jra2gyQXFmQWM?oc=5",
    "summary": "Former ISRO scientist stresses technology education, social awareness in schools Telangana Today",
    "image": "",
    "date": "2026-12-12T18:33:03+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO’s Biggest Milestones in 2026: Complete List of Launches and Upcoming Missions - Jagran Josh",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG0zOHB2aFY5dE8weVB2dS0wWDhZQjBZSFFHQU40VFVsbG4zUkp0c3VaMFh5MUh2dHFETHpiVnVyUEVJNF9PYmNNZDNWenR3ZThjVS1FQktDZ1QyUXphYkJSekI3Yk8zVHFnQ0s1alQ5QnZZTFZhdE9PQ1BjeHhpUk1ENWpPUHJXUFprRHI2VWVZT19VcnpKRUQtTjJCSVJxcHdEWEd4djAxZ19PMnl5YkJzUU53SFRLOWw0ZkhjenhVRjFlMzZVY0xHRlRrY2hrLVRJMNIB2wFBVV95cUxPY2k2S3U4d1p5d0VoZndqSlVVdnNmWjZpMnZQV1pzXzgzOFNwMW1BNlc4TGhqRUQyQ05UTFg1S3lZNURPckJtdnlBZlg4OC0tQXAzdEpLVGlSUjdDVUxuRS03ZmpiN0dYWWVzSWRuTHBZUHdvS0ZzZXFQTGNYSkVKYWZraFNfX3Z3LXZaWkc5bWlvSExBcG9ESHVPYU0wY0dhSlhjbzNSbHpHNS1GQzU1WG5HMHc0TFluZlpaOGE3c3ZEQm1yUkdhd0daUXlMNmE2SmIyUUlPYnFPaHM?oc=5",
+   "summary": "ISRO’s Biggest Milestones in 2026: Complete List of Launches and Upcoming Missions Jagran Josh",
+   "image": "",
+   "date": "2026-12-13T05:00:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -343,7 +343,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/on-november-23-a-satellite-operated-by-an-american-company-captured-a-rare-photograph-of-chinas-secretive-shenlong-space-plane-with-its-payload-doors-open-revealing-previously-unseen-details-inside-the-spacecraft-/articleshow/136657830.cms",
    "summary": "A US commercial satellite company, Vantor, has captured rare images of China's mysterious Shenlong space plane with its payload bay doors open, offering an unprecedented glimpse inside the spacecraft. Taken during its fo",
    "image": "https://static.toiimg.com/photo/msid-136657903,imgsize-30542.cms",
-   "date": "2026-12-13T02:52:53.520288+00:00",
+   "date": "2026-12-13T17:38:07.892582+00:00",
    "source": "Times of India (Science)"
   },
   {
@@ -351,7 +351,7 @@
    "link": "https://timesofindia.indiatimes.com/science/nature/modern-construction-leaves-little-owls-homeless-in-spain-conservationists-develop-special-terracotta-roof-tiles-with-hidden-nesting-spaces-to-help-them/articleshow/136564383.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136564547,imgsize-282748.cms",
-   "date": "2026-12-13T02:52:53.520602+00:00",
+   "date": "2026-12-13T17:38:07.892969+00:00",
    "source": "Times of India (Science)"
   },
   {
