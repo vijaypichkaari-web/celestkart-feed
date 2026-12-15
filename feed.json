@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-14T07:51:41.862084+00:00",
+ "updated": "2026-12-15T05:04:37.592038+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 20",
+   "image": "",
+   "date": "2026-12-14T21:57:22+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Cyclones Spinning in Opposite Directions",
+   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaan",
+   "image": "",
+   "date": "2026-12-14T19:08:48+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Data to Discovery Challenge",
+   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and fu",
+   "image": "",
+   "date": "2026-12-14T14:44:48+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
    "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
@@ -40,30 +64,6 @@
    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
    "image": "",
    "date": "2026-12-12T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Historical Wind Tunnel Gallery",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently use",
-   "image": "",
-   "date": "2026-12-11T19:22:28+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Basic Object Motion",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha",
-   "image": "",
-   "date": "2026-12-11T17:05:34+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Motion of Free Falling Object",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An",
-   "image": "",
-   "date": "2026-12-11T17:04:57+00:00",
    "source": "NASA"
   },
   {
@@ -131,83 +131,83 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "SpaceX launches classified Space Force mission from California (photos)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-   "summary": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xVZauqRA4BhzrqTyhsJMrL-1920-80.jpg",
-   "date": "2026-12-14T04:25:23+00:00",
+   "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
+   "summary": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
+   "image": "https://cdn.mos.cms.futurecdn.net/VTpcGzHM8xYAaqPAyNLuy6-1920-80.jpg",
+   "date": "2026-12-14T20:44:58+00:00",
    "source": "Space.com"
   },
   {
-   "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
-   "summary": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/T2J7Fbkajc97Uhyk6UBmQ-1920-80.jpg",
-   "date": "2026-12-13T15:32:31+00:00",
+   "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+   "summary": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Mcrktobh3ohKXAaTaZCtqB-1920-80.jpg",
+   "date": "2026-12-14T20:36:19+00:00",
    "source": "Space.com"
   },
   {
-   "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-   "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-   "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
-   "image": "https://cdn.mos.cms.futurecdn.net/chHbVvJ9zMuHYk5mVYJC5o-1920-80.jpg",
-   "date": "2026-12-13T15:00:00+00:00",
+   "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
+   "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives",
+   "summary": "Haven’t kept up with the MCU since Endgame? Don't worry, we've got your back with our Avengers: Doomsday homework guide.",
+   "image": "https://cdn.mos.cms.futurecdn.net/zMnisVnhSCtr7rVGXqGLqn-1920-80.jpg",
+   "date": "2026-12-14T19:00:00+00:00",
    "source": "Space.com"
   },
   {
-   "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-   "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-   "summary": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
-   "image": "https://cdn.mos.cms.futurecdn.net/q72LkVCiUEiVAPVxp859zQ-1920-80.jpg",
-   "date": "2026-12-13T13:00:00+00:00",
+   "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor",
+   "summary": "Rocket Lab launched an Earth-imaging satellite to orbit for a confidential customer this morning (Dec. 14), in a surprise liftoff that we learned about after the fact.",
+   "image": "https://cdn.mos.cms.futurecdn.net/i88S7AuYcxTmsUnBtdfUWX-1920-80.jpg",
+   "date": "2026-12-14T17:06:23+00:00",
    "source": "Space.com"
   },
   {
-   "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
-   "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-   "summary": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xa7DiEqWQKMgcq4q6ExwRF-1920-80.png",
-   "date": "2026-12-13T11:00:00+00:00",
+   "title": "Venus may have once been habitable  — but for 10 times shorter than we thought",
+   "link": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
+   "summary": "If life ever existed on Venus, it may only have lasted 300 million years, early in the planet's history.",
+   "image": "https://cdn.mos.cms.futurecdn.net/juQnevnfHqrvouUNSLJeed-1920-80.jpg",
+   "date": "2026-12-14T17:00:00+00:00",
    "source": "Space.com"
   },
   {
-   "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
-   "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
-   "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
-   "image": "https://cdn.mos.cms.futurecdn.net/H9ZGKVmJaz7t2j5j5oU2oJ-1920-80.jpg",
-   "date": "2026-12-12T15:00:00+00:00",
+   "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
+   "link": "https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026",
+   "summary": "A panorama of Mars' \"Mishe Mokwa\" captured by NASA's Curiosity rover.",
+   "image": "https://cdn.mos.cms.futurecdn.net/7FarkNAoJrqxc7KYgwDFnK-1920-80.png",
+   "date": "2026-12-14T15:00:00+00:00",
    "source": "Space.com"
   },
   {
-   "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
-   "summary": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/HbB5UVX3dwtGidFgx4oJpm-1920-80.jpg",
-   "date": "2026-12-12T14:28:24+00:00",
+   "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
+   "link": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
+   "summary": "The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xXkWP3YTyLUiKc5C8kszt8-1920-80.jpg",
+   "date": "2026-12-14T14:00:00+00:00",
    "source": "Space.com"
   },
   {
-   "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
-   "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
-   "summary": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
-   "image": "https://cdn.mos.cms.futurecdn.net/gjP5RDdRuctD9QMHivtxAL-1920-80.png",
-   "date": "2026-12-12T13:00:00+00:00",
+   "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+   "link": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+   "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+   "image": "https://cdn.mos.cms.futurecdn.net/vVPBTPKTjmie2aAMpn87Gj-1920-80.jpg",
+   "date": "2026-12-14T14:00:00+00:00",
    "source": "Space.com"
   },
   {
-   "title": "30 school students of Odisha to visit to ISRO - ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDZvRGhyWkoxVmpITi1mSENYV0VJbmlBQkZtXzZjMUYyaXVxRkU4a21rbThJN0RsSXd4UlYyX3lmcVoxTEphb2xSR2dlSGFCXzhoa2hjYzkzekNxYlU4cThMdkpoNWN2VFpaaUx1Xy1scGRhcXotdkFKbG9XdHBLRW9GeVhhQ0HSAYwBQVVfeXFMUElfQmpudzdRSHhiX0daMlRyMC1XMm1OT1ZVR0locXhMczVzeHJGZ2FhTS1TWkgwbHp5dnVEMzZRb2dEM1hNaVFFQ0dYNFNuQU5xMGhqTlRhMXFHTXlqS2ZENlZJeHdZRkZfbFJWVkU3NlMwTHBNeERVREpsdGJYQWFxOG9TY1lzSDQ2M1o?oc=5",
-   "summary": "30 school students of Odisha to visit to ISRO ThePrint",
+   "title": "Possibilities with the Moon: ISRO Invites START 2027 Programme Application; Check Dates - Telegraph India",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVXZTRGFPM0pBSDNSVVJGM05FV25sb3k2Wmh1blNhNmtScnV4LU5tMlE2MHFhcU4tem9lQ01LMFNFSWNvZGlYMllLcDBfdGphbmg4VTJTR2xyVUZaeGtiUE5QLXd1SFByVU9NQXVxSFhwRVhxNFlsRWxPSENNbHpZRWh6VDRYT1hKdW5xSkNBNVl2U0NPaEFVeXdvclI5NVF2NnY5MEQ3STJlRFI3YXNKWGl1XzhoNW9POTBVUEJqSUJHZlhkSDBydlBwdEpwaTNfRlBWSEd2V2pRS2lz0gHiAUFVX3lxTE9MTWJUOHBpZDZGenExaHU3NkZJU2hITEs0RV9VZUdWRFVzZU4zQ004RGg2N1paVExSaEltUDgtYmE3MHpwSDNGRDVBSE16TGRHeGFqMGtlT2NuOThCb3pldnpTUlY0aVp0b3JvdXF2YkZYN0tRNG1CRFBZZHRVejI1cUxKaFZNQkJPS2RZWnVla09uTmpRV3lyRzlPd0wydEFzc3I3bzJVRG40WGRNc1g0MTcyQWpYdXBKNWJzempDSW9tcExEamZzd1NzTGtEempQWXF5Mk9HWlNuLTVsOUlpOHc?oc=5",
+   "summary": "Possibilities with the Moon: ISRO Invites START 2027 Programme Application; Check Dates Telegraph India",
    "image": "",
-   "date": "2026-12-13T12:46:08+00:00",
+   "date": "2026-12-14T09:19:12+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "ISRO opens free online space training for 2027: How schools, students can apply - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzVEenpZckRMT3laRmhTQWVjU3BjeVk4cVZMSUlzTWlXYlZDWlhjWHZ2Z0xDRGVfTGpFbDFXWHJ6Wk9BQWFkeC1nMDBCaGtIWFppcjlIeTBLbGttdmlOWFBZekxFd09ILUxtelFnM3lwYVJuYWJRX0VmSnJJc1ZsT01BRlFWaVFGbTNlSFNOUWJvOHkwS3U2STJnZVlrNmlvdnlhbFlCdjhFQThzMjJESFpSZ1F2RDJXRU1KMHdQdG1wWXNVYmQwMmNuSWJGX044QjFxTHZOOXBaeDlsTFVFanVXbFNhV0luaTRXUV9R0gH0AUFVX3lxTFBURGJYZFg2OGdLMEYxelJzV242U0VvZjNnWFkwOUVNT0VJZGc2b2lNWnBzSXRkTDRFV09mbEhmTVZOTzNzN0ppRll6YTRYMXhEZWcxaXJWVVNGUTgycEUwaHFydVZBemVhdElPTG5aV2JnU3ZCZkVwX3ZIMGxkMl8xMktJZGtnTnlPMjVXRGxNaEs4NlhwYks5UVBJX0lUd1lYVEhHbFBoakZWal9zbnRSN3A0aGdqcWh5T1NBZ2NhOVpBOHhMWE40YmZPc0p2MktEWDUwWnN6ZktkMUx1U0d1b1VWM2c2QzV2bm5zZlQ1dUlBczQ?oc=5",
-   "summary": "ISRO opens free online space training for 2027: How schools, students can apply The Indian Express",
+   "title": "ISRO offers free online space training under START 2027: Here's how students can apply - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaGxJeTlrTjB2MG9kUnhWbFhKbGViTFNDdHhYazkyaWxocS1mTHNOQ2JuRlh3VDlxcGtfWnI3TzBrNG1LQVJVYndwbFlwbHJUWDliZUlyMkFqa09fUHo0VC1wd0NHM1IxaTFiS0ctR0pFZjVRZlgtdUtlN0JWSHpuTzByRl9LQnQxSXB6aEpHUk03ZUJuVDVoMkZkVHdyNGkzZDlWX0hNVTlhdThqZDJvUlZKbHdvbXBsd2t1bHVpejNOQTJWeFBMVVNZc2otUXdqZi00anpyMlgzYXhfcGRXeDZ5ZjV4VmRWLTE2VW03N3cyclnSAfgBQVVfeXFMTkNER1ZfZl9kZnBBNUQwZy1RNWF1M3RPYjU3VWNDSkpXOEdGdjBqV2lPLU9uUm15ZmNXdkxIR3o0alhuNS1RYjhsNWtpVk1iMlIwdmVtTDVNdURLa3M5Z01qS1B4VnRXc25XcDl6LW80Ql9lS1pVbWJyeEdlSElET2s0U3loSm5TY1ozT0NEeDVXZXpibmZ2ZW1vOVh4TF9MVUJScFZIcFB0NmdpWTlRZzlNd1VFM3YtVHNJTFgzVmRNY3JFZDRHaXd0Qk9QWlRMdG8tN3l5dXZkRHZOWEt3ZGRiY3l1Wmdyb0luYjMxVkd1ZkdIdWZ2SHk?oc=5",
+   "summary": "ISRO offers free online space training under START 2027: Here's how students can apply The Times of India",
    "image": "",
-   "date": "2026-12-14T05:01:42+00:00",
+   "date": "2026-12-13T05:29:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,43 +219,43 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO Announces Free Online Training For Students Who Want To Learn Space Science? - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkxfTFViczlzbU5EZVo2cjZaUHN1ZV9aNDNzUnc0ZlFyWmJvSFlTQWdHTlFvTERKSndCUUVDOFNQQU43bkhpOHRYT2tLTnhSNU04bW1PdEs5V2NlejczVE9ESlFxbjA4UDhBZjNlbV9CaEZ3OHdNR21JVFdEUk5SMlhrbTIzY09BWHp6YjEtR2hoWGdqeVp4RmFjN3JVcnBuUVJ3SU5fMHdKVkNVcVhVWFFlRlpsUHJIZUhUOHg0N2o2SFZX?oc=5",
-   "summary": "ISRO Announces Free Online Training For Students Who Want To Learn Space Science? NDTV Profit",
+   "title": "ISRO opens free online space training for 2027: How schools, students can apply - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzVEenpZckRMT3laRmhTQWVjU3BjeVk4cVZMSUlzTWlXYlZDWlhjWHZ2Z0xDRGVfTGpFbDFXWHJ6Wk9BQWFkeC1nMDBCaGtIWFppcjlIeTBLbGttdmlOWFBZekxFd09ILUxtelFnM3lwYVJuYWJRX0VmSnJJc1ZsT01BRlFWaVFGbTNlSFNOUWJvOHkwS3U2STJnZVlrNmlvdnlhbFlCdjhFQThzMjJESFpSZ1F2RDJXRU1KMHdQdG1wWXNVYmQwMmNuSWJGX044QjFxTHZOOXBaeDlsTFVFanVXbFNhV0luaTRXUV9R0gH0AUFVX3lxTFBURGJYZFg2OGdLMEYxelJzV242U0VvZjNnWFkwOUVNT0VJZGc2b2lNWnBzSXRkTDRFV09mbEhmTVZOTzNzN0ppRll6YTRYMXhEZWcxaXJWVVNGUTgycEUwaHFydVZBemVhdElPTG5aV2JnU3ZCZkVwX3ZIMGxkMl8xMktJZGtnTnlPMjVXRGxNaEs4NlhwYks5UVBJX0lUd1lYVEhHbFBoakZWal9zbnRSN3A0aGdqcWh5T1NBZ2NhOVpBOHhMWE40YmZPc0p2MktEWDUwWnN6ZktkMUx1U0d1b1VWM2c2QzV2bm5zZlQ1dUlBczQ?oc=5",
+   "summary": "ISRO opens free online space training for 2027: How schools, students can apply The Indian Express",
    "image": "",
-   "date": "2026-12-13T05:48:12+00:00",
+   "date": "2026-12-15T02:16:00+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Forget about Nasa: Former Isro chief calls for youngsters to join Indian space agency - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVUJTZTVTS0t0dUVPSFBQbTRPbHl0WGtzX0FMRnVyLVFZQXotMldCZk1uVDlmZFczVWFkekZCVHJBRC1SSnhkMDYyeF9FalVoSV9sbm5HcGRkQUhnamNMYW5acTZQM3hCaXF1MWthTnRSNEpYZFhGQm5yd2RVOW5USzBKVkRxenBTVFBxQzEyZ2RHX1Iya01KRVpsWGFidWVvOGJLRC1VdnFjWmp3bENwS2lMWnZCYTZPMl85aW44LTB3dWE1MV9QMTJFUGJVVGZXT3RXVlpvekJfaWo5dGR3eUk2NTQ0WDU00gHuAUFVX3lxTFBDdUd1UlFXOFNXVjBTaHB0ZUhUS1R6ZVJIMXlsU3hxNTJ5SUhrOUpVeDRnX1hjdzk0NHp0OWNfdVZSbDlPem13dS1EemVncU43SXo0bHB6QnNRbjFWaXlKLWpyM3g3anFUc1ltS2Z0UnlVMFFfby1kaVVSNTg4UGl5cnpfTTA0ZGtCcUpXeUpaZlB5eWp4U0kxRmxvWGRlY09OSjFmMzRxanExN0V0clBuMHp2aFMxTUh4ZG9sY3lpYjV4ckU0dTVUMXN0TFZLYXpkUnRFZDVpWlhaLTZmQUNxWDloSWdlal9rQjFDT2c?oc=5",
-   "summary": "Forget about Nasa: Former Isro chief calls for youngsters to join Indian space agency India Today",
+   "title": "ISRO Free Training 2027: Registration Dates and Eligibility Announced - Sakshi Education",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOelV6T2RXSFNPQ1Y5NVN4MDlmY3lyS1Bsai16NUpzY0lPVU1MVk01bnZyYXRUSWhiLTZiVGcwQk1GaklGcVFNVXJjZDVpUW5rSlJadDVNVTQ1SUJUbUdxWWU4V1Bmem1PanlWSi1vOHJXZlhDS1ppWVkzenUyZ3ladUQ1Nm5Fc2tPQkRrcWhDQ3IyTDQ0RjdkX0dkWVlqak9ydjB3M1VXYU52M0xsaWdXNEFiUGlNVEF6bzhxU3hZaVo?oc=5",
+   "summary": "ISRO Free Training 2027: Registration Dates and Eligibility Announced Sakshi Education",
    "image": "",
-   "date": "2026-12-14T05:57:33+00:00",
+   "date": "2026-12-14T11:27:59+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "ISRO’s Biggest Milestones in 2026: Complete List of Launches and Upcoming Missions - Jagran Josh",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG0zOHB2aFY5dE8weVB2dS0wWDhZQjBZSFFHQU40VFVsbG4zUkp0c3VaMFh5MUh2dHFETHpiVnVyUEVJNF9PYmNNZDNWenR3ZThjVS1FQktDZ1QyUXphYkJSekI3Yk8zVHFnQ0s1alQ5QnZZTFZhdE9PQ1BjeHhpUk1ENWpPUHJXUFprRHI2VWVZT19VcnpKRUQtTjJCSVJxcHdEWEd4djAxZ19PMnl5YkJzUU53SFRLOWw0ZkhjenhVRjFlMzZVY0xHRlRrY2hrLVRJMNIB2wFBVV95cUxPY2k2S3U4d1p5d0VoZndqSlVVdnNmWjZpMnZQV1pzXzgzOFNwMW1BNlc4TGhqRUQyQ05UTFg1S3lZNURPckJtdnlBZlg4OC0tQXAzdEpLVGlSUjdDVUxuRS03ZmpiN0dYWWVzSWRuTHBZUHdvS0ZzZXFQTGNYSkVKYWZraFNfX3Z3LXZaWkc5bWlvSExBcG9ESHVPYU0wY0dhSlhjbzNSbHpHNS1GQzU1WG5HMHc0TFluZlpaOGE3c3ZEQm1yUkdhd0daUXlMNmE2SmIyUUlPYnFPaHM?oc=5",
-   "summary": "ISRO’s Biggest Milestones in 2026: Complete List of Launches and Upcoming Missions Jagran Josh",
+   "title": "From ISRO scientist to $1.1 billion startup CEO: Pawan Kumar Chandana’s journey to TIME100 Next India | Trending - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQU9SVnVyaUFnbGVvV2tqYnFCY3V5ZEVDVlRqb3hLV0xWRlhRMTZQcnoxQXRPNnBQbmktd2E2SkNyNzhyT1I3aHIwd3dVdmhUY0VobDl1YXRtSi1GMVRYRndCU1ZDRjRWYTh5RHR6QTBaQ2xPU291UThaWFFWaXFBNGRiWFBlWnlHQ1gtalBubzU0ZmpTbTBkbUgwQ0RKLTFwMVRaYVdtMlhyOE1wZjNDaVRGNnhpbXVDcDVYTGFvTHNPbnZDMVpPVkdjY042TFJmdXJaQm9XUklKS1M4VnFRNFkyLXZzUnRxWGpsRTEtSFRFQdIB9wFBVV95cUxNYTlnbjhZOU9oY0hLbHRERWh5Y1RCSHIyLXZqUUF4MUZjWEhNc253akVKdE1sS0pNS2FwQjVZcUJuOWdKX1lWcXNOWElSYk5ZRUdiSU5vTVJtcVcwZGRrSUlBbTV6cVpqck5RSTVmYjVIRGtlbFVTRzRaTUFhb2dObVo2c3MxNXpUMjVHcjh5cHZBcXJkYmxuc2JNOHNndlMwcTg3eFVSWHN2VGxpRnpCTzhFbTl4eHZXcmw0cjZvbm9KRUVxVUpkSmR4MmxjN1dEZ2JPNzJlMUhjbFlJYlBGc25WQlRiVHZkeXdoNkhGSldfVVh4YWtn?oc=5",
+   "summary": "From ISRO scientist to $1.1 billion startup CEO: Pawan Kumar Chandana’s journey to TIME100 Next India | Trending Hindustan Times",
    "image": "",
-   "date": "2026-12-13T05:00:00+00:00",
+   "date": "2026-12-14T11:46:44+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Race For Next ISRO Chairman: Five Senior Scientists Reportedly Under Consideration - - thepublicworld.com",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sdTVkTkxfSC1LaF83NUlJcmd3eWpMcVllX1lZeHRrbGs2LXQ3dG5SSDZ3V3lSZWVWRmtJR0Fkb1M0U19GWjhKal9kZjVBLTliTlVBeg?oc=5",
-   "summary": "Race For Next ISRO Chairman: Five Senior Scientists Reportedly Under Consideration - thepublicworld.com",
+   "title": "30 school students of Odisha to visit to ISRO - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDZvRGhyWkoxVmpITi1mSENYV0VJbmlBQkZtXzZjMUYyaXVxRkU4a21rbThJN0RsSXd4UlYyX3lmcVoxTEphb2xSR2dlSGFCXzhoa2hjYzkzekNxYlU4cThMdkpoNWN2VFpaaUx1Xy1scGRhcXotdkFKbG9XdHBLRW9GeVhhQ0HSAYwBQVVfeXFMUElfQmpudzdRSHhiX0daMlRyMC1XMm1OT1ZVR0locXhMczVzeHJGZ2FhTS1TWkgwbHp5dnVEMzZRb2dEM1hNaVFFQ0dYNFNuQU5xMGhqTlRhMXFHTXlqS2ZENlZJeHdZRkZfbFJWVkU3NlMwTHBNeERVREpsdGJYQWFxOG9TY1lzSDQ2M1o?oc=5",
+   "summary": "30 school students of Odisha to visit to ISRO ThePrint",
    "image": "",
-   "date": "2026-12-12T10:53:21+00:00",
+   "date": "2026-12-13T12:46:08+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "India’s space boom isn’t just for ISRO: Shubhanshu Shukla flags big opportunity for MSMEs across 450 startups - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQkwxVlZTOC1HaWVPNjJRV05PRkYzSVNOcURCOFNwMkRoc1ZwWGlOMHJtTzdIMGh2UG5WZEt4Szk2WldlQUFYVkVBOGF3UFlKdGtfbXJZNEJOZlp0YVdPalVzX3oxWm8wOHo4c3ppWnVCLUNMUGhicW5ONDJWM1FudTFUVGtRMXQ2WjZKZHRFLVlkVEtDRnFSR3BPVFkydzBkdTdvZW4tcndRMFBnWF9mcU1FZUZ2ZE1adEpGanQ2NjBYcENFVFFlOHhmN3JURFdxaHJINGxhd240Vi1sYXAwNGM5Y1BKa0w1T0V0Y1g0cmVlMi1HMmfSAfsBQVVfeXFMTnRjWmpXMjJSbFo5VmIwWUswZFJtUFgzTkotWFdYZC1FYVZNVktacUNSbFJJdjdoS2lXRFhJWHlGaE5vem5EOU1oZXJsRFlXeHdpcmxzWFVneDNQcVhncXdGN29ydDJfRjlIRGlBbDBZbDZBWFFLV21FZ3FseDI2aEZ4dmwwMTI4U2RrVzhYREoyVEFMVXlHNGNFSDZmUHVnLWxaYW9vX184NmtzV3N3REowQy1td2dpT1ZhazRzeEhsR1JkZDd4aEtwSmlVUWMzTWdLNF9rS0NrMHhqRU1hb0lBOE1TN05uNV9xT2NrTDNZNk8yaG54MjEweWs?oc=5",
-   "summary": "India’s space boom isn’t just for ISRO: Shubhanshu Shukla flags big opportunity for MSMEs across 450 startups Livemint",
+   "title": "ISRO needs young minds! Former chief S Somanath urges India's youth to look beyond NASA - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeW1tNHl5akJNZ01TWVFoQ2pneXJkaWF0eGZBRGtXM09uQ1pLeUxvckhsU0xxY2VQUnY1QmNRZ0xTYWdqMUpqZ2pDVVNwQkRCa0NuampScDJhMEVLR3RzTkU5OF9HbjQ1TTF3UjE2MjB3SFlhTmhUWGJMbGlCelhqaVFfN0YwVG1USVY5WjhTczRGNHVxRnN1cU12OG5FYjBxX2hpWi1SRXlVRzc2cU0ySjhtS0tsTm9mZ0NRWTNlV2hQUy1uR2hnMmpvWHRQYVBBLUo1bjh1MDdIZkN4dmfSAeMBQVVfeXFMTUVkLVJzVEltSzh3OS1JS3M5czVkUmIwWnB0dFM3enNTMjItVVZMREpQZXc1VF9hNm40bUJndTRxQ3BRZDlzMmJYVFV4cjh2UjhfNlU5cW5TWTdHU3ZrOTZMQ1Q3eXhQZ3FkLWFBVldnWlVyZ21icURyNkkzeUVEZ19BYWdmc0hhNlQxOUdPSXI0dnUzMjdUMmRyVllUcWp4M3VETVBnNGFnWE5Calc4R19TaHVQRWlDRXNBNnVQYllXM0J4R2Q1d3YyMnRNT3JnTEtZQlVwRktQMzdHRHlMQWl4ZzQ?oc=5",
+   "summary": "ISRO needs young minds! Former chief S Somanath urges India's youth to look beyond NASA Moneycontrol.com",
    "image": "",
-   "date": "2026-12-11T15:57:44+00:00",
+   "date": "2026-12-14T11:09:20+00:00",
    "source": "ISRO news"
   },
   {
@@ -307,14 +307,6 @@
    "source": "The Hindu (Science)"
   },
   {
-   "title": "RGUHS to launch free HPV vaccination for its students",
-   "link": "https://www.thehindu.com/news/national/karnataka/rguhs-to-launch-free-hpv-vaccination-to-its-students/article71761513.ece",
-   "summary": "",
-   "image": "https://th-i.thgim.com/public/incoming/hl7fyb/article71761998.ece/alternates/LANDSCAPE_1200/iStock-1417071909.jpg",
-   "date": "2026-11-30T17:01:10+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
    "title": "VECV targets 15% heavy-duty truck market share, bets on new Eicher range",
    "link": "https://www.thehindu.com/business/Industry/vecv-targets-15-heavy-duty-truck-market-share-bets-on-new-eicher-range/article71795578.ece",
    "summary": "Eicher launches Pro 7000 Series heavy duty trucks for long-haul ecommerce, logistics segments",
@@ -343,7 +335,7 @@
    "link": "https://timesofindia.indiatimes.com/science/wildlife/two-historic-buildings-in-a-welsh-national-park-are-home-to-more-than-400-rare-bats-that-use-them-to-raise-their-young-a-257000-restoration-project-is-underway-to-stop-the-colonies-losing-their-breeding-sites/articleshow/136698127.cms",
    "summary": "In Gwynedd’s Ardudwy, Eryri is repairing two buildings that provide summer maternity roosts for more than 400 lesser horseshoe bats. After deterioration threatened the shelters, the Eryri National Park Authority launched",
    "image": "https://static.toiimg.com/photo/msid-136698269,imgsize-161427.cms",
-   "date": "2026-12-14T07:51:41.743919+00:00",
+   "date": "2026-12-15T05:04:37.519885+00:00",
    "source": "Times of India (Science)"
   },
   {
@@ -351,7 +343,7 @@
    "link": "https://timesofindia.indiatimes.com/science/a-nuke-in-space-why-scientists-fear-a-repeat-of-1962/articleshow/136715091.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136715218,imgsize-95672.cms",
-   "date": "2026-12-14T07:51:41.743956+00:00",
+   "date": "2026-12-15T05:04:37.519937+00:00",
    "source": "Times of India (Science)"
   },
   {
@@ -359,15 +351,7 @@
    "link": "https://timesofindia.indiatimes.com/science/archaeology/a-3500-year-old-clay-tablet-bought-by-hobby-lobby-in-2014-was-seized-by-us-authorities-and-returned-to-iraq-in-2021-it-is-now-on-display-as-baghdads-national-museum-reopens-with-10000-artefacts/articleshow/136675265.cms",
    "summary": "Iraq’s National Museum reopened in Baghdad on December 10, unveiling thousands of artefacts after renovations launched in 2024. Among them is the Gilgamesh Dream Tablet, returned from the United States in 2021 after Hobb",
    "image": "https://static.toiimg.com/photo/msid-136675394,imgsize-1173461.cms",
-   "date": "2026-12-14T07:51:41.744023+00:00",
-   "source": "Times of India (Science)"
-  },
-  {
-   "title": "Payload Bay Images: Vantor reveals Shenlong’s open bay; private firms track spacecraft in orbit",
-   "link": "https://timesofindia.indiatimes.com/science/space/on-november-23-a-satellite-operated-by-an-american-company-captured-a-rare-photograph-of-chinas-secretive-shenlong-space-plane-with-its-payload-doors-open-revealing-previously-unseen-details-inside-the-spacecraft-/articleshow/136657830.cms",
-   "summary": "A US commercial satellite company, Vantor, has captured rare images of China's mysterious Shenlong space plane with its payload bay doors open, offering an unprecedented glimpse inside the spacecraft. Taken during its fo",
-   "image": "https://static.toiimg.com/photo/msid-136657903,imgsize-30542.cms",
-   "date": "2026-12-14T07:51:41.744290+00:00",
+   "date": "2026-12-15T05:04:37.519996+00:00",
    "source": "Times of India (Science)"
   },
   {
