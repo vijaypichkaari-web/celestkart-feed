@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:47:22.022038+00:00",
+ "updated": "2026-12-17T16:32:45.217301+00:00",
  "errors": [],
  "items": [
   {
@@ -67,9 +67,9 @@
    "source": "NASA"
   },
   {
-   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
    "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 10:19 p.m. PST (1:19 p",
+   "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. ES",
    "image": "",
    "date": "2026-12-16T00:39:49+00:00",
    "source": "Spaceflight Now"
@@ -131,7 +131,39 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+   "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+   "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+   "summary": "Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest.",
+   "image": "https://cdn.mos.cms.futurecdn.net/oEZcncuhQxqahB7wbT8MDH-1920-80.png",
+   "date": "2026-12-17T15:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+   "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
+   "image": "https://cdn.mos.cms.futurecdn.net/tBn34pVNTQNbrWL7FNseHd-1920-80.jpg",
+   "date": "2026-12-17T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
+   "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
+   "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
+   "image": "https://cdn.mos.cms.futurecdn.net/WjJoTuDWUwhFwuVRcf9tpj-1920-80.jpg",
+   "date": "2026-12-17T11:09:01+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+   "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+   "summary": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xtdRAUoA2xRPfvnqZxvpcf-1920-80.png",
+   "date": "2026-12-17T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
    "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
    "summary": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
    "image": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-1920-80.jpg",
@@ -163,59 +195,11 @@
    "source": "Space.com"
   },
   {
-   "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
-   "link": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
-   "summary": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
-   "image": "https://cdn.mos.cms.futurecdn.net/hrV4Bh7Hx8DhvodfZLS2jh-1920-80.jpg",
-   "date": "2026-12-16T20:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
-   "link": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-   "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
-   "image": "https://cdn.mos.cms.futurecdn.net/8YtHt2k9okeeMcDNPkMWkb-1920-80.png",
-   "date": "2026-12-16T19:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
-   "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-   "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
-   "image": "https://cdn.mos.cms.futurecdn.net/7QKsgUSocGfUo3AzMFoMRR-1920-80.jpg",
-   "date": "2026-12-16T18:25:37+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
-   "link": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
-   "summary": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
-   "image": "https://cdn.mos.cms.futurecdn.net/rvQbLW2KNxuqReNpTzhBXd-1920-80.jpg",
-   "date": "2026-12-16T18:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Four SKUAST-K Students Selected For Three-Month ISRO Internship - Kashmir Life",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3RRcG5nb29vc3E3dGpTUzg3dFlnSExyVFVfOTRZdDZ5MWVoa2hrUmt0YXBQaTN1dnVrbWY4MUJ2T0hpbnBrZkJZNmR0amQ1b2N0SWxjbzNkRmFVYTJKU0w4MV9tYU9FdUxDaDdVVGlpTkM4ZGV2bkFwRGFZTW00NnkzR2pVNFRKcEtjZXZkaFRSd25ETWhYSEhUMA?oc=5",
-   "summary": "Four SKUAST-K Students Selected For Three-Month ISRO Internship Kashmir Life",
-   "image": "",
-   "date": "2026-12-16T15:35:09+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWtRR0pJRFUzLTF6anBVYkFERUx6cHNkRWN2SzhFYUczYTh2ZTFqOWItN1c0U1JfcUZkN1V1LTROWFJrWml2ZHhWeGZrM3M2UnE5eTB0R3BvVTFVNThxNHRqNnpoZGJZQjF4NnNLTjFIY2l5Tl9HY0l0djlQaW5iNzlkRHFrdGJlaWVuUWRTMEVSanZOUDNIRVRZSEQxVjBCMjdURnpqNjFvR2ZBVWFVajhLUlNMVFhVN2ozczliT2hWR2ltRVY4NlgwVdIB0gFBVV95cUxNbXVLM2daMkllQmlTZzBLTWZCZW5TUXhsVzNpTXFvVVVyNlEwcjJ0Y1lwUUFWYXRhWm1yd0lnYmtIRlJhb1B5eGZWQlVBQVhlMUlIZVNIN2lDbFhJN1VYamtrVml2LVJoS25NR3BjUTU4UlJoWG54RkRRU3ZzczJkVk9UWEVQcENtLTczcjZ2am9vcTQ2TDFpd1FXTFNBYTJKcFZnLXJTdl83cGRSNTVKbjFzcWlKTHJaZ3Vod1ZvUzVXY2UzLUJjV1J5MmhHSzJoLUE?oc=5",
    "summary": "Gaganyaan: ISRO conducts new test to validate design of main parachute The Hindu",
    "image": "",
    "date": "2026-12-16T03:59:46+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaml2dVVLN2Q0U2doU09MdDdPVTc2VHRiNjlPOHRXbC1rbEVQNWZsRklidFJuVldMU3kwS0YwV2Z4LUZZb0lLMVU1b2lRNlo0RVZva1dLMkFyT2E2OFl6N29ab1VWSG1YaWFENXBfVzBSVW1LTVQzXzM3WXhTV2ZmMmdEeWxMZWpvd1gxUEVXWnJkVk10WG1vd3U2Z2V2aERkcGVPbGpkX1ZvN04tanpPdHNsSENJNnEwVXkzb3lOdzBUd0dxenNRMVFHa2dzbk9sZVVfREtmNllpTlZrb0ExNFhkY0Q5cms1WmZjLV9fY2cwbFotZWpJ?oc=5",
-   "summary": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System ANI News",
-   "image": "",
-   "date": "2026-12-16T09:28:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -227,11 +211,27 @@
    "source": "ISRO news"
   },
   {
-   "title": "Young Astronomer Talent Search: 30 Odisha Students to Visit ISRO Facility After State-Level Selection - Telegraph India",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGxFdWpWWlpDRVdJSUFPWU5qNjN6XzE2bkloZHdvTTFOUEpDakNpNTZ4ekExVkxQRmNXRkhKY3F2SUtnOVRSVmhFZkF1SlNRczllRlRDUW0wYlBuOFVPekZyQkw1TVpXLUdVTkViTDlBNlNmYTNvcnJuMFIwWDVpRTNtLVF1cHhWZlVIYnE5YTRuZWpEbjhLaU5PaU5iZVVFVFB4Nk9KUlpoaUhMb0JHa1lGNmtQd0NCeXJWbzItZ3EzcjRPYWhSZtIBzgFBVV95cUxNOVdJdUFfYkY4d2ltYW1FbW5talYzX0RnT1NqYWNaZjVmVGJ6NjdTNW5Gc0V4Tkk2MWhzQ1F4RnVuYlI2X0VLa3RnejRzb0RWVk4zenNWbDRFTVJVLThWX1M4WTZqc2xLZ2FJT3VmSnFvRU9QcWdRY3pXMWhQVk1Udzh5VXJkUlhVeDF3VEFhaU81VW5YbHRaRUJ6U0xLRGs2VUNPUkdGUk5lUW5GbVF3WV9CRnlfbDRBeUJZcjNDOTdmbkwwMDQ4aXVObUxYZw?oc=5",
-   "summary": "Young Astronomer Talent Search: 30 Odisha Students to Visit ISRO Facility After State-Level Selection Telegraph India",
+   "title": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaml2dVVLN2Q0U2doU09MdDdPVTc2VHRiNjlPOHRXbC1rbEVQNWZsRklidFJuVldMU3kwS0YwV2Z4LUZZb0lLMVU1b2lRNlo0RVZva1dLMkFyT2E2OFl6N29ab1VWSG1YaWFENXBfVzBSVW1LTVQzXzM3WXhTV2ZmMmdEeWxMZWpvd1gxUEVXWnJkVk10WG1vd3U2Z2V2aERkcGVPbGpkX1ZvN04tanpPdHNsSENJNnEwVXkzb3lOdzBUd0dxenNRMVFHa2dzbk9sZVVfREtmNllpTlZrb0ExNFhkY0Q5cms1WmZjLV9fY2cwbFotZWpJ?oc=5",
+   "summary": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System ANI News",
    "image": "",
-   "date": "2026-12-15T08:16:47+00:00",
+   "date": "2026-12-16T09:28:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "4 SKUAST-K students selected for ISRO internship - Rising Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDRJOGU4Q1NNMEkxa2I3TTVyMjJFb3FWbzVRd1VNSElpZFZ5Nm00Tlp1YUdkYlIxeTM5endfTTN6X0R5dGlLc2tWVzhraTVHanpSUGZpQnFnSWs5bXJMMTVxMzZSb2ZWTldWOVBTcjdZQ05oWW1aZ0RoM1NiVHEwYTQ2VjVxYWpWNkE1a2JmaHU2UQ?oc=5",
+   "summary": "4 SKUAST-K students selected for ISRO internship Rising Kashmir",
+   "image": "",
+   "date": "2026-12-17T03:06:46+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnJVbWtYOV9lMHhqcXR0S1VUWTV0dF9VMjh5UVMwcFMzQzM0VHoza3V6ek1hR3lKYlNFSVhqNTIyRDJXSFhnMmZqTktDS2RXTUoyTHhqZ0wzUUJ6My1KQ1FqbXZndXl6TDlLWkxHZHNwMHFoVWFlay1pbFMxaFpXXy1vTWE3Z1hoOWR1OWRQNl9wWUpwemF0VnlFa1NnZi1lQjN3UkNHb29heEs3UGcyQlZDOVFsbUNPTlFqNHNiTFB2Y1hhTVhFREhoVkFTMXJMVHfSAd8BQVVfeXFMTi05ZzhPWl9Sbm5Memw3NUJnV0pqWFVUN3gxLUpyWVZiazV6N1JkZDR6MldLR010UG1lZXNyTWx2ZWpLcWo0aTJ3YjFZeV9pc0JqLXJ2VXZBUldoYW4xWWtLa29XREp2cXUzNmhpWGg3T1FUMXZoVV90NF9kWTVmcDE2S2pQbE1DZmtsQzVpSW5yWm1Xckk2ckJSY2RGVVZENFdkXzZ6ZF9nX0VEZjBUeDZLc1VzOExQdlZRWVpFcW5BM2E3dU5OVWZFM0QtUF9TelR3THJUcEdmS19XdEpIdw?oc=5",
+   "summary": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam The New Indian Express",
+   "image": "",
+   "date": "2026-12-17T10:35:12+00:00",
    "source": "ISRO news"
   },
   {
@@ -315,11 +315,19 @@
    "source": "The Hindu (Science)"
   },
   {
+   "title": "Apple launches new repair programs in India",
+   "link": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece",
+   "summary": "Self Service Repair is intended for individuals with the knowledge and experience to repair electronic devices.",
+   "image": "https://th-i.thgim.com/public/incoming/veiyip/article71828154.ece/alternates/LANDSCAPE_1200/2026-09-10T073626Z_1865828762_RC2VFNAQHDWY_RTRMADP_3_APPLE-EVENT.JPG",
+   "date": "2026-12-17T15:53:37+00:00",
+   "source": "The Hindu (Industry)"
+  },
+  {
    "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
    "link": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
    "summary": "He steered the company through turbulent times, including hostile takeover attempts by Reliance. Among his landmark decisions was the demerger of the cement business, which was transferred to the Aditya Birla Group, help",
    "image": "https://th-i.thgim.com/public/incoming/fqegxr/article71823866.ece/alternates/LANDSCAPE_1200/a-m-naik.jpg",
-   "date": "2026-12-17T01:21:43+00:00",
+   "date": "2026-12-17T14:33:28+00:00",
    "source": "The Hindu (Industry)"
   },
   {
@@ -331,12 +339,20 @@
    "source": "The Hindu (Industry)"
   },
   {
-   "title": "VECV targets 15% heavy-duty truck market share, bets on new Eicher range",
-   "link": "https://www.thehindu.com/business/Industry/vecv-targets-15-heavy-duty-truck-market-share-bets-on-new-eicher-range/article71795578.ece",
-   "summary": "Eicher launches Pro 7000 Series heavy duty trucks for long-haul ecommerce, logistics segments",
-   "image": "https://th-i.thgim.com/public/business/dp9tmr/article71795783.ece/alternates/LANDSCAPE_1200/Srinivas.jpg",
-   "date": "2026-12-09T14:15:19+00:00",
-   "source": "The Hindu (Industry)"
+   "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+   "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+   "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its d",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1024%2C1024&amp;ssl=1",
+   "date": "2026-12-17T16:00:00+00:00",
+   "source": "SpaceNews"
+  },
+  {
+   "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+   "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+   "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise ",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/03/moog-square.png?fit=1024%2C1024&amp;ssl=1",
+   "date": "2026-12-17T15:52:56+00:00",
+   "source": "SpaceNews"
   },
   {
    "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -384,22 +400,6 @@
    "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A ne",
    "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-hernandez-baquero-scaled.jpg?fit=1024%2C768&amp;ssl=1",
    "date": "2026-12-10T15:03:03+00:00",
-   "source": "SpaceNews"
-  },
-  {
-   "title": "Finding the gaps in space situational awareness",
-   "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-   "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gap",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-friedling-scaled.jpg?fit=1024%2C768&amp;ssl=1",
-   "date": "2026-12-09T18:01:26+00:00",
-   "source": "SpaceNews"
-  },
-  {
-   "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-   "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-   "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/AnySignal-Logo-Square-SpaceNews_1.png?fit=1024%2C1024&amp;ssl=1",
-   "date": "2026-12-09T14:00:00+00:00",
    "source": "SpaceNews"
   }
  ]
