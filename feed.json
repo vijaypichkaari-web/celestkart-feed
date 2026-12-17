@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T02:23:06.907089+00:00",
+ "updated": "2026-12-17T09:47:22.022038+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
+   "image": "",
+   "date": "2026-12-17T05:05:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Terra’s Parting Shot",
+   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+   "image": "",
+   "date": "2026-12-17T05:00:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
    "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
@@ -51,25 +67,9 @@
    "source": "NASA"
   },
   {
-   "title": "NASA’s Hubble Catches an Exploding Star",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-   "image": "",
-   "date": "2026-12-16T13:06:22+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-   "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot",
-   "image": "",
-   "date": "2026-12-16T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
    "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 8:16 p.m. PST (11:16 p",
+   "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 10:19 p.m. PST (1:19 p",
    "image": "",
    "date": "2026-12-16T00:39:49+00:00",
    "source": "Spaceflight Now"
@@ -131,6 +131,14 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
+   "summary": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
+   "image": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-1920-80.jpg",
+   "date": "2026-12-17T06:38:48+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
    "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
    "summary": "\"His impact extends well beyond the vibrant worlds he’s helped build, to the countless writers, producers and directors he has championed and mentored along the way\"",
@@ -187,19 +195,35 @@
    "source": "Space.com"
   },
   {
-   "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
-   "link": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
-   "summary": "A carbon-based compound called benzonitrile has been discovered in a pre-stellar core, which is a collapsing clump of gas that will one day condense into a star.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZWYsurHw4428LnbuZX3TVK-1920-80.png",
-   "date": "2026-12-16T17:00:00+00:00",
-   "source": "Space.com"
+   "title": "Four SKUAST-K Students Selected For Three-Month ISRO Internship - Kashmir Life",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3RRcG5nb29vc3E3dGpTUzg3dFlnSExyVFVfOTRZdDZ5MWVoa2hrUmt0YXBQaTN1dnVrbWY4MUJ2T0hpbnBrZkJZNmR0amQ1b2N0SWxjbzNkRmFVYTJKU0w4MV9tYU9FdUxDaDdVVGlpTkM4ZGV2bkFwRGFZTW00NnkzR2pVNFRKcEtjZXZkaFRSd25ETWhYSEhUMA?oc=5",
+   "summary": "Four SKUAST-K Students Selected For Three-Month ISRO Internship Kashmir Life",
+   "image": "",
+   "date": "2026-12-16T15:35:09+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWtRR0pJRFUzLTF6anBVYkFERUx6cHNkRWN2SzhFYUczYTh2ZTFqOWItN1c0U1JfcUZkN1V1LTROWFJrWml2ZHhWeGZrM3M2UnE5eTB0R3BvVTFVNThxNHRqNnpoZGJZQjF4NnNLTjFIY2l5Tl9HY0l0djlQaW5iNzlkRHFrdGJlaWVuUWRTMEVSanZOUDNIRVRZSEQxVjBCMjdURnpqNjFvR2ZBVWFVajhLUlNMVFhVN2ozczliT2hWR2ltRVY4NlgwVdIB0gFBVV95cUxNbXVLM2daMkllQmlTZzBLTWZCZW5TUXhsVzNpTXFvVVVyNlEwcjJ0Y1lwUUFWYXRhWm1yd0lnYmtIRlJhb1B5eGZWQlVBQVhlMUlIZVNIN2lDbFhJN1VYamtrVml2LVJoS25NR3BjUTU4UlJoWG54RkRRU3ZzczJkVk9UWEVQcENtLTczcjZ2am9vcTQ2TDFpd1FXTFNBYTJKcFZnLXJTdl83cGRSNTVKbjFzcWlKTHJaZ3Vod1ZvUzVXY2UzLUJjV1J5MmhHSzJoLUE?oc=5",
-   "summary": "Gaganyaan: ISRO conducts new test to validate design of main parachute The Hindu ISRO Tests First Two-Stage Reefing Parachute System For Safer Gaganyaan Crew Module Splashdown Swarajya IAF, ISRO successfully conduct prec",
+   "summary": "Gaganyaan: ISRO conducts new test to validate design of main parachute The Hindu",
    "image": "",
    "date": "2026-12-16T03:59:46+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaml2dVVLN2Q0U2doU09MdDdPVTc2VHRiNjlPOHRXbC1rbEVQNWZsRklidFJuVldMU3kwS0YwV2Z4LUZZb0lLMVU1b2lRNlo0RVZva1dLMkFyT2E2OFl6N29ab1VWSG1YaWFENXBfVzBSVW1LTVQzXzM3WXhTV2ZmMmdEeWxMZWpvd1gxUEVXWnJkVk10WG1vd3U2Z2V2aERkcGVPbGpkX1ZvN04tanpPdHNsSENJNnEwVXkzb3lOdzBUd0dxenNRMVFHa2dzbk9sZVVfREtmNllpTlZrb0ExNFhkY0Q5cms1WmZjLV9fY2cwbFotZWpJ?oc=5",
+   "summary": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System ANI News",
+   "image": "",
+   "date": "2026-12-16T09:28:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO Conducts Key Parachute Tests For Gaganyaan Mission, 1st Flight Likely In 2027 - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXVKRWZ2bFduUXZ0MHRSUmFOVkZCY0t4MmNXdHBGMHo5eXRVcnA4T2FtbTBxS2tsRnB1aGZ6QzdxSzkzaWpodWpQS0lOWDBXYTNVeEM4NGk4OGlibGMtYk1oUjdZQ0NBQTJTY2ZiWDlHdXZORGRkX1I1MjBkVTUxSUJhRzFMUEdtdVN6azZiZ2RQaTZWOGZhb2FXcTA4amdHS1dRancyTWh1c3ZzSUh1Ti1nZHJwakpQT3VPT0hFZ9IBxwFBVV95cUxOY0M0MURkeldwRHFvMWlmaTBSSHRqLVpPS1laNThZaHgxb2s3VklBc1plNmJsUDhpbDdGa2luc3piUE5fbE5lTElUekQybF9xVHI5Uy04V21NYXp3cFcwZWl2NHBxdFl4QkR6LTlYS2poamtULVdrWjFRR3NZX0hKcDZCanUtRnE0WXNsSVNaNXJRWjFwQjlfekU1dGVIN2VqV25PWThBSkZ5S0pwUWdWNmZqSEhIYjhhT2MxXzdqRmViaXdnZmhV?oc=5",
+   "summary": "ISRO Conducts Key Parachute Tests For Gaganyaan Mission, 1st Flight Likely In 2027 NDTV",
+   "image": "",
+   "date": "2026-12-17T07:25:44+00:00",
    "source": "ISRO news"
   },
   {
@@ -211,22 +235,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "Strengthening India’s Space Sovereignty - Press Information Bureau",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tNHZxQUJKbER3TktaNW5jZFozYUxpNHFxVW1mdGI5aV9PZU5WRlA2a0pGY25yeWF6MHNOMm5wakVPMmpJRFFNT3ZYbGZDYnFTX1FvQl9vVVBKcUVOVVFlalFKRmV1TG1ER1ZnOEFUMDBPcktvS0JMQg?oc=5",
-   "summary": "Strengthening India’s Space Sovereignty Press Information Bureau",
-   "image": "",
-   "date": "2026-12-16T16:44:28+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO conducted validation of new design of Main Parachute for Gaganyaan Mission - ISRO",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51YnktLTJKSHRDeFhfZzFaS1lUdk41dEc1SVpPaEhGc2RObTY0SzVMSWpaQ2RhMXNxZWk3WDJBdlFvOGc0bG1yZDNSR3VLdk5zRFgzVVZocmNVWm16cGlCdFdxZ1NVX3h4SjFhcHlsb2lTaFZZSkpfSkFWRQ?oc=5",
-   "summary": "ISRO conducted validation of new design of Main Parachute for Gaganyaan Mission ISRO",
-   "image": "",
-   "date": "2026-12-15T17:03:08+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "A NASA-ISRO radar satellite watched Mexico City for three months. Parts of it sank more than half an inch a month - Futura, le média qui explore le monde",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNHRYRVBsUkZwX3hBNEh0WWpvbTZEZUZBa3d0QWk0ZGpHaHdhNWV5UUZrdk45QVdhOXNXWVhrMmt2UklZMzROSk40b05Yclo5SUJBMTlXVEotR2NGakJMUTE3ZW9wQkdmZFZVcEF1OW5PV0JrUXM0MGpVMFU0dUtydXFMYU1MdDRaZU4ya2lfTV9DSGF4Q0VOQmJMcE1kN2dhWmFFZ1dNS3h2TXdRUE9iUDFBY0E2LThwUXBtUkd4VEhvYUQ3X2Q2SFhXUnNiRm1QZ3NHUjFkVDUxSl9tRzZmM1phMDFaeEFDMEVj?oc=5",
    "summary": "A NASA-ISRO radar satellite watched Mexico City for three months. Parts of it sank more than half an inch a month Futura, le média qui explore le monde",
@@ -235,27 +243,19 @@
    "source": "ISRO news"
   },
   {
-   "title": "Another milestone in India’s space journey: MEA congratulates ISRO on GSLV-F18 launch - DD News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUF5c2E2UnN5Rl90S1Z1aGZLY2swQjNYQlRLbzhXR1R6NkU1NE5EXzZheW50QzJKUTRwWXNwaUxzaXZuY1gwVGlxOHdCSnB0MU5yVFFGVjRiWEhQeUlMdWM0cmw1elZ5bjdPLVI2UHBmbnpfTG44bldFc1NnMm9INms4TElmQWFyS241dnRsbVRuenB4NnlGSUtFelh4LW1yZlNhSS1XVmtyVTF3WHc?oc=5",
-   "summary": "Another milestone in India’s space journey: MEA congratulates ISRO on GSLV-F18 launch DD News",
+   "title": "Isro satellite spots new system building up in Indian Ocean after twin cyclones - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSmZKT3RsMWRRcEdkRC1FRGtHaHhybm1BTkpSMWdnWHJkVXNMczQ4d0xTVUlxcXh5T1ZUYlZqdHVWQVlkQTZhT05Cam9zYTFoUXk4cHZzMkxrdHpFejF0WUtSWmx1ajFJTFNDOTdJTkRlM0dHbFduNV8tbHM0QkJiaDg4MG52WGV4aEdLNnBMa0ZFYl9Yb3VEOGpJaGZtYmx1ZUNDV2dqWE5jOWY3Y0NyU0J5YVppV2JpYTNxZkZ5bS1tSU1pblJnbEp5NGIwUlF4T2dUMdIB2gFBVV95cUxOQW1EbUh4TTJTLUcya1doRndYdVJOSzJud255cjBlaTFORVlyV19hSlBVdjE1UkRpQi02UGZhSkc3MVhqNTBEdVBfbHBQUlFrNDQ4WXR5Rm9VWkQyc25LNzctUW5IdWhyTXdLVHRST3dUMTJKck04RXlhQ2NkVVJVWXVuR0tJdnpzRmpNekFqNVNzeU5sNmZMRjBTRUJOSnhHckFQV3ppd0RvRVVNaFJEZVo1eXJ2UVh4eFRGVS05RFdRMGQyLUM0U1c0MFBMSzhsQWdLR2JyWFhEZw?oc=5",
+   "summary": "Isro satellite spots new system building up in Indian Ocean after twin cyclones India Today",
    "image": "",
-   "date": "2026-12-15T18:45:20+00:00",
+   "date": "2026-12-15T07:55:48+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "ISRO tests two-stage parachute system for Gaganyaan - Manorama Yearbook",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTRoYUE0Z3dpSzJ1WWlTUTRJR2oxWTdMT0o4WGwwQUpycGlaN2VBMXNRazR5N0pmT3p4c3JuOU0waUtjT29oN1hxaXVjUnB5a1lpX2U5T2UzdUxMdkJtN2FvYXV0ckdfLUIwMklHemU5YnpDS0xmN2dFSXBybm5icEtUQjZjQm43RDJZM1pTczdWX0xXMVRGa2FjdWNUWm9UQmphbkpPSUpFZXZOWTRKUVROeWpQYjl1Nk1TMF9R?oc=5",
-   "summary": "ISRO tests two-stage parachute system for Gaganyaan Manorama Yearbook",
+   "title": "From IIT Kharagpur and ISRO to a $1.1 billion rocket startup: Meet Skyroot co-founder Pawan Kumar Chandana... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQb05fWHFLV0Q0eU9DREo4dHVRdHhnU19rMHZhY1VYYmpKdHQ1WTB0N1M4S01ZYTB2Q0VITUVyMXFJTi1DajR3WmR1ME5ReTlQcTBJa2hGLTJ1OS1sVXRyUlJoMDBtZ2lsNEEtYnl4MlNoU3RHbTAyOVJRVU9OVEVVREdiaGlXRjRFbWdfcGxqT0VNQXlnTTRUaDc3N0VaQlJqZzBjcjNGWmhMR0IwLVhWeTN6UTVJN1Y2WDlzTXZsXzh2Q0E1NzI0RWwzVDc1QzR6Y3RKbDhGSXdvUVI3Ry1OSDY3VDlsemdpbFQxNVBFUk9Vc1d0QTdPU3h6eDFCdDV4UzItek84UEp6NWY4d3phLWFGVGtNZm5BTkZiTVBDSkFVUdIBpwJBVV95cUxNQzZDYmM1YjktbDZrVUtacUNzdzNCMHpSVkRZakZndjNwdzdFcXFrZU1tQnVsbTdWZHB0TEdyZ2xUQTBsTi1sTkN5UElFUDZPYXkxbEZKVllrU05HeS13b1RNY0p6ZXNndlZ4b0JYLVhCNHNyZlV1Q3ZfQjdYa3lFeG9heHE3NnhJQVRrd1EzR2tWcy1tTUhVWFFQOWpxQ05vNlc4UFRNM3VWZ3lIcHRuUFYyTnpEeS1GZ3FxUjlMUTA5dTloVVpkWGI0NWlVWkJBV1EtTm5MVXlZUGJxMDdOYjVfQzR4YXUwNWRabG9FMFVtRng0bjJkMHNpOXd0VUEzaWk4LUtWRVYtSzF2cVJzLXhuT19LS0NsYTltTV9EcXNVRFNqMXNN?oc=5",
+   "summary": "From IIT Kharagpur and ISRO to a $1.1 billion rocket startup: Meet Skyroot co-founder Pawan Kumar Chandana... Moneycontrol.com",
    "image": "",
-   "date": "2026-12-16T11:20:34+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO tests two-stage reefing main parachute for Gaganyaan crew module - Decode Civils",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQVNjZnkwTnJjVmdybVJrUlZfeVJ1eTRyaXVvNmNzVlg0bl9IOWxDdW9vaTA5VkdXQy1yVXJPUVBPSDZHa25waE1YTFFGQXpsTjZfclo2cUhrZHd5RWl3OVlGZkV1LUVfeDVNNy01eXNzRjRLYXE0TnhXbVY3dFBOcjd0ankwQnBXcUpjRzh4TmhHTlBUTHJLYTYxSmVkQ3ZpcEhtYWQ4dGFGVXhtNTJwVGFqelVUTFUwX2M1b3ZqMU50RUlEZmZycmRvWi04X1hWY3JZOUNIT28xTGljY0FQc29FQjRHc3ZzM24yQmlYb0kzZGhW?oc=5",
-   "summary": "ISRO tests two-stage reefing main parachute for Gaganyaan crew module Decode Civils",
-   "image": "",
-   "date": "2026-12-17T01:30:04+00:00",
+   "date": "2026-12-15T12:14:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -315,19 +315,19 @@
    "source": "The Hindu (Science)"
   },
   {
+   "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
+   "link": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
+   "summary": "He steered the company through turbulent times, including hostile takeover attempts by Reliance. Among his landmark decisions was the demerger of the cement business, which was transferred to the Aditya Birla Group, help",
+   "image": "https://th-i.thgim.com/public/incoming/fqegxr/article71823866.ece/alternates/LANDSCAPE_1200/a-m-naik.jpg",
+   "date": "2026-12-17T01:21:43+00:00",
+   "source": "The Hindu (Industry)"
+  },
+  {
    "title": "Beta launch of new car, 2-wheeler cover brings Bima Sugam to life",
    "link": "https://www.thehindu.com/business/Industry/beta-launch-of-new-car-2-wheeler-cover-brings-bima-sugam-to-life/article71824080.ece",
    "summary": "The launch coincided with the December 15 deadline for all general insurers to offer new private cars and two-wheelers a four-tier motor insurance policy covering third party liability, legal liability to occupants, pers",
    "image": "https://th-i.thgim.com/public/business/iyaha2/article71824267.ece/alternates/LANDSCAPE_1200/Bima%20Sugam.jpg",
    "date": "2026-12-16T16:47:54+00:00",
-   "source": "The Hindu (Industry)"
-  },
-  {
-   "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
-   "link": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
-   "summary": "He steered the company through turbulent times, including hostile takeover attempts by Reliance. Among his landmark decisions was the demerger of the cement business, which was transferred to the Aditya Birla Group, help",
-   "image": "https://th-i.thgim.com/public/incoming/eetfbx/article71823866.ece/alternates/LANDSCAPE_1200/a-m-naik.jpg",
-   "date": "2026-12-16T15:47:56+00:00",
    "source": "The Hindu (Industry)"
   },
   {
