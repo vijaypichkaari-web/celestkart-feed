@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-18T06:33:49.172277+00:00",
- "errors": [],
+ "updated": "2026-12-18T13:51:40.368756+00:00",
+ "errors": [
+  "ISRO news: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
+  {
+   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited ",
+   "image": "",
+   "date": "2026-12-18T13:00:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its dr",
+   "image": "",
+   "date": "2026-12-18T06:12:30+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
@@ -48,22 +66,6 @@
    "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, tech",
    "image": "",
    "date": "2026-12-17T16:52:46+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
-   "image": "",
-   "date": "2026-12-17T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Terra’s Parting Shot",
-   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-   "image": "",
-   "date": "2026-12-17T05:00:00+00:00",
    "source": "NASA"
   },
   {
@@ -131,6 +133,22 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
+   "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
+   "summary": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZyzzG432tACosrbfrvsg2N-1920-80.png",
+   "date": "2026-12-18T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
+   "link": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+   "summary": "Supermoons are often celebrated for being bigger and brighter than ordinary full moons, but how much of a difference can we actually see with the naked eye?",
+   "image": "https://cdn.mos.cms.futurecdn.net/aFz7YLGj7VbJZcANxZhQhK-1920-80.jpg",
+   "date": "2026-12-18T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
    "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
    "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
@@ -177,86 +195,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/oEZcncuhQxqahB7wbT8MDH-1920-80.png",
    "date": "2026-12-17T15:00:00+00:00",
    "source": "Space.com"
-  },
-  {
-   "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-   "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
-   "image": "https://cdn.mos.cms.futurecdn.net/tBn34pVNTQNbrWL7FNseHd-1920-80.jpg",
-   "date": "2026-12-17T13:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
-   "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
-   "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
-   "image": "https://cdn.mos.cms.futurecdn.net/WjJoTuDWUwhFwuVRcf9tpj-1920-80.jpg",
-   "date": "2026-12-17T11:09:01+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Bengaluru satellite centre chief leads space boss race - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
-   "summary": "Bengaluru satellite centre chief leads space boss race The New Indian Express",
-   "image": "",
-   "date": "2026-12-18T04:29:49+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Four SKUAST-K Students Selected For Three-Month ISRO Internship - Kashmir Life",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3RRcG5nb29vc3E3dGpTUzg3dFlnSExyVFVfOTRZdDZ5MWVoa2hrUmt0YXBQaTN1dnVrbWY4MUJ2T0hpbnBrZkJZNmR0amQ1b2N0SWxjbzNkRmFVYTJKU0w4MV9tYU9FdUxDaDdVVGlpTkM4ZGV2bkFwRGFZTW00NnkzR2pVNFRKcEtjZXZkaFRSd25ETWhYSEhUMA?oc=5",
-   "summary": "Four SKUAST-K Students Selected For Three-Month ISRO Internship Kashmir Life",
-   "image": "",
-   "date": "2026-12-16T15:35:09+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO Conducts Key Parachute Tests For Gaganyaan Mission, 1st Flight Likely In 2027 - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXVKRWZ2bFduUXZ0MHRSUmFOVkZCY0t4MmNXdHBGMHo5eXRVcnA4T2FtbTBxS2tsRnB1aGZ6QzdxSzkzaWpodWpQS0lOWDBXYTNVeEM4NGk4OGlibGMtYk1oUjdZQ0NBQTJTY2ZiWDlHdXZORGRkX1I1MjBkVTUxSUJhRzFMUEdtdVN6azZiZ2RQaTZWOGZhb2FXcTA4amdHS1dRancyTWh1c3ZzSUh1Ti1nZHJwakpQT3VPT0hFZ9IBxwFBVV95cUxOY0M0MURkeldwRHFvMWlmaTBSSHRqLVpPS1laNThZaHgxb2s3VklBc1plNmJsUDhpbDdGa2luc3piUE5fbE5lTElUekQybF9xVHI5Uy04V21NYXp3cFcwZWl2NHBxdFl4QkR6LTlYS2poamtULVdrWjFRR3NZX0hKcDZCanUtRnE0WXNsSVNaNXJRWjFwQjlfekU1dGVIN2VqV25PWThBSkZ5S0pwUWdWNmZqSEhIYjhhT2MxXzdqRmViaXdnZmhV?oc=5",
-   "summary": "ISRO Conducts Key Parachute Tests For Gaganyaan Mission, 1st Flight Likely In 2027 NDTV",
-   "image": "",
-   "date": "2026-12-17T07:25:44+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWtRR0pJRFUzLTF6anBVYkFERUx6cHNkRWN2SzhFYUczYTh2ZTFqOWItN1c0U1JfcUZkN1V1LTROWFJrWml2ZHhWeGZrM3M2UnE5eTB0R3BvVTFVNThxNHRqNnpoZGJZQjF4NnNLTjFIY2l5Tl9HY0l0djlQaW5iNzlkRHFrdGJlaWVuUWRTMEVSanZOUDNIRVRZSEQxVjBCMjdURnpqNjFvR2ZBVWFVajhLUlNMVFhVN2ozczliT2hWR2ltRVY4NlgwVdIB0gFBVV95cUxNbXVLM2daMkllQmlTZzBLTWZCZW5TUXhsVzNpTXFvVVVyNlEwcjJ0Y1lwUUFWYXRhWm1yd0lnYmtIRlJhb1B5eGZWQlVBQVhlMUlIZVNIN2lDbFhJN1VYamtrVml2LVJoS25NR3BjUTU4UlJoWG54RkRRU3ZzczJkVk9UWEVQcENtLTczcjZ2am9vcTQ2TDFpd1FXTFNBYTJKcFZnLXJTdl83cGRSNTVKbjFzcWlKTHJaZ3Vod1ZvUzVXY2UzLUJjV1J5MmhHSzJoLUE?oc=5",
-   "summary": "Gaganyaan: ISRO conducts new test to validate design of main parachute The Hindu",
-   "image": "",
-   "date": "2026-12-16T03:59:46+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaml2dVVLN2Q0U2doU09MdDdPVTc2VHRiNjlPOHRXbC1rbEVQNWZsRklidFJuVldMU3kwS0YwV2Z4LUZZb0lLMVU1b2lRNlo0RVZva1dLMkFyT2E2OFl6N29ab1VWSG1YaWFENXBfVzBSVW1LTVQzXzM3WXhTV2ZmMmdEeWxMZWpvd1gxUEVXWnJkVk10WG1vd3U2Z2V2aERkcGVPbGpkX1ZvN04tanpPdHNsSENJNnEwVXkzb3lOdzBUd0dxenNRMVFHa2dzbk9sZVVfREtmNllpTlZrb0ExNFhkY0Q5cms1WmZjLV9fY2cwbFotZWpJ?oc=5",
-   "summary": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System ANI News",
-   "image": "",
-   "date": "2026-12-16T09:28:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "A NASA-ISRO radar satellite watched Mexico City for three months. Parts of it sank more than half an inch a month - Futura, le média qui explore le monde",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNHRYRVBsUkZwX3hBNEh0WWpvbTZEZUZBa3d0QWk0ZGpHaHdhNWV5UUZrdk45QVdhOXNXWVhrMmt2UklZMzROSk40b05Yclo5SUJBMTlXVEotR2NGakJMUTE3ZW9wQkdmZFZVcEF1OW5PV0JrUXM0MGpVMFU0dUtydXFMYU1MdDRaZU4ya2lfTV9DSGF4Q0VOQmJMcE1kN2dhWmFFZ1dNS3h2TXdRUE9iUDFBY0E2LThwUXBtUkd4VEhvYUQ3X2Q2SFhXUnNiRm1QZ3NHUjFkVDUxSl9tRzZmM1phMDFaeEFDMEVj?oc=5",
-   "summary": "A NASA-ISRO radar satellite watched Mexico City for three months. Parts of it sank more than half an inch a month Futura, le média qui explore le monde",
-   "image": "",
-   "date": "2026-12-16T23:46:03+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "From Jeypore to ISRO: Two young Odisha innovators turn space dreams into reality - Odisha TV",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU21qYjhMeE1TdkRrUXJkS3daNzVGdEdYRGxXbkRSUmdWaVRUZ3B0RjdibS1BQ01OMGRha20xTzdHNWYyZWU5enA3R2Fwamh2X08xdmhDMUZQX0tnV0Frem12QlIyQ1ktUC1ZSHFGU1BoMy00T1hFRjQ4azgxYTlCZWdDNTk5TnUtbF9HcG4wOXVkeUoteDlpbEhudEhDU0RfUXViY3hnd3FzcThzQUpnZDRuR1dQZ9IBuwFBVV95cUxPV0UxeWRCVDFRYXdkbXhHM29VU2Z4ZFZuUmdWVmNISG1lYzdXNWJJU0tudF9mRDgtY0twTm9faHoyWmFwUkxMWENGY3JOQVo1YTZrcVJQZ25lbkxGU09jb1ZyVHljVWNhVG9sVVpoNzdqa2NoRHA4eFZTTm95ZDd1Y3h1bzNrWU5Rdzdla25KM3JLMVp3WWFVZGs4azNfS0ljU0VIWFhSX3lvQVhrd1AwZmxQM1MwVmRzcUZR?oc=5",
-   "summary": "From Jeypore to ISRO: Two young Odisha innovators turn space dreams into reality Odisha TV",
-   "image": "",
-   "date": "2026-12-17T07:07:47+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Isro satellite spots new system building up in Indian Ocean after twin cyclones - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSmZKT3RsMWRRcEdkRC1FRGtHaHhybm1BTkpSMWdnWHJkVXNMczQ4d0xTVUlxcXh5T1ZUYlZqdHVWQVlkQTZhT05Cam9zYTFoUXk4cHZzMkxrdHpFejF0WUtSWmx1ajFJTFNDOTdJTkRlM0dHbFduNV8tbHM0QkJiaDg4MG52WGV4aEdLNnBMa0ZFYl9Yb3VEOGpJaGZtYmx1ZUNDV2dqWE5jOWY3Y0NyU0J5YVppV2JpYTNxZkZ5bS1tSU1pblJnbEp5NGIwUlF4T2dUMdIB2gFBVV95cUxOQW1EbUh4TTJTLUcya1doRndYdVJOSzJud255cjBlaTFORVlyV19hSlBVdjE1UkRpQi02UGZhSkc3MVhqNTBEdVBfbHBQUlFrNDQ4WXR5Rm9VWkQyc25LNzctUW5IdWhyTXdLVHRST3dUMTJKck04RXlhQ2NkVVJVWXVuR0tJdnpzRmpNekFqNVNzeU5sNmZMRjBTRUJOSnhHckFQV3ppd0RvRVVNaFJEZVo1eXJ2UVh4eFRGVS05RFdRMGQyLUM0U1c0MFBMSzhsQWdLR2JyWFhEZw?oc=5",
-   "summary": "Isro satellite spots new system building up in Indian Ocean after twin cyclones India Today",
-   "image": "",
-   "date": "2026-12-15T07:55:48+00:00",
-   "source": "ISRO news"
   },
   {
    "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
