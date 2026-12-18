@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T18:53:21.435190+00:00",
+ "updated": "2026-12-18T22:46:35.017977+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the pay",
+   "image": "",
+   "date": "2026-12-18T20:21:49+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA Takes Quantum Communications to Skies",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research",
+   "image": "",
+   "date": "2026-12-18T19:22:10+00:00",
+   "source": "NASA"
+  },
   {
    "title": "Space Station Festivities",
    "link": "https://www.nasa.gov/image-article/space-station-festivities/",
@@ -48,22 +64,6 @@
    "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress",
    "image": "",
    "date": "2026-12-18T15:26:35+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in",
-   "image": "",
-   "date": "2026-12-18T15:23:15+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "LEAP: Legged Exploration Across the Plume",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this ",
-   "image": "",
-   "date": "2026-12-18T15:22:51+00:00",
    "source": "NASA"
   },
   {
@@ -131,6 +131,54 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+   "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+   "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
+   "image": "https://cdn.mos.cms.futurecdn.net/52TQpSLVoNhamVPoepwvJ-1920-80.jpg",
+   "date": "2026-12-18T22:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+   "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
+   "date": "2026-12-18T21:02:34+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+   "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+   "summary": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
+   "image": "https://cdn.mos.cms.futurecdn.net/cUXWtowHPCZHDZRRtLpJLN-1920-80.jpg",
+   "date": "2026-12-18T21:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+   "image": "https://cdn.mos.cms.futurecdn.net/rQqq3NpyFi8zFkh5qhxykn-1920-80.png",
+   "date": "2026-12-18T20:51:42+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
+   "link": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
+   "summary": "The Christmas Star in the story of the nativity may not have been a star at all. A new study suggests its movements weren't consistent with those of a natural celestial object.",
+   "image": "https://cdn.mos.cms.futurecdn.net/fteXGGpdq7cwCA6sG3Pwt3-1920-80.png",
+   "date": "2026-12-18T19:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+   "link": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
+   "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
+   "image": "https://cdn.mos.cms.futurecdn.net/63jFWrm8BwJQFPCm6EZpvR-1920-80.png",
+   "date": "2026-12-18T19:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
    "link": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan",
    "summary": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
@@ -147,67 +195,11 @@
    "source": "Space.com"
   },
   {
-   "title": "Our favorite last-minute Christmas gifts for space fans 2026",
-   "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
-   "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-   "image": "https://cdn.mos.cms.futurecdn.net/CHpW2iGTmpQf4PmRySeDZT-1920-80.jpg",
-   "date": "2026-12-18T15:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-   "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png",
-   "date": "2026-12-18T15:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
-   "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
-   "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
-   "image": "https://cdn.mos.cms.futurecdn.net/4mm3cx8pRfYrGLGzb6CwLB-1920-80.jpg",
-   "date": "2026-12-18T14:00:02+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-   "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
-   "summary": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZyzzG432tACosrbfrvsg2N-1920-80.png",
-   "date": "2026-12-18T13:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
-   "link": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
-   "summary": "Supermoons are often celebrated for being bigger and brighter than ordinary full moons, but how much of a difference can we actually see with the naked eye?",
-   "image": "https://cdn.mos.cms.futurecdn.net/aFz7YLGj7VbJZcANxZhQhK-1920-80.jpg",
-   "date": "2026-12-18T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-   "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
-   "image": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg",
-   "date": "2026-12-18T00:04:09+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "ISRO lists Gaganyaan progress, but no G-1 mission date yet - The New Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnlwSFBmM2xGN3ljUGVSbTdEajRXcUJmeDd0bEJDbnFmR0NnczA0WkJYS1FtZ1NRUV9IVDhSVmp4T0JkcExkSUhoN3NPdG9TbWE1NWhXY3lHTVEwV1FDemJEX2dPZ2VHZGRoSUJvd05tZDN1TmZ3ckNkUGNaRWhSczYxY2xCYkpRZFROTDk4bWIwbWV5Ui1FOUJIdDc0SjZHclpOQjdTWFE3VUkwbmdpVFZucGFNZkMwZUw00gHIAUFVX3lxTE1Ha2U1Rk1WY2prMENueVllMDRoWDFYN3hkaV96Q3ZGbXo1VWJRLW1QS0FGSmJORVVkSXF3cHU3WkU4Nldnb0djVV84V3h6QWsxWWFHU0IxUGllS3VTcXI3allLNkloVl91aHNOQkZyenZ3dGphdy1qQ0V1WVFzOTRnbnJ1MzJIVjQ2NGJXZW1Mem1sclhVTU1mOG9Qa1A3WGhrRWFjN3B5N2kxZUhURVVwRzJtb0hKNmNWTnFYaFVpVTBSNDU0YjVU?oc=5",
-   "summary": "ISRO lists Gaganyaan progress, but no G-1 mission date yet The New Indian Express ISRO Conducts Key Parachute Tests For Gaganyaan Mission, 1st Flight Likely In 2027 NDTV Department of Space year DD News",
+   "summary": "ISRO lists Gaganyaan progress, but no G-1 mission date yet The New Indian Express Gaganyaan: ISRO conducts new test to validate design of main parachute The Hindu Department of Space year DD News",
    "image": "",
    "date": "2026-12-18T02:15:22+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026 - Press Information Bureau",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMcDc3bFRhT2lLQlp1b3E1NUJOeUh6aWFNS0tGdEZHSE51VWJGLU5uaF9xazZyemVmdHEzNGNrNkJHblVOajJtQ2dESEFNNEpzNzRmMHlFaHQ5ZGhRVzV4U3A4WmstdWlW?oc=5",
-   "summary": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026 Press Information Bureau",
-   "image": "",
-   "date": "2026-12-17T09:56:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,11 +211,19 @@
    "source": "ISRO news"
   },
   {
-   "title": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnJVbWtYOV9lMHhqcXR0S1VUWTV0dF9VMjh5UVMwcFMzQzM0VHoza3V6ek1hR3lKYlNFSVhqNTIyRDJXSFhnMmZqTktDS2RXTUoyTHhqZ0wzUUJ6My1KQ1FqbXZndXl6TDlLWkxHZHNwMHFoVWFlay1pbFMxaFpXXy1vTWE3Z1hoOWR1OWRQNl9wWUpwemF0VnlFa1NnZi1lQjN3UkNHb29heEs3UGcyQlZDOVFsbUNPTlFqNHNiTFB2Y1hhTVhFREhoVkFTMXJMVHfSAd8BQVVfeXFMTi05ZzhPWl9Sbm5Memw3NUJnV0pqWFVUN3gxLUpyWVZiazV6N1JkZDR6MldLR010UG1lZXNyTWx2ZWpLcWo0aTJ3YjFZeV9pc0JqLXJ2VXZBUldoYW4xWWtLa29XREp2cXUzNmhpWGg3T1FUMXZoVV90NF9kWTVmcDE2S2pQbE1DZmtsQzVpSW5yWm1Xckk2ckJSY2RGVVZENFdkXzZ6ZF9nX0VEZjBUeDZLc1VzOExQdlZRWVpFcW5BM2E3dU5OVWZFM0QtUF9TelR3THJUcEdmS19XdEpIdw?oc=5",
-   "summary": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam The New Indian Express",
+   "title": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026 - Press Information Bureau",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMcDc3bFRhT2lLQlp1b3E1NUJOeUh6aWFNS0tGdEZHSE51VWJGLU5uaF9xazZyemVmdHEzNGNrNkJHblVOajJtQ2dESEFNNEpzNzRmMHlFaHQ5ZGhRVzV4U3A4WmstdWlW?oc=5",
+   "summary": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026 Press Information Bureau",
    "image": "",
-   "date": "2026-12-17T10:35:12+00:00",
+   "date": "2026-12-17T09:56:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Bengaluru satellite centre chief leads space boss race - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
+   "summary": "Bengaluru satellite centre chief leads space boss race The New Indian Express",
+   "image": "",
+   "date": "2026-12-18T01:38:39+00:00",
    "source": "ISRO news"
   },
   {
