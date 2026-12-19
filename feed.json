@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T22:46:35.017977+00:00",
+ "updated": "2026-12-19T02:08:21.302571+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mi",
+   "image": "",
+   "date": "2026-12-18T23:22:21+00:00",
+   "source": "NASA"
+  },
   {
    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
    "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
@@ -59,12 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress",
+   "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+   "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. E",
    "image": "",
-   "date": "2026-12-18T15:26:35+00:00",
-   "source": "NASA"
+   "date": "2026-12-18T22:46:37+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -120,14 +128,6 @@
    "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
    "image": "",
    "date": "2026-12-11T02:11:23+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "SpaceX launches classified payload for the National Reconnaissance Office",
-   "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-   "image": "",
-   "date": "2026-12-10T02:03:43+00:00",
    "source": "Spaceflight Now"
   },
   {
@@ -243,6 +243,14 @@
    "source": "ISRO news"
   },
   {
+   "title": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHByaUYyRWtid1BFVkRTUWNhQzFodnpCaVdTaEZENVhTRUcwV0hxR040SUFtaWJ1M2xNWHh5ZGM4aVlpZ1pIVy1MXzg1a2JrdFNyT1VnVTFYTkRNd0FEMHhETS0zUUNZTjAyZVRMY3dpVlVBdy0ySmx2MTFWVExUbVRmUVNEZDItdnhaOWpfdk1MOUNSTVZNSl9haEhFQ3R0eVoxWWkxNWtoUER4eElKbDRNV3BwM0wzWnVxaXFWUTc2eHlCSTFxbzdFMHdZWm9Z0gHWAUFVX3lxTE03OEtHUFphVWxqaG1jazlCRWJVRUpzc0pNSGQwelFkR1hXUDk3QjdzQmV2b0EwM29LVU93UDJKZXlVUnVKaWZkM2dfU2paUFViT0R6bFVPeFNQUjZuU3pPanl6ZG5GZzU4Nk4zZWFaald6YnJBRnNjMmROZ08xLW9rOEdCWldqM21mbmxKVTJQcVRMSk5kSnR3RnNJbGxEcktiTHVHYm9VZjVBWDJ0X2NpSGZwQWtydXJ0eXFNWWdiVjQtT1JJT0dvLTgyZ1ZwODItdGUwQmc?oc=5",
+   "summary": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites India Today",
+   "image": "",
+   "date": "2026-12-18T07:26:54+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "From rejecting an ISRO job to building a $1 billion company: How IITian Manoj Meena took Atomberg to a... - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSEZab3ZtUlBMcHJQN1JpZ2JHYnNTYlpmajZzektMajZhM1l4SnQ2SUp2T243TEc3OG1haW9wV080RXRETUprUk54WUd1cngtb25HeXVXU01QUXliS2I5YzkxWkxYRlZSdExxNWdwZkFIYnpsMm4xX094djIwQmE5QjlMRUFiSzR0cnRJUDJDMFVzbHlrT0s5YUZna1lLVkZCekFnaEptVFNRaFJlRy1lTHUyejRGM3lUMjQtNjRYU3JJdm44a2FLblk1a0N2aFhWdFoxSVZMQnhOMVIzc0hVS25kNVFUNk5zd09uT0RhcHY5M2p2eWlxT08zbW9vTkZpX1JFYlNVRkNHMVE1anZSc1ln0gGXAkFVX3lxTE83QlhoNzZnTUlaN3p2amhvWk1VcUlvOWNBR2FpNjZpdW1EbFZCYTZzSUFTSElHOGpLZ3NqS240SHVFQVdUODdiS1J2SEc0dG1WakpGbGN2SjFoa0pEMGk3QkFnRUMwVVFKa1BsQVFyRmZUMmtUMXBwX01jLTV1dThnUzIwbExrUWh5SmxlYzlkYmhoTDIxOU9tZnJnRGthSHlQVmJTLW13SVR6UVlCODBvQlZ3YmFZMkJXYkpzYnRXU21QQWJfZ1J0UUk4SG9kR0ozc3JKTlhKM3FRSFJPRWhzRDdESV9UMnpUamZlYV9iMFpnYjVIam5RQjI0YnhrREp1Y1JxdGJiSmMyTEFrV0RGb1lMYmlBdw?oc=5",
    "summary": "From rejecting an ISRO job to building a $1 billion company: How IITian Manoj Meena took Atomberg to a... Moneycontrol.com",
@@ -251,12 +259,12 @@
    "source": "ISRO news"
   },
   {
-   "title": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHByaUYyRWtid1BFVkRTUWNhQzFodnpCaVdTaEZENVhTRUcwV0hxR040SUFtaWJ1M2xNWHh5ZGM4aVlpZ1pIVy1MXzg1a2JrdFNyT1VnVTFYTkRNd0FEMHhETS0zUUNZTjAyZVRMY3dpVlVBdy0ySmx2MTFWVExUbVRmUVNEZDItdnhaOWpfdk1MOUNSTVZNSl9haEhFQ3R0eVoxWWkxNWtoUER4eElKbDRNV3BwM0wzWnVxaXFWUTc2eHlCSTFxbzdFMHdZWm9Z0gHWAUFVX3lxTE03OEtHUFphVWxqaG1jazlCRWJVRUpzc0pNSGQwelFkR1hXUDk3QjdzQmV2b0EwM29LVU93UDJKZXlVUnVKaWZkM2dfU2paUFViT0R6bFVPeFNQUjZuU3pPanl6ZG5GZzU4Nk4zZWFaald6YnJBRnNjMmROZ08xLW9rOEdCWldqM21mbmxKVTJQcVRMSk5kSnR3RnNJbGxEcktiTHVHYm9VZjVBWDJ0X2NpSGZwQWtydXJ0eXFNWWdiVjQtT1JJT0dvLTgyZ1ZwODItdGUwQmc?oc=5",
-   "summary": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites India Today",
-   "image": "",
-   "date": "2026-12-18T07:26:54+00:00",
-   "source": "ISRO news"
+   "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+   "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the ne",
+   "image": "https://th-i.thgim.com/public/incoming/dt8xch/article71832586.ece/alternates/LANDSCAPE_1200/AFP_D8NT663.jpg",
+   "date": "2026-12-19T01:13:55+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
