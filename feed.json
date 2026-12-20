@@ -1,71 +1,9 @@
 {
- "updated": "2026-12-20T06:17:46.501512+00:00",
- "errors": [],
+ "updated": "2026-12-20T13:17:34.088477+00:00",
+ "errors": [
+  "NASA: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
-  {
-   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
-   "image": "",
-   "date": "2026-12-20T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra",
-   "image": "",
-   "date": "2026-12-19T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-   "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existi",
-   "image": "",
-   "date": "2026-12-19T03:21:02+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mi",
-   "image": "",
-   "date": "2026-12-18T23:22:21+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the pay",
-   "image": "",
-   "date": "2026-12-18T20:21:49+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Takes Quantum Communications to Skies",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research",
-   "image": "",
-   "date": "2026-12-18T19:22:10+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Space Station Festivities",
-   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity modu",
-   "image": "",
-   "date": "2026-12-18T17:10:13+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest ins",
-   "image": "",
-   "date": "2026-12-18T16:56:28+00:00",
-   "source": "NASA"
-  },
   {
    "title": "SpaceX launches Amazon Leo satellites from Florida",
    "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
@@ -131,6 +69,14 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+   "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+   "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
+   "image": "https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg",
+   "date": "2026-12-20T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
    "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
    "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
@@ -187,14 +133,6 @@
    "source": "Space.com"
   },
   {
-   "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
-   "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-   "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
-   "image": "https://cdn.mos.cms.futurecdn.net/52TQpSLVoNhamVPoepwvJ-1920-80.jpg",
-   "date": "2026-12-18T22:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5",
    "summary": "Applied mathematics and computation drive technological innovation, says ISRO scientist The Hindu",
@@ -203,27 +141,27 @@
    "source": "ISRO news"
   },
   {
-   "title": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnJVbWtYOV9lMHhqcXR0S1VUWTV0dF9VMjh5UVMwcFMzQzM0VHoza3V6ek1hR3lKYlNFSVhqNTIyRDJXSFhnMmZqTktDS2RXTUoyTHhqZ0wzUUJ6My1KQ1FqbXZndXl6TDlLWkxHZHNwMHFoVWFlay1pbFMxaFpXXy1vTWE3Z1hoOWR1OWRQNl9wWUpwemF0VnlFa1NnZi1lQjN3UkNHb29heEs3UGcyQlZDOVFsbUNPTlFqNHNiTFB2Y1hhTVhFREhoVkFTMXJMVHfSAd8BQVVfeXFMTi05ZzhPWl9Sbm5Memw3NUJnV0pqWFVUN3gxLUpyWVZiazV6N1JkZDR6MldLR010UG1lZXNyTWx2ZWpLcWo0aTJ3YjFZeV9pc0JqLXJ2VXZBUldoYW4xWWtLa29XREp2cXUzNmhpWGg3T1FUMXZoVV90NF9kWTVmcDE2S2pQbE1DZmtsQzVpSW5yWm1Xckk2ckJSY2RGVVZENFdkXzZ6ZF9nX0VEZjBUeDZLc1VzOExQdlZRWVpFcW5BM2E3dU5OVWZFM0QtUF9TelR3THJUcEdmS19XdEpIdw?oc=5",
-   "summary": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam The New Indian Express",
+   "title": "From working as an ISRO scientist to securing UPSC ESE AIR 4: Meet Annu Niraj, the iiSc Bengaluru gold... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYTBRNHFqVkp6NFdvbkdsLUJBcndzOFlkVWdxZk9sOXlwaU5CdUEtaTlZb1F5MmZYS2ljV3JPSGhnaVd0aHRzSHNJb2kyaklBUzMzeFVhLU85VkZ3RXVJbGRITGZwVTgyUFh6OXA4UlA3N1Nqd1dMVUtDMWRWTWRkd29kRndDbG10Q3h4T3c1YWFPcHFGTVFwQmRlN1NDNVpSaWhxOWRXNmxJdW1YUXFpVndBeVg5U3BWT3p6eWczcmZRQ3czcFp3SDkyOHRoWEJneERWcEFvc243bXRKTWRvRE1lUWtOMEJTOUdVNzZOVG94S01qdXBZOUU5UUtJc21mMzFMMHU5VkNCZDhPSEF1T0pqaFF0MlVfUjN5ajZMZUFCYTZtT1JZNEo3eTg5M2VVRkxxUjlFUjJBaHfSAcACQVVfeXFMT1FnWlFVRGFDR010djk0SlJlcENLLS1helZ5Uk1Oc09VdmVCbFBOVjJTdkZqMURSUHlUdUplZFhjMEFaZEx5UE9aT1VyR0E3NUtJSWZCWWVsYnNld2k2dm1IYlJFT3lXMFV2VXh5N3RPSGxzRkxSNzNpQWhLbHJZdG5YZWdDYV9BR2p2VUJlMkc5cERrbmI2MGY5ZlRqZXZHNUppbkhuU04zV3BwaFB6UkFNWl9pR0dvd21oVGNPZ3NwZjRQZXZBMEswVlFCbzVxZ09jSmFGWkhnSkxrbTVoRVl0a0lrWFBld21OMGp5cmtCZWwxd0sycm1CSkJnZzNUdmhWYzk0Q09jVmxSTGF4cDBXZnkxd0lCT0NSRmVFa080Q2lIemFEbmJpM3RGdC1PaUZERUtYbEx3MTBsRmJzekg?oc=5",
+   "summary": "From working as an ISRO scientist to securing UPSC ESE AIR 4: Meet Annu Niraj, the iiSc Bengaluru gold... Moneycontrol.com",
    "image": "",
-   "date": "2026-12-17T10:35:12+00:00",
+   "date": "2026-12-20T13:03:00+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Department of Space year - DD News",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcllsUnNYdWNrYVZGYTBFNGV3MDNxcEMxRHM1NzNGN1A2R1lJOGl0c3JBaDhvM2VuZFREZVVac3dSYlRPY282WncwczZBV0tuN3JPZkJpQUl1TnpSaXJMTGR3UGVHcXd1R1JRWFV1c3Mwci03QTJ4bTJpb0lvYWlmS0R6RURidmFBa2YtcmVEVXlDVDBLbVpXQTNxeWstdUxRdXJoMU5HdHZ3WGRBZmxzSTBBejQ4MjBGS0FQcVlGVzVISEdyME9oU2IxTU1MRDFfbC00TVA2RFNLbkMtUlQ3b3lmQk9FQQ?oc=5",
-   "summary": "Department of Space year DD News",
+   "title": "Isro's 2026 milestones: NavIC restored, Gaganyaan moves closer to launch - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUmxBVGw4aUpxTWtUNzN4QTNyRnVrYWRLVFdacmdLbWFUa2JKQ0J0SjNlQWlVWm9fOEoxczZZd1hHTy1QbExfWkxORVozdjNaYTY4RjZ5U0ZCbkJleVQwdXpzWEJzN1o2Q2lLc0t1dVl4eGxobm9hOUdzaFR5THN1d1ZzeERtY2cwdnhxMjBxUkN6NmJYYTY5ejRScmNTd3lfenYzYU1QRnZvRVVKMHQwNUZrYm1ud9IBuwFBVV95cUxQN2ZBcWxlVE5kVXIzLUpNU2hfcGF4NXhWbG41cktVMXZiY1BQYVBMWUlJNEkxV0hCOFBMaGxoSVVvZjBFemkxaHQzX3hrRGVVNklyVlAwUG5SY3pDOTkxZkx3VVVEOUlaaVhoLVNWM1Q4VmdlRHZRVGJYTkxYUXVjMWtZTzcxZUEwSXYyaUpkbUV2TDBnZTZIYmtHdlNrREJlblpVd1VyRlNXSUxTOU5qRU5NbjNqTnRzel93?oc=5",
+   "summary": "Isro's 2026 milestones: NavIC restored, Gaganyaan moves closer to launch Business Standard",
    "image": "",
-   "date": "2026-12-17T10:59:00+00:00",
+   "date": "2026-12-19T03:30:00+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWtRR0pJRFUzLTF6anBVYkFERUx6cHNkRWN2SzhFYUczYTh2ZTFqOWItN1c0U1JfcUZkN1V1LTROWFJrWml2ZHhWeGZrM3M2UnE5eTB0R3BvVTFVNThxNHRqNnpoZGJZQjF4NnNLTjFIY2l5Tl9HY0l0djlQaW5iNzlkRHFrdGJlaWVuUWRTMEVSanZOUDNIRVRZSEQxVjBCMjdURnpqNjFvR2ZBVWFVajhLUlNMVFhVN2ozczliT2hWR2ltRVY4NlgwVdIB0gFBVV95cUxNbXVLM2daMkllQmlTZzBLTWZCZW5TUXhsVzNpTXFvVVVyNlEwcjJ0Y1lwUUFWYXRhWm1yd0lnYmtIRlJhb1B5eGZWQlVBQVhlMUlIZVNIN2lDbFhJN1VYamtrVml2LVJoS25NR3BjUTU4UlJoWG54RkRRU3ZzczJkVk9UWEVQcENtLTczcjZ2am9vcTQ2TDFpd1FXTFNBYTJKcFZnLXJTdl83cGRSNTVKbjFzcWlKTHJaZ3Vod1ZvUzVXY2UzLUJjV1J5MmhHSzJoLUE?oc=5",
-   "summary": "Gaganyaan: ISRO conducts new test to validate design of main parachute The Hindu",
+   "title": "Bengaluru satellite centre chief leads space boss race - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
+   "summary": "Bengaluru satellite centre chief leads space boss race The New Indian Express",
    "image": "",
-   "date": "2026-12-16T03:59:46+00:00",
+   "date": "2026-12-18T01:38:39+00:00",
    "source": "ISRO news"
   },
   {
@@ -235,22 +173,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO lists Gaganyaan progress, but no G-1 mission date yet - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnlwSFBmM2xGN3ljUGVSbTdEajRXcUJmeDd0bEJDbnFmR0NnczA0WkJYS1FtZ1NRUV9IVDhSVmp4T0JkcExkSUhoN3NPdG9TbWE1NWhXY3lHTVEwV1FDemJEX2dPZ2VHZGRoSUJvd05tZDN1TmZ3ckNkUGNaRWhSczYxY2xCYkpRZFROTDk4bWIwbWV5Ui1FOUJIdDc0SjZHclpOQjdTWFE3VUkwbmdpVFZucGFNZkMwZUw00gHIAUFVX3lxTE1Ha2U1Rk1WY2prMENueVllMDRoWDFYN3hkaV96Q3ZGbXo1VWJRLW1QS0FGSmJORVVkSXF3cHU3WkU4Nldnb0djVV84V3h6QWsxWWFHU0IxUGllS3VTcXI3allLNkloVl91aHNOQkZyenZ3dGphdy1qQ0V1WVFzOTRnbnJ1MzJIVjQ2NGJXZW1Mem1sclhVTU1mOG9Qa1A3WGhrRWFjN3B5N2kxZUhURVVwRzJtb0hKNmNWTnFYaFVpVTBSNDU0YjVU?oc=5",
-   "summary": "ISRO lists Gaganyaan progress, but no G-1 mission date yet The New Indian Express",
-   "image": "",
-   "date": "2026-12-18T02:15:22+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "A NASA-ISRO radar satellite watched Mexico City for three months. Parts of it sank more than half an inch a month - Futura, le média qui explore le monde",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNHRYRVBsUkZwX3hBNEh0WWpvbTZEZUZBa3d0QWk0ZGpHaHdhNWV5UUZrdk45QVdhOXNXWVhrMmt2UklZMzROSk40b05Yclo5SUJBMTlXVEotR2NGakJMUTE3ZW9wQkdmZFZVcEF1OW5PV0JrUXM0MGpVMFU0dUtydXFMYU1MdDRaZU4ya2lfTV9DSGF4Q0VOQmJMcE1kN2dhWmFFZ1dNS3h2TXdRUE9iUDFBY0E2LThwUXBtUkd4VEhvYUQ3X2Q2SFhXUnNiRm1QZ3NHUjFkVDUxSl9tRzZmM1phMDFaeEFDMEVj?oc=5",
-   "summary": "A NASA-ISRO radar satellite watched Mexico City for three months. Parts of it sank more than half an inch a month Futura, le média qui explore le monde",
-   "image": "",
-   "date": "2026-12-16T23:46:03+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "Meet Pawan Kumar Chandana: The former ISRO engineer who left a secure career to build India's private roc - The Times of India",
    "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPVkhjSVBsYlVYeV9IOHBkZHNZT0h1VHFZUE1PSXkzV2FwREEyQmFjRExCRkZ3YnBONzdiaEgzX1Z2UjRPSXpFdjJOMkJYWUFSZVlaYXJhWG1wbG9rMnoxY0ZDOWFReXdkT0NaYlBSamQwUXJBU3hyUk1WNVk2SjBGamRxQnJGLTE1QmFvT3FrTFpzcjlGREV2bDRRM2FpSXRlTUpfeGdRLUREbXFkTEFLcEM4dl9PdE1GY1c5SVdvbkhJNThLRGd3MUFzS0w0bEwzTkNzUkhCbHF6QmtHeUhOcFJaRVhwOEdxekVaWG8xbUxJZlVrN0dPT041cHpyMnhXTUdibDdBdzRSRGRfSWpodDRCUEtPVWgxWFlHd0JJMWFsN0dsU2QtSmUydFA0WnJHY1JVcXlmX0pyc09wR1laMWJnRFJwX2xpMU5ETHZOMDlKUkpLcnBfOGtRX3JGaTVnNTd5UnJBVW1YQlRoRnBVR3RxY9IB-AJBVV95cUxPTlNCMkhTOUZGdzFyblpwWjktaW9ldERSeG1YbWZjMUdRbnh3aU05YzNkMVJxTGtxellQbDEza0xDQ25ic3BFclFkVFFkTkFYakdBQ29SV1lfRXhROWhWaHZtcFFqOVg2NGp6T1dpLTROLVlrUFZZNUpsME5QRmltUGZzdF9iUGoyVHRyYlR0N3JaQnJRdHY4NFBOWGd3SlBRSGx3VkU1U2RDdkZKM08zc2s2QzVPdkpMdnhHeU9SREltM3JOa01tTnd2WWVWaWd1aFVjQ3BTT1V4TFVvc0hQcHRjNHRlTzFjY3lBbWYzWFc0WXFSeXlCQXB1aURkem9MbVpDVEUxaEVRWVQ5djlPNm1qVjFITS1lb2tGNGFmZVg4d1AtNDJUTkdVbFV6RC0zTHNXQm9tVzFCeW0zbVFFSnlHS1UwVUdSQXoyLWJxZVFjTzc5cDJwcjk3eVdTYWxqeEZBV21NXzZVQ05nTEctUGxQbjBiVncz?oc=5",
    "summary": "Meet Pawan Kumar Chandana: The former ISRO engineer who left a secure career to build India's private roc The Times of India",
@@ -259,11 +181,27 @@
    "source": "ISRO news"
   },
   {
+   "title": "Chandigarh University in Collaboration with ISRO Launches Satellite Technology Boot Camp 2026 to Nurture Next-Generation Space Innovators - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOWVPalUxcDAtbDdFdGZOb1RtYmdDTDg0VmxLV0UtMW1HeWpsNmhZeFJEUUY1ekNnYjJLQUQ1UkRrX3NoR2xXV1lsUy1XTHh3U1h1RHBWNk05QXZ3OGxDMjkzSUxiOF80VmhWRW52SkJHUmM2V0xETlQtMWQ4WG9aMWdCTTJ0bXpIRG1jX0k5cWVxajNIWk5yYjN0aGlwbXhpSl9DRjBGWVBNNnNrd1V3MHhZVkFVT1k1Rk9MdURXWGgzamE3bmdNd29qUTNET2VWQmR0Q3ZmdUZPWXd1T0tnenpMdkQxMXNwLTljakRjSm0zeE1ZZVc1TjN2WkE2N0FvY3VpdUlodkxaR1EwQVJGT0tEaGJoNnVLcHNNUFRwMjhCdw?oc=5",
+   "summary": "Chandigarh University in Collaboration with ISRO Launches Satellite Technology Boot Camp 2026 to Nurture Next-Generation Space Innovators PR Newswire",
+   "image": "",
+   "date": "2026-12-18T06:37:50+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "4 SKUAST-K students selected for ISRO internship - Rising Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDRJOGU4Q1NNMEkxa2I3TTVyMjJFb3FWbzVRd1VNSElpZFZ5Nm00Tlp1YUdkYlIxeTM5endfTTN6X0R5dGlLc2tWVzhraTVHanpSUGZpQnFnSWs5bXJMMTVxMzZSb2ZWTldWOVBTcjdZQ05oWW1aZ0RoM1NiVHEwYTQ2VjVxYWpWNkE1a2JmaHU2UQ?oc=5",
+   "summary": "4 SKUAST-K students selected for ISRO internship Rising Kashmir",
+   "image": "",
+   "date": "2026-12-17T03:06:46+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "SpaceX aims again for double catch on Starship rocket launch",
    "link": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
    "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
    "image": "https://th-i.thgim.com/public/sci-tech/science/a4yug/article71837405.ece/alternates/LANDSCAPE_1200/SpaceX.jpg",
-   "date": "2026-12-20T03:33:22+00:00",
+   "date": "2026-12-20T12:07:13+00:00",
    "source": "The Hindu (Science)"
   },
   {
