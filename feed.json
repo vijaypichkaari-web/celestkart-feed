@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:20:35.197866+00:00",
+ "updated": "2026-12-20T22:22:10.624677+00:00",
  "errors": [],
  "items": [
   {
@@ -67,7 +67,7 @@
    "source": "NASA"
   },
   {
-   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "title": "Propellant-system leak causes scrub of Starship Flight 16",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
    "image": "",
@@ -131,6 +131,14 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+   "summary": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
+   "image": "https://cdn.mos.cms.futurecdn.net/oJrgyU4S6TNr5g28LD2s7F-1920-80.jpg",
+   "date": "2026-12-20T21:29:41+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
    "summary": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
@@ -171,7 +179,7 @@
    "source": "Space.com"
   },
   {
-   "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+   "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
    "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
    "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
    "image": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
@@ -184,14 +192,6 @@
    "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
    "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
    "date": "2026-12-19T15:07:51+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Will we ever be able to accurately predict the northern lights?",
-   "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-   "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
-   "image": "https://cdn.mos.cms.futurecdn.net/34DKtUPGsreAGLAgY4upNK-1920-80.jpg",
-   "date": "2026-12-19T15:00:00+00:00",
    "source": "Space.com"
   },
   {
@@ -235,6 +235,14 @@
    "source": "ISRO news"
   },
   {
+   "title": "Meet Pawan Kumar Chandana: The former ISRO engineer who left a secure career to build India's private roc - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPVkhjSVBsYlVYeV9IOHBkZHNZT0h1VHFZUE1PSXkzV2FwREEyQmFjRExCRkZ3YnBONzdiaEgzX1Z2UjRPSXpFdjJOMkJYWUFSZVlaYXJhWG1wbG9rMnoxY0ZDOWFReXdkT0NaYlBSamQwUXJBU3hyUk1WNVk2SjBGamRxQnJGLTE1QmFvT3FrTFpzcjlGREV2bDRRM2FpSXRlTUpfeGdRLUREbXFkTEFLcEM4dl9PdE1GY1c5SVdvbkhJNThLRGd3MUFzS0w0bEwzTkNzUkhCbHF6QmtHeUhOcFJaRVhwOEdxekVaWG8xbUxJZlVrN0dPT041cHpyMnhXTUdibDdBdzRSRGRfSWpodDRCUEtPVWgxWFlHd0JJMWFsN0dsU2QtSmUydFA0WnJHY1JVcXlmX0pyc09wR1laMWJnRFJwX2xpMU5ETHZOMDlKUkpLcnBfOGtRX3JGaTVnNTd5UnJBVW1YQlRoRnBVR3RxY9IB-AJBVV95cUxPTlNCMkhTOUZGdzFyblpwWjktaW9ldERSeG1YbWZjMUdRbnh3aU05YzNkMVJxTGtxellQbDEza0xDQ25ic3BFclFkVFFkTkFYakdBQ29SV1lfRXhROWhWaHZtcFFqOVg2NGp6T1dpLTROLVlrUFZZNUpsME5QRmltUGZzdF9iUGoyVHRyYlR0N3JaQnJRdHY4NFBOWGd3SlBRSGx3VkU1U2RDdkZKM08zc2s2QzVPdkpMdnhHeU9SREltM3JOa01tTnd2WWVWaWd1aFVjQ3BTT1V4TFVvc0hQcHRjNHRlTzFjY3lBbWYzWFc0WXFSeXlCQXB1aURkem9MbVpDVEUxaEVRWVQ5djlPNm1qVjFITS1lb2tGNGFmZVg4d1AtNDJUTkdVbFV6RC0zTHNXQm9tVzFCeW0zbVFFSnlHS1UwVUdSQXoyLWJxZVFjTzc5cDJwcjk3eVdTYWxqeEZBV21NXzZVQ05nTEctUGxQbjBiVncz?oc=5",
+   "summary": "Meet Pawan Kumar Chandana: The former ISRO engineer who left a secure career to build India's private roc The Times of India",
+   "image": "",
+   "date": "2026-12-18T09:53:00+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites - India Today",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHByaUYyRWtid1BFVkRTUWNhQzFodnpCaVdTaEZENVhTRUcwV0hxR040SUFtaWJ1M2xNWHh5ZGM4aVlpZ1pIVy1MXzg1a2JrdFNyT1VnVTFYTkRNd0FEMHhETS0zUUNZTjAyZVRMY3dpVlVBdy0ySmx2MTFWVExUbVRmUVNEZDItdnhaOWpfdk1MOUNSTVZNSl9haEhFQ3R0eVoxWWkxNWtoUER4eElKbDRNV3BwM0wzWnVxaXFWUTc2eHlCSTFxbzdFMHdZWm9Z0gHWAUFVX3lxTE03OEtHUFphVWxqaG1jazlCRWJVRUpzc0pNSGQwelFkR1hXUDk3QjdzQmV2b0EwM29LVU93UDJKZXlVUnVKaWZkM2dfU2paUFViT0R6bFVPeFNQUjZuU3pPanl6ZG5GZzU4Nk4zZWFaald6YnJBRnNjMmROZ08xLW9rOEdCWldqM21mbmxKVTJQcVRMSk5kSnR3RnNJbGxEcktiTHVHYm9VZjVBWDJ0X2NpSGZwQWtydXJ0eXFNWWdiVjQtT1JJT0dvLTgyZ1ZwODItdGUwQmc?oc=5",
    "summary": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites India Today",
@@ -243,20 +251,20 @@
    "source": "ISRO news"
   },
   {
-   "title": "Gaganyaan mission: Isro successfully tests India's first two-stage reefing parachute system - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSGNadXNLWnJ1SjRFMkNSNGFVWGdpN0RMVUdLYnAxNklIOHQ1LUNYNkdyYTRNcjdBMDM5WnBhdXpGb3IzZ1E2WnpEbHJBWHA3Z2hORHhMQllOaHZacFlWaEZoOF96VnFxa1IyTm1fYnpERGtFaFlUbE5hSFFlQlQ3NHptVXNvaVFQRTRPU1hEaFlzVTRCbG1LVGNIRVlnbUhfZ1ZFVExhUEVEcXZxQ1BPR0xZb3phRjl2OF91QkNnRzlzNFk4TE1YZERUUkFBQzZnWVFSQzRReGdKUDNUdUE0LWkyaGdtVUlzS0RDbGp30gHzAUFVX3lxTE5PWmJBYmJLZGl6OTFXcmlpcFMwVThTbFc0QVR6TG5UTnphNE5MYUN0bkNhVkpzaENETk93eHlCRV9PdGVzX1NnVWpHZXE1WjRSTTBsN3J4Y2ZEeEFZLV8weFRteGtzNVVxcjBSU3ZEU0RQRW9lSVA2allsOWZmbC02dmJka283R1FKamVUMU9yQURlVjNzem1sT1ZIYUx4SEZUM3RVVWsxVGtVbm1sSUVFcGloSGdvYTJ4Tk0yT012ZVdMU3FiZ0g2OWgxLWJCRURjYmdkcnozYm9GVWQ4Vm96bTFYSHlZbDNoYlU3aVF6UnpJRQ?oc=5",
-   "summary": "Gaganyaan mission: Isro successfully tests India's first two-stage reefing parachute system The Times of India",
+   "title": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkdRZTBXSkh6azR0NGlTZ0hEN3R2MmdpRTFqTjEtamhiX2hPR1pLYnUwZmx6OWR5YXVwNTFjWFRZemZiNS1ZcU9YamNnQUtBSkE4WmMyS1VOMThyb0h2dktiYmEwR2xzVTNybWhYV29EUGFDa0hHTmpqZWdQZEs2SFF3N05PNm8yb0k3S1FrOEhsTExPSTYyaU4wcXZZcWtBc3hsaTVBSVF2OEZIbHhJb0hteEhwVGlLbi1xbGNaenN4VXJYeFhUd0N6NHJmTVhBYXZnbS1mTHRFSUNkVDBZWdIB5gFBVV95cUxNSzJMbGxWQkpCMjZ4SmV4WU5XcUUxRnlaODB0OG9QZmZpeENLYU1MN1JFOGEtWjdJWUpVenpVVFVYcWZ0YUk3RXBGOGwzaWowcGxHRDJkcTIxeVVMSnlqWEM3NVJibkNKZkxIeU5PWW1YVllrWDhEdGR1Q2QxYmduMW5Fa3U4dS1vLUVQTjdtanREM1N0MjBiTDd3R1J0WFdfWHlCaF9lVnAwcE90LTk4aFdFTFVrUnZhcGlLYXNTVG9GbTFsdUZLRDBCelRfM0FsdTRHeW0xekREWHZ5N2tvdGY5SWZ4UQ?oc=5",
+   "summary": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission The Economic Times",
    "image": "",
-   "date": "2026-12-18T17:40:00+00:00",
+   "date": "2026-12-18T11:48:39+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Chandigarh University in Collaboration with ISRO Launches Satellite Technology Boot Camp 2026 to Nurture Next-Generation Space Innovators - PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOWVPalUxcDAtbDdFdGZOb1RtYmdDTDg0VmxLV0UtMW1HeWpsNmhZeFJEUUY1ekNnYjJLQUQ1UkRrX3NoR2xXV1lsUy1XTHh3U1h1RHBWNk05QXZ3OGxDMjkzSUxiOF80VmhWRW52SkJHUmM2V0xETlQtMWQ4WG9aMWdCTTJ0bXpIRG1jX0k5cWVxajNIWk5yYjN0aGlwbXhpSl9DRjBGWVBNNnNrd1V3MHhZVkFVT1k1Rk9MdURXWGgzamE3bmdNd29qUTNET2VWQmR0Q3ZmdUZPWXd1T0tnenpMdkQxMXNwLTljakRjSm0zeE1ZZVc1TjN2WkE2N0FvY3VpdUlodkxaR1EwQVJGT0tEaGJoNnVLcHNNUFRwMjhCdw?oc=5",
-   "summary": "Chandigarh University in Collaboration with ISRO Launches Satellite Technology Boot Camp 2026 to Nurture Next-Generation Space Innovators PR Newswire",
-   "image": "",
-   "date": "2026-12-18T06:37:50+00:00",
-   "source": "ISRO news"
+   "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+   "link": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+   "summary": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
+   "image": "https://th-i.thgim.com/public/incoming/bsygue/article71839207.ece/alternates/LANDSCAPE_1200/APTOPIX_SpaceX_Starship_Launch_88518.jpg",
+   "date": "2026-12-20T21:55:40+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "SpaceX aims again for double catch on Starship rocket launch",
@@ -312,14 +320,6 @@
    "summary": "The system was run by people with a ‘sick mentality’ who ‘hijacked the system’, the CM said.",
    "image": "https://th-i.thgim.com/public/incoming/6rjnhf/article71786314.ece/alternates/LANDSCAPE_1200/PTI12_07_2026_000068B.jpg",
    "date": "2026-12-07T09:55:48+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
-   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-   "link": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
-   "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
-   "image": "https://th-i.thgim.com/public/incoming/yt9kmy/article71776199.ece/alternates/LANDSCAPE_1200/20261031070L.jpg",
-   "date": "2026-12-04T19:20:10+00:00",
    "source": "The Hindu (Science)"
   },
   {
