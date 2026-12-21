@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T08:51:44.316327+00:00",
+ "updated": "2026-12-21T18:55:42.024322+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s",
+   "image": "",
+   "date": "2026-12-21T16:36:57+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+   "image": "",
+   "date": "2026-12-21T15:00:28+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
@@ -51,22 +67,6 @@
    "source": "NASA"
   },
   {
-   "title": "NASA Takes Quantum Communications to Skies",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research",
-   "image": "",
-   "date": "2026-12-18T19:22:10+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Space Station Festivities",
-   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity modu",
-   "image": "",
-   "date": "2026-12-18T17:10:13+00:00",
-   "source": "NASA"
-  },
-  {
    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
    "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC)",
@@ -75,9 +75,9 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "Propellant-system leak causes scrub of Starship Flight 16",
+   "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following ‘significant leak’ in propellant loading system",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
+   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 21 at 3:10 p.m. CST (4:10 p.m. EST / 2110 UTC).",
    "image": "",
    "date": "2026-12-20T14:24:25+00:00",
    "source": "Spaceflight Now"
@@ -131,6 +131,54 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video",
+   "summary": "\"All the world’s knowledge, intelligently delivered to your mind.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/dMNCEUxcm2spxjpGk2w67b-1920-80.jpg",
+   "date": "2026-12-21T18:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "What's the real story behind the infamous 'Face on Mars'?",
+   "link": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars",
+   "summary": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
+   "image": "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1920-80.jpg",
+   "date": "2026-12-21T17:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
+   "link": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
+   "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
+   "image": "https://cdn.mos.cms.futurecdn.net/KmFfSFrewjYGNq4zMUZSSA-1920-80.png",
+   "date": "2026-12-21T15:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive",
+   "summary": "Keegan-Michael Key narrates a journey across time and space to explore the incredible mind of Albert Einstein.",
+   "image": "https://cdn.mos.cms.futurecdn.net/SMCQ7hsZtwXGoY7FmFhAKg-1920-80.jpg",
+   "date": "2026-12-21T14:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Will 2027 be the year that the in-space economy finally takes off?",
+   "link": "https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off",
+   "summary": "Commercial space projects are a key part of creating an in-space economy that operates from Earth to the moon, experts say. But how real are the premises and the promises?",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ptigqomxk7YvAJ6tEXCkr9-1920-80.jpg",
+   "date": "2026-12-21T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Winter solstice 2026 marks the shortest day of the year in the Northern Hemisphere today",
+   "link": "https://www.space.com/astronomy/winter-solstice-2026-marks-the-shortest-day-of-the-year-in-the-northern-hemisphere-today",
+   "summary": "Today marks the shortest day and the longest night of the year for the Northern Hemisphere.",
+   "image": "https://cdn.mos.cms.futurecdn.net/x6ne2QkTRpuw3ndaFegVRe-1920-80.jpg",
+   "date": "2026-12-21T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
    "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
    "summary": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
@@ -147,116 +195,76 @@
    "source": "Space.com"
   },
   {
-   "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
-   "link": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
-   "summary": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Lxg7sv58nufUeN4Bej4uPc-1920-80.jpg",
-   "date": "2026-12-20T14:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-   "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
-   "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
-   "image": "https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg",
-   "date": "2026-12-20T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-   "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
-   "image": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
-   "date": "2026-12-20T05:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-   "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-   "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
-   "date": "2026-12-19T17:45:09+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
-   "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
-   "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
-   "image": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
-   "date": "2026-12-19T15:41:30+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-   "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-   "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-   "date": "2026-12-19T15:07:51+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5",
-   "summary": "Applied mathematics and computation drive technological innovation, says ISRO scientist The Hindu",
+   "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
+   "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
    "image": "",
-   "date": "2026-12-19T06:17:14+00:00",
+   "date": "2026-12-21T12:54:14+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Eyeing ISRO spaceport, Tamil Nadu CM Vijay launches Space Tech Fund - Moneycontrol.com",
+   "title": "ISRO successfully tests Gaganyaan’s splashdown systems - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNtIBwwFBVV95cUxQQTZzMVVyd0tiQ0VWdno4blBnUDZsdkVkaGZ1WWcyWmhodjRYc3ZIWnBoM2FIVnZIVl9zVHNPS2NiU0Mza1ZTbUJCR0hWUjdPeUloODFvRlc5azVqci1rdU1jZl9iWERNZ3BZc0FfY1hGelRRLWtjV3ZQc3hvWUJZLW1jYXdpZVBUWExBV012OWFCdTVxYXBrZ2Q5NXRyOHI3bEJVZG9DS0pIUEM3MWVuVG1aWFQ1bzcwRkxtSnc5aU9VVTg?oc=5",
+   "summary": "ISRO successfully tests Gaganyaan’s splashdown systems The Indian Express",
+   "image": "",
+   "date": "2026-12-21T12:17:31+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Watch: Isro tests system to keep Gaganyaan capsule upright after ocean landing - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQmI3QXZfVm1EeWtFXzY3YWhCb25KOUwzRGg1b3NIdVBVOXJCalcyVHNuaHFhX3VtaWNKWlZfQ1ljVWczYmpuUzhLNkszVHJlQ3I3OFR3Yk0tb3U5YmE2NlVvV3d2eEphbVhpaUZEenNJajgtZG9EQm50a0NRNEV0czY3dFRvY3YzZUV4aXZwSE11SmJPakpfaU1kYU5Sa3RleGkxUEVQWkNKR0hQQVc3dXdTOEUwRDRCaDFySkxKYk80T0hFWjgzVXg1ZDE5d0xwbmxiT2xxcXZUOFR5dWZ30gHkAUFVX3lxTE5SYTZ6UGlscWhqOHVOZnptVzRiRmRYZ2ZsTGxsM29hUGtHY2ZFY3FyMW9DSXY1M2NiTzFpVWxBTS1Rc1JvZk1xR2FsUUY0SmgtRWRlaDR3UHlPVTN4Z1J4cy1nY2liRmh5bVBRSmRCekczaEVMbUJVMUNNMlBxT2J1QmdRRzhPZnowTFdLeWt3OTlrWkxNZGE1WG9XZ0FjZzg3TVFsaWJXbzVxZnR3Vks3X2h1UWotaktTajdhSUY2SUJXdlF1V2JaWGdCaF9wWUVKN3UwSjdEdmNFOVRSeE9raEtlOA?oc=5",
+   "summary": "Watch: Isro tests system to keep Gaganyaan capsule upright after ocean landing India Today",
+   "image": "",
+   "date": "2026-12-21T10:49:38+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Before Choosing ISRO's Next Chief, India Must Change The Job - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmtSaUg0bU90Um1Fb1NDaGFNbm5mQ0VuX29TeXVMY2ptS1paQ3B5Vk1OZmI2NVg2UVNoSnFqNWl6ajVmRnhxWkxSTWxmR3BLZHVOckNzV0ROT1pocmE3VmNCbUtSZEZkM2puUmY1Zy1ScUpvSi1obURmMGgwSkR6UFJtZ0ZNTVlnemU5UVllWk_SAaABQVVfeXFMTTA2a2tBTU9oeW5Ydl9SdmhBaUd1VnE2a2J1ZWRYeWlXTUYyeTlPLWdxQUI3X1kydE54dkNsQW9LZHFMYmZ2Z2t6d044bk44UDJELWJ6bzNBTTZtZzNyLTh1RmxLazFRQ2NUcXZpN1JDdTkycmJhMWpRWm45UzFvcVVHc2JVUFJHWUZJMkFRcXJMRGs2QUxfU180N0hjZG5uUA?oc=5",
+   "summary": "Before Choosing ISRO's Next Chief, India Must Change The Job Swarajya",
+   "image": "",
+   "date": "2026-12-21T04:30:09+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "From repaying education loan during IISc days to ISRO Scientist: Annu Niraj from Bihar secures 4th rank in UPSC ESE 2026 - Education Times",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONDlnOXVYdmhNWWRzM1ViY25qRjZ5YVpxZ1NTME9mSnlydDQyZEFrR21mU0F5SV9JVVRfVlF4NzFpU1pTam1yLVBCVURiYVpNNDdtdjBTQXptc3l6YVdtX25XV2tiMWVSQkFSbExvZnIzRzUzX3N5dnVxVHQyNHJ0RkUtRDBEM0hTVHMwRm82NUxkTmJYY2ZlRUo5MzN5NlJiLVRqaHdZcHh3eldxZ3VCc1dlcF84aUNvZHVNVzhRUVpYWWdsRXlUZmZrVVZSR1oxSkdpWmloZzRRVmJFbkJmWGRLSHNaNVU1cXZZb0NYeVZvc3V3ek9pbm1nRlNyalVnS2hZZjVLb01qM2I3Y3lEZERrc9IBmAJBVV95cUxNMnVsdjg3eVR4REJ6MFJZMDh5bXVXUnlHdF9tRFFyaVRUVU9DR2tnaXN3ZHhkZTlZY1FvZ1pEclFKRnRMV1M2UVhKMTRZZHJ1bnZfVE5rbDZMYzc4Z1VMNnEtZjB0RmpIejhYakZZdlFjcEM4WEF1XzdMQzc2S1RiQ2Vha2F0MlZSWEpsVXRKVmtoRGJXRDJvUHI4czg5cTVTbkxJME02VDR5VDdId2FuX1lfei16Nl8xOTBGaWZhQUdFc29oN2FFaGwxOE1iQVRHZFhFTTZxckU5RVJYa2dQQzlDWGRVWU0xT0hPUmN4VGNtcU9nRF9wMHc5d1FhOUxYbE5VWmM4TlJKNlRSNHN0RVIyOFhDT0ty?oc=5",
+   "summary": "From repaying education loan during IISc days to ISRO Scientist: Annu Niraj from Bihar secures 4th rank in UPSC ESE 2026 Education Times",
+   "image": "",
+   "date": "2026-12-21T15:21:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements - Adda247",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtwWEZpcGVqVVdvUXh0VmFtRzA4OU5XM1haWGhBLTE5cGZaeHFDWW9Hb1VkdFZNLUJETlFfMXpWOXNYaDhmVWFRTThmNHZXUldDU3FKSXE4cWpuWWg0dHliV0dmZzI4amdjSFNaYktIT3RMekZ4a2xZYlJmWWlnckJNRUNhNVZoT2lORXRxQzZUeTVRbmh5WXZIYlpSYjhMQUQtUHRHdmRhLTA?oc=5",
+   "summary": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements Adda247",
+   "image": "",
+   "date": "2026-12-21T12:45:54+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Tamil Nadu CM Vijay launches Rs 10 crore space tech fund, eyes ISRO spaceport - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZm52VjNfc2V1SF8xaV8yRTNTLWN2a3ZJWk50a0FsUGEzUEdvQ09XdEM0SHp5SUR0cE5tcUtMVGRfbzN5dFBka1dEQlNhTFBHVTFkUVdwbERDWkVFbG42cTBIb3RGUDZDQnpVNmNXc2R1Rlo3OC1vUkxSM0NVWlJJQlRORHgxM09SZm5Hc0FtUnNpVm9lU3RuV0d5OUFGMTFuZVRLRnVWZHkxX0JkOGdHS3NpU0NXWWRmcVEzMtIBwgFBVV95cUxOcXhXNWJJRjhseVRnVzFyeFUtSTdlT01LdHRXZ2tlOWIyRmZCektiOHIwVmxOQ2hKV2pmYm00MmZnTmkydURtQkM1LXBzQlJIMFp1OTVrX3M1bHNPeGZ2RGVOY1l1YmZsRHJ5VjdEQXJoeDBMbUVVYms3VUlhUTJQTnFXTUtXV3UwSTAzbTBJR0JSVHU2d0d3cjB3bzhjUnBWU0p0X1F6OWEyWF9NRXdhcnlYY0pzVXFIWUhUWXRuTFE2UQ?oc=5",
-   "summary": "Eyeing ISRO spaceport, Tamil Nadu CM Vijay launches Space Tech Fund Moneycontrol.com",
+   "summary": "Tamil Nadu CM Vijay launches Rs 10 crore space tech fund, eyes ISRO spaceport Moneycontrol.com",
    "image": "",
    "date": "2026-12-21T08:15:01+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Isro tests 2 systems to improve Gaganyaan crew module safety & recovery - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPemR3dFoyQ1pzbWRWUG5nSE5Rb19neUFPaWs3V2xkb3dScTZjR2FxZ3p2SnhRY2FITkVsUkdNQ1RrdGJzcDdOd2EyTVZtZ2hKZlFqYVdBMVg3eWxXMXFHa2VIYUFZN0FudTNKM2xyUUg4TVdJV1k0bVUya2JOTkFqckVrbHR3bWN3U1ZCcXB4aEFkYXREYjdWY1pGRXRmOVhTdnZCTE1VcEM1ZjJVWnNyRGt3eVdmUXF1bmdvQWZGd25EZFAyZlc2UDU3b0dQb1FZeVJN0gHYAUFVX3lxTE9VVmJjVm5GdENKWFB4aDZ0WE9HRFZ4VWV5YnpnT3pyQjhCLTN1bDBEU09nSS1uX2pua29fN3o1TV9ucE1IdHprR2E3SkV0eFJhTkJlWTA2NjcwZGNjV3M1T2x4ZkRlY2NrbXJhYjlnNlRfajRGZTBRLTdGcEx5bkRMX1ZwTUZCWTZiMHVJeDdCczBFaExvSWtaRlh2SDNDRUNUOTVkTkRRWW8tek9lRGNMZjZQSmt6c3Uxd2tFMWF4cVlINVl1T0NSTnNsams3eG82dzBXRk1ycw?oc=5",
-   "summary": "Isro tests 2 systems to improve Gaganyaan crew module safety & recovery The Times of India",
+   "title": "Former ISRO Chairman to inaugurate Intl. Conference at NIE - Star of Mysore",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHN5NUhGNEpfZk5CZGFXV0JIcnk3RmZZWkNNOW5EUjZzeXhGNlhQTkRzeFl4eGRLd0oyZG1zRkpFNU80aVkyMmdaaHUtaEw5TU5XMEJ6VUNIbGRxYkFyV2duR2gtd1BiaXNkclJyZDBqcjQxTGtzSVR6LUJsbUI4OHRrZm00R1hNSDBB?oc=5",
+   "summary": "Former ISRO Chairman to inaugurate Intl. Conference at NIE Star of Mysore",
    "image": "",
-   "date": "2026-12-21T07:23:00+00:00",
+   "date": "2026-12-21T14:01:57+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission - The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTRzakE3eFdETUN3bnpRMkQ5UUhrcDJvTkJrR2h5d1BRWkVZRmFJUEcxTjVCOGNkMF8tRTNrTjJSelNWakp3VXFPa2JIV1hGZm90NzJhYlBpVFZJdGpEV1VEYjNkSHU4RThsR1JLUHBGX0tHT01xVkhPbE14SkN3RUVOWllLNkFLN3VNdllrWEI4bjhQSWRfVlRSSndLeGU3a0RCT21lbmNQUERadEtYTjhiUXRCeEdZZlhXSi1qUGlNQdIBxgFBVV95cUxQN25VUXhzVHEwbW5LTnY4enA4X2UtUTViRHI4MzM2WWxfU3g4Q1lUc0dyYlNMUklYNnh4Y21oYl8ySXNfSzF6bjJHaVNjZklqc19RYTRwaWtvZV9NbzFRUVQyamFFUXBzU0Yxd09YYjJQVHR3dmVZcVlZZlJjUFJIRjNVMlYtaERqMk03SHRaeDdhWjhmOEdQWVN0T2J5dDlSWXhxRzM1TDlQMlZjZlUwdXhCWHY1ZGNRLUZhLXZVZDVEV1lMU2c?oc=5",
-   "summary": "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission The Tribune",
-   "image": "",
-   "date": "2026-12-20T17:01:36+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Bengaluru satellite centre chief leads space boss race - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
-   "summary": "Bengaluru satellite centre chief leads space boss race The New Indian Express",
-   "image": "",
-   "date": "2026-12-18T01:38:39+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Isro's 2026 milestones: NavIC restored, Gaganyaan moves closer to launch - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUmxBVGw4aUpxTWtUNzN4QTNyRnVrYWRLVFdacmdLbWFUa2JKQ0J0SjNlQWlVWm9fOEoxczZZd1hHTy1QbExfWkxORVozdjNaYTY4RjZ5U0ZCbkJleVQwdXpzWEJzN1o2Q2lLc0t1dVl4eGxobm9hOUdzaFR5THN1d1ZzeERtY2cwdnhxMjBxUkN6NmJYYTY5ejRScmNTd3lfenYzYU1QRnZvRVVKMHQwNUZrYm1ud9IBuwFBVV95cUxQN2ZBcWxlVE5kVXIzLUpNU2hfcGF4NXhWbG41cktVMXZiY1BQYVBMWUlJNEkxV0hCOFBMaGxoSVVvZjBFemkxaHQzX3hrRGVVNklyVlAwUG5SY3pDOTkxZkx3VVVEOUlaaVhoLVNWM1Q4VmdlRHZRVGJYTkxYUXVjMWtZTzcxZUEwSXYyaUpkbUV2TDBnZTZIYmtHdlNrREJlblpVd1VyRlNXSUxTOU5qRU5NbjNqTnRzel93?oc=5",
-   "summary": "Isro's 2026 milestones: NavIC restored, Gaganyaan moves closer to launch Business Standard",
-   "image": "",
-   "date": "2026-12-19T03:30:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkdRZTBXSkh6azR0NGlTZ0hEN3R2MmdpRTFqTjEtamhiX2hPR1pLYnUwZmx6OWR5YXVwNTFjWFRZemZiNS1ZcU9YamNnQUtBSkE4WmMyS1VOMThyb0h2dktiYmEwR2xzVTNybWhYV29EUGFDa0hHTmpqZWdQZEs2SFF3N05PNm8yb0k3S1FrOEhsTExPSTYyaU4wcXZZcWtBc3hsaTVBSVF2OEZIbHhJb0hteEhwVGlLbi1xbGNaenN4VXJYeFhUd0N6NHJmTVhBYXZnbS1mTHRFSUNkVDBZWdIB5gFBVV95cUxNSzJMbGxWQkpCMjZ4SmV4WU5XcUUxRnlaODB0OG9QZmZpeENLYU1MN1JFOGEtWjdJWUpVenpVVFVYcWZ0YUk3RXBGOGwzaWowcGxHRDJkcTIxeVVMSnlqWEM3NVJibkNKZkxIeU5PWW1YVllrWDhEdGR1Q2QxYmduMW5Fa3U4dS1vLUVQTjdtanREM1N0MjBiTDd3R1J0WFdfWHlCaF9lVnAwcE90LTk4aFdFTFVrUnZhcGlLYXNTVG9GbTFsdUZLRDBCelRfM0FsdTRHeW0xekREWHZ5N2tvdGY5SWZ4UQ?oc=5",
-   "summary": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission The Economic Times",
-   "image": "",
-   "date": "2026-12-18T11:48:39+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHByaUYyRWtid1BFVkRTUWNhQzFodnpCaVdTaEZENVhTRUcwV0hxR040SUFtaWJ1M2xNWHh5ZGM4aVlpZ1pIVy1MXzg1a2JrdFNyT1VnVTFYTkRNd0FEMHhETS0zUUNZTjAyZVRMY3dpVlVBdy0ySmx2MTFWVExUbVRmUVNEZDItdnhaOWpfdk1MOUNSTVZNSl9haEhFQ3R0eVoxWWkxNWtoUER4eElKbDRNV3BwM0wzWnVxaXFWUTc2eHlCSTFxbzdFMHdZWm9Z0gHWAUFVX3lxTE03OEtHUFphVWxqaG1jazlCRWJVRUpzc0pNSGQwelFkR1hXUDk3QjdzQmV2b0EwM29LVU93UDJKZXlVUnVKaWZkM2dfU2paUFViT0R6bFVPeFNQUjZuU3pPanl6ZG5GZzU4Nk4zZWFaald6YnJBRnNjMmROZ08xLW9rOEdCWldqM21mbmxKVTJQcVRMSk5kSnR3RnNJbGxEcktiTHVHYm9VZjVBWDJ0X2NpSGZwQWtydXJ0eXFNWWdiVjQtT1JJT0dvLTgyZ1ZwODItdGUwQmc?oc=5",
-   "summary": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites India Today",
-   "image": "",
-   "date": "2026-12-18T07:26:54+00:00",
-   "source": "ISRO news"
+   "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters",
+   "link": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece",
+   "summary": "The ISRO has developed the Crew Module Uprighting System to ensure the upright position of the Crew Module after its splashdown in sea waters, which is one of the important crew safety requirements for the Gaganyaan miss",
+   "image": "https://th-i.thgim.com/public/incoming/5ao3ln/article71841233.ece/alternates/LANDSCAPE_1200/IMG_Gaganyaan_crew_modul_4_1_QIB357GC.jpg",
+   "date": "2026-12-21T13:26:58+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
@@ -312,14 +320,6 @@
    "summary": "The space agency released the Roman Space Telescope’s first pictures on Monday, December 7. Launched in August, the $4.3 billion observatory is still being fine-tuned before science operations officially begin next month",
    "image": "https://th-i.thgim.com/public/incoming/fd0gpz/article71789049.ece/alternates/LANDSCAPE_1200/NASA_Roman_Telescope_129_7.jpg",
    "date": "2026-12-07T22:17:40+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
-   "title": "UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process",
-   "link": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-   "summary": "The system was run by people with a ‘sick mentality’ who ‘hijacked the system’, the CM said.",
-   "image": "https://th-i.thgim.com/public/incoming/6rjnhf/article71786314.ece/alternates/LANDSCAPE_1200/PTI12_07_2026_000068B.jpg",
-   "date": "2026-12-07T09:55:48+00:00",
    "source": "The Hindu (Science)"
   },
   {
