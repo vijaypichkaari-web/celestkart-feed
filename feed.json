@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-20T22:22:10.624677+00:00",
- "errors": [],
+ "updated": "2026-12-21T02:01:49.986126+00:00",
+ "errors": [
+  "ISRO news: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
   {
    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -67,6 +69,14 @@
    "source": "NASA"
   },
   {
+   "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+   "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC)",
+   "image": "",
+   "date": "2026-12-20T23:40:59+00:00",
+   "source": "Spaceflight Now"
+  },
+  {
    "title": "Propellant-system leak causes scrub of Starship Flight 16",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
@@ -120,14 +130,6 @@
    "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST ",
    "image": "",
    "date": "2026-12-14T01:15:02+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-   "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-   "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-   "image": "",
-   "date": "2026-12-13T12:59:40+00:00",
    "source": "Spaceflight Now"
   },
   {
@@ -193,70 +195,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
    "date": "2026-12-19T15:07:51+00:00",
    "source": "Space.com"
-  },
-  {
-   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5",
-   "summary": "Applied mathematics and computation drive technological innovation, says ISRO scientist The Hindu",
-   "image": "",
-   "date": "2026-12-19T06:17:14+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "From working as an ISRO scientist to securing UPSC ESE AIR 4: Meet Annu Niraj, the iiSc Bengaluru gold... - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYTBRNHFqVkp6NFdvbkdsLUJBcndzOFlkVWdxZk9sOXlwaU5CdUEtaTlZb1F5MmZYS2ljV3JPSGhnaVd0aHRzSHNJb2kyaklBUzMzeFVhLU85VkZ3RXVJbGRITGZwVTgyUFh6OXA4UlA3N1Nqd1dMVUtDMWRWTWRkd29kRndDbG10Q3h4T3c1YWFPcHFGTVFwQmRlN1NDNVpSaWhxOWRXNmxJdW1YUXFpVndBeVg5U3BWT3p6eWczcmZRQ3czcFp3SDkyOHRoWEJneERWcEFvc243bXRKTWRvRE1lUWtOMEJTOUdVNzZOVG94S01qdXBZOUU5UUtJc21mMzFMMHU5VkNCZDhPSEF1T0pqaFF0MlVfUjN5ajZMZUFCYTZtT1JZNEo3eTg5M2VVRkxxUjlFUjJBaHfSAcACQVVfeXFMT1FnWlFVRGFDR010djk0SlJlcENLLS1helZ5Uk1Oc09VdmVCbFBOVjJTdkZqMURSUHlUdUplZFhjMEFaZEx5UE9aT1VyR0E3NUtJSWZCWWVsYnNld2k2dm1IYlJFT3lXMFV2VXh5N3RPSGxzRkxSNzNpQWhLbHJZdG5YZWdDYV9BR2p2VUJlMkc5cERrbmI2MGY5ZlRqZXZHNUppbkhuU04zV3BwaFB6UkFNWl9pR0dvd21oVGNPZ3NwZjRQZXZBMEswVlFCbzVxZ09jSmFGWkhnSkxrbTVoRVl0a0lrWFBld21OMGp5cmtCZWwxd0sycm1CSkJnZzNUdmhWYzk0Q09jVmxSTGF4cDBXZnkxd0lCT0NSRmVFa080Q2lIemFEbmJpM3RGdC1PaUZERUtYbEx3MTBsRmJzekg?oc=5",
-   "summary": "From working as an ISRO scientist to securing UPSC ESE AIR 4: Meet Annu Niraj, the iiSc Bengaluru gold... Moneycontrol.com",
-   "image": "",
-   "date": "2026-12-20T13:03:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission - The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTRzakE3eFdETUN3bnpRMkQ5UUhrcDJvTkJrR2h5d1BRWkVZRmFJUEcxTjVCOGNkMF8tRTNrTjJSelNWakp3VXFPa2JIV1hGZm90NzJhYlBpVFZJdGpEV1VEYjNkSHU4RThsR1JLUHBGX0tHT01xVkhPbE14SkN3RUVOWllLNkFLN3VNdllrWEI4bjhQSWRfVlRSSndLeGU3a0RCT21lbmNQUERadEtYTjhiUXRCeEdZZlhXSi1qUGlNQdIBxgFBVV95cUxQN25VUXhzVHEwbW5LTnY4enA4X2UtUTViRHI4MzM2WWxfU3g4Q1lUc0dyYlNMUklYNnh4Y21oYl8ySXNfSzF6bjJHaVNjZklqc19RYTRwaWtvZV9NbzFRUVQyamFFUXBzU0Yxd09YYjJQVHR3dmVZcVlZZlJjUFJIRjNVMlYtaERqMk03SHRaeDdhWjhmOEdQWVN0T2J5dDlSWXhxRzM1TDlQMlZjZlUwdXhCWHY1ZGNRLUZhLXZVZDVEV1lMU2c?oc=5",
-   "summary": "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission The Tribune",
-   "image": "",
-   "date": "2026-12-20T17:01:36+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnJVbWtYOV9lMHhqcXR0S1VUWTV0dF9VMjh5UVMwcFMzQzM0VHoza3V6ek1hR3lKYlNFSVhqNTIyRDJXSFhnMmZqTktDS2RXTUoyTHhqZ0wzUUJ6My1KQ1FqbXZndXl6TDlLWkxHZHNwMHFoVWFlay1pbFMxaFpXXy1vTWE3Z1hoOWR1OWRQNl9wWUpwemF0VnlFa1NnZi1lQjN3UkNHb29heEs3UGcyQlZDOVFsbUNPTlFqNHNiTFB2Y1hhTVhFREhoVkFTMXJMVHfSAd8BQVVfeXFMTi05ZzhPWl9Sbm5Memw3NUJnV0pqWFVUN3gxLUpyWVZiazV6N1JkZDR6MldLR010UG1lZXNyTWx2ZWpLcWo0aTJ3YjFZeV9pc0JqLXJ2VXZBUldoYW4xWWtLa29XREp2cXUzNmhpWGg3T1FUMXZoVV90NF9kWTVmcDE2S2pQbE1DZmtsQzVpSW5yWm1Xckk2ckJSY2RGVVZENFdkXzZ6ZF9nX0VEZjBUeDZLc1VzOExQdlZRWVpFcW5BM2E3dU5OVWZFM0QtUF9TelR3THJUcEdmS19XdEpIdw?oc=5",
-   "summary": "Two IIST students selected for ISRO receive a hero’s welcome back home in Assam The New Indian Express",
-   "image": "",
-   "date": "2026-12-17T10:35:12+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Department of Space year - DD News",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcllsUnNYdWNrYVZGYTBFNGV3MDNxcEMxRHM1NzNGN1A2R1lJOGl0c3JBaDhvM2VuZFREZVVac3dSYlRPY282WncwczZBV0tuN3JPZkJpQUl1TnpSaXJMTGR3UGVHcXd1R1JRWFV1c3Mwci03QTJ4bTJpb0lvYWlmS0R6RURidmFBa2YtcmVEVXlDVDBLbVpXQTNxeWstdUxRdXJoMU5HdHZ3WGRBZmxzSTBBejQ4MjBGS0FQcVlGVzVISEdyME9oU2IxTU1MRDFfbC00TVA2RFNLbkMtUlQ3b3lmQk9FQQ?oc=5",
-   "summary": "Department of Space year DD News",
-   "image": "",
-   "date": "2026-12-17T10:59:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Meet Pawan Kumar Chandana: The former ISRO engineer who left a secure career to build India's private roc - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPVkhjSVBsYlVYeV9IOHBkZHNZT0h1VHFZUE1PSXkzV2FwREEyQmFjRExCRkZ3YnBONzdiaEgzX1Z2UjRPSXpFdjJOMkJYWUFSZVlaYXJhWG1wbG9rMnoxY0ZDOWFReXdkT0NaYlBSamQwUXJBU3hyUk1WNVk2SjBGamRxQnJGLTE1QmFvT3FrTFpzcjlGREV2bDRRM2FpSXRlTUpfeGdRLUREbXFkTEFLcEM4dl9PdE1GY1c5SVdvbkhJNThLRGd3MUFzS0w0bEwzTkNzUkhCbHF6QmtHeUhOcFJaRVhwOEdxekVaWG8xbUxJZlVrN0dPT041cHpyMnhXTUdibDdBdzRSRGRfSWpodDRCUEtPVWgxWFlHd0JJMWFsN0dsU2QtSmUydFA0WnJHY1JVcXlmX0pyc09wR1laMWJnRFJwX2xpMU5ETHZOMDlKUkpLcnBfOGtRX3JGaTVnNTd5UnJBVW1YQlRoRnBVR3RxY9IB-AJBVV95cUxPTlNCMkhTOUZGdzFyblpwWjktaW9ldERSeG1YbWZjMUdRbnh3aU05YzNkMVJxTGtxellQbDEza0xDQ25ic3BFclFkVFFkTkFYakdBQ29SV1lfRXhROWhWaHZtcFFqOVg2NGp6T1dpLTROLVlrUFZZNUpsME5QRmltUGZzdF9iUGoyVHRyYlR0N3JaQnJRdHY4NFBOWGd3SlBRSGx3VkU1U2RDdkZKM08zc2s2QzVPdkpMdnhHeU9SREltM3JOa01tTnd2WWVWaWd1aFVjQ3BTT1V4TFVvc0hQcHRjNHRlTzFjY3lBbWYzWFc0WXFSeXlCQXB1aURkem9MbVpDVEUxaEVRWVQ5djlPNm1qVjFITS1lb2tGNGFmZVg4d1AtNDJUTkdVbFV6RC0zTHNXQm9tVzFCeW0zbVFFSnlHS1UwVUdSQXoyLWJxZVFjTzc5cDJwcjk3eVdTYWxqeEZBV21NXzZVQ05nTEctUGxQbjBiVncz?oc=5",
-   "summary": "Meet Pawan Kumar Chandana: The former ISRO engineer who left a secure career to build India's private roc The Times of India",
-   "image": "",
-   "date": "2026-12-18T09:53:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites - India Today",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHByaUYyRWtid1BFVkRTUWNhQzFodnpCaVdTaEZENVhTRUcwV0hxR040SUFtaWJ1M2xNWHh5ZGM4aVlpZ1pIVy1MXzg1a2JrdFNyT1VnVTFYTkRNd0FEMHhETS0zUUNZTjAyZVRMY3dpVlVBdy0ySmx2MTFWVExUbVRmUVNEZDItdnhaOWpfdk1MOUNSTVZNSl9haEhFQ3R0eVoxWWkxNWtoUER4eElKbDRNV3BwM0wzWnVxaXFWUTc2eHlCSTFxbzdFMHdZWm9Z0gHWAUFVX3lxTE03OEtHUFphVWxqaG1jazlCRWJVRUpzc0pNSGQwelFkR1hXUDk3QjdzQmV2b0EwM29LVU93UDJKZXlVUnVKaWZkM2dfU2paUFViT0R6bFVPeFNQUjZuU3pPanl6ZG5GZzU4Nk4zZWFaald6YnJBRnNjMmROZ08xLW9rOEdCWldqM21mbmxKVTJQcVRMSk5kSnR3RnNJbGxEcktiTHVHYm9VZjVBWDJ0X2NpSGZwQWtydXJ0eXFNWWdiVjQtT1JJT0dvLTgyZ1ZwODItdGUwQmc?oc=5",
-   "summary": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites India Today",
-   "image": "",
-   "date": "2026-12-18T07:26:54+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkdRZTBXSkh6azR0NGlTZ0hEN3R2MmdpRTFqTjEtamhiX2hPR1pLYnUwZmx6OWR5YXVwNTFjWFRZemZiNS1ZcU9YamNnQUtBSkE4WmMyS1VOMThyb0h2dktiYmEwR2xzVTNybWhYV29EUGFDa0hHTmpqZWdQZEs2SFF3N05PNm8yb0k3S1FrOEhsTExPSTYyaU4wcXZZcWtBc3hsaTVBSVF2OEZIbHhJb0hteEhwVGlLbi1xbGNaenN4VXJYeFhUd0N6NHJmTVhBYXZnbS1mTHRFSUNkVDBZWdIB5gFBVV95cUxNSzJMbGxWQkpCMjZ4SmV4WU5XcUUxRnlaODB0OG9QZmZpeENLYU1MN1JFOGEtWjdJWUpVenpVVFVYcWZ0YUk3RXBGOGwzaWowcGxHRDJkcTIxeVVMSnlqWEM3NVJibkNKZkxIeU5PWW1YVllrWDhEdGR1Q2QxYmduMW5Fa3U4dS1vLUVQTjdtanREM1N0MjBiTDd3R1J0WFdfWHlCaF9lVnAwcE90LTk4aFdFTFVrUnZhcGlLYXNTVG9GbTFsdUZLRDBCelRfM0FsdTRHeW0xekREWHZ5N2tvdGY5SWZ4UQ?oc=5",
-   "summary": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission The Economic Times",
-   "image": "",
-   "date": "2026-12-18T11:48:39+00:00",
-   "source": "ISRO news"
   },
   {
    "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
