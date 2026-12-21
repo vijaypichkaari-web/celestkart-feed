@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-21T02:01:49.986126+00:00",
- "errors": [
-  "ISRO news: HTTP Error 503: Service Unavailable"
- ],
+ "updated": "2026-12-21T08:51:44.316327+00:00",
+ "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot",
+   "image": "",
+   "date": "2026-12-21T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
@@ -58,14 +64,6 @@
    "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity modu",
    "image": "",
    "date": "2026-12-18T17:10:13+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest ins",
-   "image": "",
-   "date": "2026-12-18T16:56:28+00:00",
    "source": "NASA"
   },
   {
@@ -195,6 +193,70 @@
    "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
    "date": "2026-12-19T15:07:51+00:00",
    "source": "Space.com"
+  },
+  {
+   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5",
+   "summary": "Applied mathematics and computation drive technological innovation, says ISRO scientist The Hindu",
+   "image": "",
+   "date": "2026-12-19T06:17:14+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Eyeing ISRO spaceport, Tamil Nadu CM Vijay launches Space Tech Fund - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZm52VjNfc2V1SF8xaV8yRTNTLWN2a3ZJWk50a0FsUGEzUEdvQ09XdEM0SHp5SUR0cE5tcUtMVGRfbzN5dFBka1dEQlNhTFBHVTFkUVdwbERDWkVFbG42cTBIb3RGUDZDQnpVNmNXc2R1Rlo3OC1vUkxSM0NVWlJJQlRORHgxM09SZm5Hc0FtUnNpVm9lU3RuV0d5OUFGMTFuZVRLRnVWZHkxX0JkOGdHS3NpU0NXWWRmcVEzMtIBwgFBVV95cUxOcXhXNWJJRjhseVRnVzFyeFUtSTdlT01LdHRXZ2tlOWIyRmZCektiOHIwVmxOQ2hKV2pmYm00MmZnTmkydURtQkM1LXBzQlJIMFp1OTVrX3M1bHNPeGZ2RGVOY1l1YmZsRHJ5VjdEQXJoeDBMbUVVYms3VUlhUTJQTnFXTUtXV3UwSTAzbTBJR0JSVHU2d0d3cjB3bzhjUnBWU0p0X1F6OWEyWF9NRXdhcnlYY0pzVXFIWUhUWXRuTFE2UQ?oc=5",
+   "summary": "Eyeing ISRO spaceport, Tamil Nadu CM Vijay launches Space Tech Fund Moneycontrol.com",
+   "image": "",
+   "date": "2026-12-21T08:15:01+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Isro tests 2 systems to improve Gaganyaan crew module safety & recovery - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPemR3dFoyQ1pzbWRWUG5nSE5Rb19neUFPaWs3V2xkb3dScTZjR2FxZ3p2SnhRY2FITkVsUkdNQ1RrdGJzcDdOd2EyTVZtZ2hKZlFqYVdBMVg3eWxXMXFHa2VIYUFZN0FudTNKM2xyUUg4TVdJV1k0bVUya2JOTkFqckVrbHR3bWN3U1ZCcXB4aEFkYXREYjdWY1pGRXRmOVhTdnZCTE1VcEM1ZjJVWnNyRGt3eVdmUXF1bmdvQWZGd25EZFAyZlc2UDU3b0dQb1FZeVJN0gHYAUFVX3lxTE9VVmJjVm5GdENKWFB4aDZ0WE9HRFZ4VWV5YnpnT3pyQjhCLTN1bDBEU09nSS1uX2pua29fN3o1TV9ucE1IdHprR2E3SkV0eFJhTkJlWTA2NjcwZGNjV3M1T2x4ZkRlY2NrbXJhYjlnNlRfajRGZTBRLTdGcEx5bkRMX1ZwTUZCWTZiMHVJeDdCczBFaExvSWtaRlh2SDNDRUNUOTVkTkRRWW8tek9lRGNMZjZQSmt6c3Uxd2tFMWF4cVlINVl1T0NSTnNsams3eG82dzBXRk1ycw?oc=5",
+   "summary": "Isro tests 2 systems to improve Gaganyaan crew module safety & recovery The Times of India",
+   "image": "",
+   "date": "2026-12-21T07:23:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTRzakE3eFdETUN3bnpRMkQ5UUhrcDJvTkJrR2h5d1BRWkVZRmFJUEcxTjVCOGNkMF8tRTNrTjJSelNWakp3VXFPa2JIV1hGZm90NzJhYlBpVFZJdGpEV1VEYjNkSHU4RThsR1JLUHBGX0tHT01xVkhPbE14SkN3RUVOWllLNkFLN3VNdllrWEI4bjhQSWRfVlRSSndLeGU3a0RCT21lbmNQUERadEtYTjhiUXRCeEdZZlhXSi1qUGlNQdIBxgFBVV95cUxQN25VUXhzVHEwbW5LTnY4enA4X2UtUTViRHI4MzM2WWxfU3g4Q1lUc0dyYlNMUklYNnh4Y21oYl8ySXNfSzF6bjJHaVNjZklqc19RYTRwaWtvZV9NbzFRUVQyamFFUXBzU0Yxd09YYjJQVHR3dmVZcVlZZlJjUFJIRjNVMlYtaERqMk03SHRaeDdhWjhmOEdQWVN0T2J5dDlSWXhxRzM1TDlQMlZjZlUwdXhCWHY1ZGNRLUZhLXZVZDVEV1lMU2c?oc=5",
+   "summary": "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission The Tribune",
+   "image": "",
+   "date": "2026-12-20T17:01:36+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Bengaluru satellite centre chief leads space boss race - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
+   "summary": "Bengaluru satellite centre chief leads space boss race The New Indian Express",
+   "image": "",
+   "date": "2026-12-18T01:38:39+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Isro's 2026 milestones: NavIC restored, Gaganyaan moves closer to launch - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUmxBVGw4aUpxTWtUNzN4QTNyRnVrYWRLVFdacmdLbWFUa2JKQ0J0SjNlQWlVWm9fOEoxczZZd1hHTy1QbExfWkxORVozdjNaYTY4RjZ5U0ZCbkJleVQwdXpzWEJzN1o2Q2lLc0t1dVl4eGxobm9hOUdzaFR5THN1d1ZzeERtY2cwdnhxMjBxUkN6NmJYYTY5ejRScmNTd3lfenYzYU1QRnZvRVVKMHQwNUZrYm1ud9IBuwFBVV95cUxQN2ZBcWxlVE5kVXIzLUpNU2hfcGF4NXhWbG41cktVMXZiY1BQYVBMWUlJNEkxV0hCOFBMaGxoSVVvZjBFemkxaHQzX3hrRGVVNklyVlAwUG5SY3pDOTkxZkx3VVVEOUlaaVhoLVNWM1Q4VmdlRHZRVGJYTkxYUXVjMWtZTzcxZUEwSXYyaUpkbUV2TDBnZTZIYmtHdlNrREJlblpVd1VyRlNXSUxTOU5qRU5NbjNqTnRzel93?oc=5",
+   "summary": "Isro's 2026 milestones: NavIC restored, Gaganyaan moves closer to launch Business Standard",
+   "image": "",
+   "date": "2026-12-19T03:30:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkdRZTBXSkh6azR0NGlTZ0hEN3R2MmdpRTFqTjEtamhiX2hPR1pLYnUwZmx6OWR5YXVwNTFjWFRZemZiNS1ZcU9YamNnQUtBSkE4WmMyS1VOMThyb0h2dktiYmEwR2xzVTNybWhYV29EUGFDa0hHTmpqZWdQZEs2SFF3N05PNm8yb0k3S1FrOEhsTExPSTYyaU4wcXZZcWtBc3hsaTVBSVF2OEZIbHhJb0hteEhwVGlLbi1xbGNaenN4VXJYeFhUd0N6NHJmTVhBYXZnbS1mTHRFSUNkVDBZWdIB5gFBVV95cUxNSzJMbGxWQkpCMjZ4SmV4WU5XcUUxRnlaODB0OG9QZmZpeENLYU1MN1JFOGEtWjdJWUpVenpVVFVYcWZ0YUk3RXBGOGwzaWowcGxHRDJkcTIxeVVMSnlqWEM3NVJibkNKZkxIeU5PWW1YVllrWDhEdGR1Q2QxYmduMW5Fa3U4dS1vLUVQTjdtanREM1N0MjBiTDd3R1J0WFdfWHlCaF9lVnAwcE90LTk4aFdFTFVrUnZhcGlLYXNTVG9GbTFsdUZLRDBCelRfM0FsdTRHeW0xekREWHZ5N2tvdGY5SWZ4UQ?oc=5",
+   "summary": "ISRO tests first two-stage reefing parachute system for India's Gaganyaan mission The Economic Times",
+   "image": "",
+   "date": "2026-12-18T11:48:39+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHByaUYyRWtid1BFVkRTUWNhQzFodnpCaVdTaEZENVhTRUcwV0hxR040SUFtaWJ1M2xNWHh5ZGM4aVlpZ1pIVy1MXzg1a2JrdFNyT1VnVTFYTkRNd0FEMHhETS0zUUNZTjAyZVRMY3dpVlVBdy0ySmx2MTFWVExUbVRmUVNEZDItdnhaOWpfdk1MOUNSTVZNSl9haEhFQ3R0eVoxWWkxNWtoUER4eElKbDRNV3BwM0wzWnVxaXFWUTc2eHlCSTFxbzdFMHdZWm9Z0gHWAUFVX3lxTE03OEtHUFphVWxqaG1jazlCRWJVRUpzc0pNSGQwelFkR1hXUDk3QjdzQmV2b0EwM29LVU93UDJKZXlVUnVKaWZkM2dfU2paUFViT0R6bFVPeFNQUjZuU3pPanl6ZG5GZzU4Nk4zZWFaald6YnJBRnNjMmROZ08xLW9rOEdCWldqM21mbmxKVTJQcVRMSk5kSnR3RnNJbGxEcktiTHVHYm9VZjVBWDJ0X2NpSGZwQWtydXJ0eXFNWWdiVjQtT1JJT0dvLTgyZ1ZwODItdGUwQmc?oc=5",
+   "summary": "India's desi GPS is back. But to keep NavIC running, Isro needs more satellites India Today",
+   "image": "",
+   "date": "2026-12-18T07:26:54+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
