@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T01:23:52.377907+00:00",
+ "updated": "2026-12-22T08:52:04.563433+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
+   "image": "",
+   "date": "2026-12-22T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
@@ -59,14 +67,6 @@
    "source": "NASA"
   },
   {
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s",
-   "image": "",
-   "date": "2026-12-21T16:36:57+00:00",
-   "source": "NASA"
-  },
-  {
    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
    "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for Tuesday, Dec. 22, at 9:36 p.m. local time (7:36",
@@ -75,7 +75,7 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "SpaceX catches first Version 3 Super Heavy booster amid Starship Flight 16 mission",
+   "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
    "image": "",
@@ -129,6 +129,14 @@
    "image": "",
    "date": "2026-12-14T01:15:02+00:00",
    "source": "Spaceflight Now"
+  },
+  {
+   "title": "NASA working to fix faulty cooling unit on the International Space Station",
+   "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+   "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
+   "image": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+   "date": "2026-12-22T02:49:33+00:00",
+   "source": "Space.com"
   },
   {
    "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
@@ -187,14 +195,6 @@
    "source": "Space.com"
   },
   {
-   "title": "Will 2027 be the year that the in-space economy finally takes off?",
-   "link": "https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off",
-   "summary": "Commercial space projects are a key part of creating an in-space economy that operates from Earth to the moon, experts say. But how real are the premises and the promises?",
-   "image": "https://cdn.mos.cms.futurecdn.net/Ptigqomxk7YvAJ6tEXCkr9-1920-80.jpg",
-   "date": "2026-12-21T13:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
    "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
@@ -211,11 +211,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "Isro tests 2 systems to improve Gaganyaan crew module safety & recovery - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPemR3dFoyQ1pzbWRWUG5nSE5Rb19neUFPaWs3V2xkb3dScTZjR2FxZ3p2SnhRY2FITkVsUkdNQ1RrdGJzcDdOd2EyTVZtZ2hKZlFqYVdBMVg3eWxXMXFHa2VIYUFZN0FudTNKM2xyUUg4TVdJV1k0bVUya2JOTkFqckVrbHR3bWN3U1ZCcXB4aEFkYXREYjdWY1pGRXRmOVhTdnZCTE1VcEM1ZjJVWnNyRGt3eVdmUXF1bmdvQWZGd25EZFAyZlc2UDU3b0dQb1FZeVJN0gHYAUFVX3lxTE9VVmJjVm5GdENKWFB4aDZ0WE9HRFZ4VWV5YnpnT3pyQjhCLTN1bDBEU09nSS1uX2pua29fN3o1TV9ucE1IdHprR2E3SkV0eFJhTkJlWTA2NjcwZGNjV3M1T2x4ZkRlY2NrbXJhYjlnNlRfajRGZTBRLTdGcEx5bkRMX1ZwTUZCWTZiMHVJeDdCczBFaExvSWtaRlh2SDNDRUNUOTVkTkRRWW8tek9lRGNMZjZQSmt6c3Uxd2tFMWF4cVlINVl1T0NSTnNsams3eG82dzBXRk1ycw?oc=5",
-   "summary": "Isro tests 2 systems to improve Gaganyaan crew module safety & recovery The Times of India",
+   "title": "ISRO tests Gaganyaan's splashdown systems - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWJLcU95QkNjWk51UzJmT2tmbUZaWlhXYlBMbmJlNTVVYVdRaUI5X2FTODBzUFpiT2FuS0tnTFNUdWZpLUxkNElhQVNOcXpOY1VlRkRiSDlWVkowODEyOENiZnJkZHZHai13ZnZZZUNDUTNDbHQ3bHhxMXNsd2NMUl9ZMlQ2OHV3SWg3a1Rua2VuMGk4SHJIU016YUNzTnRBZk40a9IBsgFBVV95cUxNcFZlcGluU1JsTkkxSWlndEVnQUxDTVdacG5UbGZvYnBPME1haFhIR05ESmVzSGhCOHdTWkdfR1ZMVmJwdGRmcHBOczBhSWRvcXhlLWtneUlMeEQ1NTRqel9PQ2hib0VxbnhqQ2txd25DMVZuNmYyM1BkcURXR0hTaHVsOEpGV2hYNlhCQl9NYU1UbkhEd2daZzhtWEItRlAxZFJCNHdveEhWVEJOSWwwTUNn?oc=5",
+   "summary": "ISRO tests Gaganyaan's splashdown systems The New Indian Express",
    "image": "",
-   "date": "2026-12-21T07:23:00+00:00",
+   "date": "2026-12-22T02:25:26+00:00",
    "source": "ISRO news"
   },
   {
