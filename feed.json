@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T08:52:04.563433+00:00",
+ "updated": "2026-12-22T16:44:12.415469+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "Space Out in the Large Magellanic Cloud",
+   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that ",
+   "image": "",
+   "date": "2026-12-22T15:57:10+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
@@ -48,14 +56,6 @@
    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
    "image": "",
    "date": "2026-12-21T20:28:21+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groun",
-   "image": "",
-   "date": "2026-12-21T20:25:40+00:00",
    "source": "NASA"
   },
   {
@@ -131,6 +131,54 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
+   "link": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday",
+   "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universe",
+   "image": "https://cdn.mos.cms.futurecdn.net/BTmHfJFdxtsECChvkgXbsY-1920-80.png",
+   "date": "2026-12-22T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video",
+   "summary": "\"We’re in the endgame now. Again.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/5cdmzyw3J4GxatQVwWzQxS-1920-80.png",
+   "date": "2026-12-22T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
+   "link": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026",
+   "summary": "NASA's Terra satellite captured its last image of Earth in this snapshot, which shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta.",
+   "image": "https://cdn.mos.cms.futurecdn.net/YmrQMEiZURZVgH4RsZoxgk-1920-80.png",
+   "date": "2026-12-22T15:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+   "link": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+   "summary": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ccZFvW75weEn7haQvc4QUe-1920-80.jpg",
+   "date": "2026-12-22T14:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+   "link": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
+   "summary": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
+   "image": "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-1920-80.png",
+   "date": "2026-12-22T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+   "summary": "SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live.",
+   "image": "https://cdn.mos.cms.futurecdn.net/o3LMm9U3zJFcvCQ8dFvajk-1920-80.jpg",
+   "date": "2026-12-22T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "NASA working to fix faulty cooling unit on the International Space Station",
    "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
    "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
@@ -147,67 +195,11 @@
    "source": "Space.com"
   },
   {
-   "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
-   "link": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
-   "summary": "\"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/sjJtwpqkVM8UczmDrJrZe6-1920-80.jpg",
-   "date": "2026-12-21T21:19:08+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
-   "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
-   "date": "2026-12-21T19:59:48+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video",
-   "summary": "\"All the world’s knowledge, intelligently delivered to your mind.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/dMNCEUxcm2spxjpGk2w67b-1920-80.jpg",
-   "date": "2026-12-21T18:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "What's the real story behind the infamous 'Face on Mars'?",
-   "link": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars",
-   "summary": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
-   "image": "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1920-80.jpg",
-   "date": "2026-12-21T17:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
-   "link": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
-   "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
-   "image": "https://cdn.mos.cms.futurecdn.net/KmFfSFrewjYGNq4zMUZSSA-1920-80.png",
-   "date": "2026-12-21T15:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive",
-   "summary": "Keegan-Michael Key narrates a journey across time and space to explore the incredible mind of Albert Einstein.",
-   "image": "https://cdn.mos.cms.futurecdn.net/SMCQ7hsZtwXGoY7FmFhAKg-1920-80.jpg",
-   "date": "2026-12-21T14:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
    "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
    "image": "",
    "date": "2026-12-21T12:54:14+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO successfully tests Gaganyaan’s splashdown systems - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNtIBwwFBVV95cUxQQTZzMVVyd0tiQ0VWdno4blBnUDZsdkVkaGZ1WWcyWmhodjRYc3ZIWnBoM2FIVnZIVl9zVHNPS2NiU0Mza1ZTbUJCR0hWUjdPeUloODFvRlc5azVqci1rdU1jZl9iWERNZ3BZc0FfY1hGelRRLWtjV3ZQc3hvWUJZLW1jYXdpZVBUWExBV012OWFCdTVxYXBrZ2Q5NXRyOHI3bEJVZG9DS0pIUEM3MWVuVG1aWFQ1bzcwRkxtSnc5aU9VVTg?oc=5",
-   "summary": "ISRO successfully tests Gaganyaan’s splashdown systems The Indian Express",
-   "image": "",
-   "date": "2026-12-21T12:17:31+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,19 +211,27 @@
    "source": "ISRO news"
   },
   {
+   "title": "ISRO successfully tests Gaganyaan’s splashdown systems - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNtIBwwFBVV95cUxQQTZzMVVyd0tiQ0VWdno4blBnUDZsdkVkaGZ1WWcyWmhodjRYc3ZIWnBoM2FIVnZIVl9zVHNPS2NiU0Mza1ZTbUJCR0hWUjdPeUloODFvRlc5azVqci1rdU1jZl9iWERNZ3BZc0FfY1hGelRRLWtjV3ZQc3hvWUJZLW1jYXdpZVBUWExBV012OWFCdTVxYXBrZ2Q5NXRyOHI3bEJVZG9DS0pIUEM3MWVuVG1aWFQ1bzcwRkxtSnc5aU9VVTg?oc=5",
+   "summary": "ISRO successfully tests Gaganyaan’s splashdown systems The Indian Express",
+   "image": "",
+   "date": "2026-12-21T12:17:31+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Video | IIT Kharagpur: The Cradle of ISRO's Cryogenic Rocket Engine Revolution - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObjBuaDFmN2h5djl0U2czVmJ1Z1B5Q1hxWmxGU1VwU1RzSzYtSndhMnZINi1WZkZEV21KRDJIOFJFWXJYNnNjU01JMHhBckMzbktWZjJTMzFLX2Ywb0Q5VjR6WjJWTEZnQ2RvSzFYXzRlNkRjRzAyamZJX05RUGw4YUtaT3NDc3Qtc3c5NkJJMERmREhZLXFFaFkxbGNFejBXNGszVnJnVW9MYldRRkgyalFNVlZIR1M2aHVEcnYyX2w2Sk13cjBiaXN2S0lTa3RY?oc=5",
+   "summary": "Video | IIT Kharagpur: The Cradle of ISRO's Cryogenic Rocket Engine Revolution NDTV",
+   "image": "",
+   "date": "2026-12-22T12:52:16+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "Before Choosing ISRO's Next Chief, India Must Change The Job - Swarajya",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmtSaUg0bU90Um1Fb1NDaGFNbm5mQ0VuX29TeXVMY2ptS1paQ3B5Vk1OZmI2NVg2UVNoSnFqNWl6ajVmRnhxWkxSTWxmR3BLZHVOckNzV0ROT1pocmE3VmNCbUtSZEZkM2puUmY1Zy1ScUpvSi1obURmMGgwSkR6UFJtZ0ZNTVlnemU5UVllWk_SAaABQVVfeXFMTTA2a2tBTU9oeW5Ydl9SdmhBaUd1VnE2a2J1ZWRYeWlXTUYyeTlPLWdxQUI3X1kydE54dkNsQW9LZHFMYmZ2Z2t6d044bk44UDJELWJ6bzNBTTZtZzNyLTh1RmxLazFRQ2NUcXZpN1JDdTkycmJhMWpRWm45UzFvcVVHc2JVUFJHWUZJMkFRcXJMRGs2QUxfU180N0hjZG5uUA?oc=5",
    "summary": "Before Choosing ISRO's Next Chief, India Must Change The Job Swarajya",
    "image": "",
    "date": "2026-12-21T04:30:09+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "From repaying education loan during IISc days to ISRO Scientist: Annu Niraj from Bihar secures 4th rank in UPSC ESE 2026 - Education Times",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONDlnOXVYdmhNWWRzM1ViY25qRjZ5YVpxZ1NTME9mSnlydDQyZEFrR21mU0F5SV9JVVRfVlF4NzFpU1pTam1yLVBCVURiYVpNNDdtdjBTQXptc3l6YVdtX25XV2tiMWVSQkFSbExvZnIzRzUzX3N5dnVxVHQyNHJ0RkUtRDBEM0hTVHMwRm82NUxkTmJYY2ZlRUo5MzN5NlJiLVRqaHdZcHh3eldxZ3VCc1dlcF84aUNvZHVNVzhRUVpYWWdsRXlUZmZrVVZSR1oxSkdpWmloZzRRVmJFbkJmWGRLSHNaNVU1cXZZb0NYeVZvc3V3ek9pbm1nRlNyalVnS2hZZjVLb01qM2I3Y3lEZERrc9IBmAJBVV95cUxNMnVsdjg3eVR4REJ6MFJZMDh5bXVXUnlHdF9tRFFyaVRUVU9DR2tnaXN3ZHhkZTlZY1FvZ1pEclFKRnRMV1M2UVhKMTRZZHJ1bnZfVE5rbDZMYzc4Z1VMNnEtZjB0RmpIejhYakZZdlFjcEM4WEF1XzdMQzc2S1RiQ2Vha2F0MlZSWEpsVXRKVmtoRGJXRDJvUHI4czg5cTVTbkxJME02VDR5VDdId2FuX1lfei16Nl8xOTBGaWZhQUdFc29oN2FFaGwxOE1iQVRHZFhFTTZxckU5RVJYa2dQQzlDWGRVWU0xT0hPUmN4VGNtcU9nRF9wMHc5d1FhOUxYbE5VWmM4TlJKNlRSNHN0RVIyOFhDT0ty?oc=5",
-   "summary": "From repaying education loan during IISc days to ISRO Scientist: Annu Niraj from Bihar secures 4th rank in UPSC ESE 2026 Education Times",
-   "image": "",
-   "date": "2026-12-21T15:21:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -243,19 +243,19 @@
    "source": "ISRO news"
   },
   {
-   "title": "Tamil Nadu CM Vijay launches Rs 10 crore space tech fund, eyes ISRO spaceport - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZm52VjNfc2V1SF8xaV8yRTNTLWN2a3ZJWk50a0FsUGEzUEdvQ09XdEM0SHp5SUR0cE5tcUtMVGRfbzN5dFBka1dEQlNhTFBHVTFkUVdwbERDWkVFbG42cTBIb3RGUDZDQnpVNmNXc2R1Rlo3OC1vUkxSM0NVWlJJQlRORHgxM09SZm5Hc0FtUnNpVm9lU3RuV0d5OUFGMTFuZVRLRnVWZHkxX0JkOGdHS3NpU0NXWWRmcVEzMtIBwgFBVV95cUxOcXhXNWJJRjhseVRnVzFyeFUtSTdlT01LdHRXZ2tlOWIyRmZCektiOHIwVmxOQ2hKV2pmYm00MmZnTmkydURtQkM1LXBzQlJIMFp1OTVrX3M1bHNPeGZ2RGVOY1l1YmZsRHJ5VjdEQXJoeDBMbUVVYms3VUlhUTJQTnFXTUtXV3UwSTAzbTBJR0JSVHU2d0d3cjB3bzhjUnBWU0p0X1F6OWEyWF9NRXdhcnlYY0pzVXFIWUhUWXRuTFE2UQ?oc=5",
-   "summary": "Tamil Nadu CM Vijay launches Rs 10 crore space tech fund, eyes ISRO spaceport Moneycontrol.com",
+   "title": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQkNEb0lDV3dMWkMwQWpWOE02eTQ3VmMwSDdBblJFQWlkV3JGWEVjMTBUSlJjMzhpMnBjRmctSnJIWFNDUUhCaldWR1hwTlgwV2c4cUlpc0s4VnFvNGZwdHV5SDBLOUJGaWJqNnZLUmtoTEJjc1JabUdwUlpWZ3FHT1BXLVpTUHdNWktXbG5ZUUF5eV9DSjRqQ25OMC1jRG93RTlpVnZoU0dUd2k5ZWZkTm96ZjdEcE1Gc2NKdVZQMFRjT1drNWZpX3RWWmtobkt3ZzRCdkl5LVhLVERER1BmNUZybUJqallTaTAxcTZXSGpkaWJJRDYtR2ZRaUk5VUF6RFZub2VWNFFNeUtfYzhTQXBYWEN6a1M5SmVnRDVSVmpodU10aXRsVDl3ZEZ6YUp00gG2AkFVX3lxTE9OZDF2OEsxaUo0Uk1vWUlCMEpSc2ZmZUkxV2QyeENnakN5S2FpRUZuU0stckRyRG1rVFRXNTJ2eFFCbXNaRV9tU3FZSUJKVUtNaTlrdDREY0tjY2U0cUY0QzBOVUYzTVl2eU51S1lyRXZpSHVaVHlUUjdab2c2MHR0ZF9RV3oxZ1V2NWtvODBkQ0NHdWFJRHBUOW9FNHZ2aDFQQkhVX0JiOXAzYmNlbk5MWFZ5Sm12VjV2ZmtZOEtrbTBhWkM2cFMtM3lhdGo1Ni1lcGR0RnVTQXhuWkI2VnlUSkZLbEUtWS1oSFJfQU9XZF9Ec2dhNlJ4YlJfbEdXQVlZdGJ1eEZzUzIzblpCZVZySU55UVhzUEE5UVJDa0hwZ2g3X2NmZVBYVDNwUERxaGJNSFRBTmc?oc=5",
+   "summary": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... Moneycontrol.com",
    "image": "",
-   "date": "2026-12-21T08:15:01+00:00",
+   "date": "2026-12-22T08:04:45+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Former ISRO Chairman to inaugurate Intl. Conference at NIE - Star of Mysore",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHN5NUhGNEpfZk5CZGFXV0JIcnk3RmZZWkNNOW5EUjZzeXhGNlhQTkRzeFl4eGRLd0oyZG1zRkpFNU80aVkyMmdaaHUtaEw5TU5XMEJ6VUNIbGRxYkFyV2duR2gtd1BiaXNkclJyZDBqcjQxTGtzSVR6LUJsbUI4OHRrZm00R1hNSDBB?oc=5",
-   "summary": "Former ISRO Chairman to inaugurate Intl. Conference at NIE Star of Mysore",
+   "title": "India, South Korea Explore Wider Cooperation In Space Sector - Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeENDT0ctdHZsalVpZm5sSGVvbDcyQU4zV015b1RkV3dDczA2aWZqa194X0tLc2R1RkIwUVBmUVhEZ3UwcjktM1gzTFQ4WDNwTHJqT2liV1k3YXM3dE9RQ2hHWkppVW5BWE92dGdkbzNKTl80ajJiV3RXUmlIYllZUGZEdktjNF9HcldLZnVqOG8xcWV1YlBISlRXMXZMQUE5OURobGU4c0l6Vjl6bzNqZUNETlhaMW94MEh4cmp2MGNTVGFuSHQ3WHVB0gHPAUFVX3lxTFBiYmFrMjUzbHlfVjdSWU12c2luMjVMLWFwWVdURURfZHo2LXl0WUYxMG5LWkoxc0tfeVA3czI0cXZacVlyMERnTWt2X0JUdU5NSjYyUVFkal8yYThkajZkdjJsMnJGR1FMeDZxWEdWa3c1bTVFVGFtaWJYSUEzY2VTVllrWUlCYllCU1NXd2M2NUJnQkkxbnlSNWxpbWJTc0dzQ2lVOVR3LWNLendzaDh1Mnd2cldsb25Db2I2eldBbE10THFpNk1oMzlYbUxJZw?oc=5",
+   "summary": "India, South Korea Explore Wider Cooperation In Space Sector Deccan Chronicle",
    "image": "",
-   "date": "2026-12-21T14:01:57+00:00",
+   "date": "2026-12-22T15:13:51+00:00",
    "source": "ISRO news"
   },
   {
@@ -323,6 +323,14 @@
    "source": "The Hindu (Science)"
   },
   {
+   "title": "HCLTech, AMD launch AI infrastructure testing hub in Chennai",
+   "link": "https://www.thehindu.com/business/Industry/hcltech-amd-launch-ai-infrastructure-testing-hub-in-chennai/article71844392.ece",
+   "summary": "The facility will combine AMD’s GPUs, CPUs and open-source software ecosystem with HCLTech’s AI Factory platform, allowing businesses to evaluate AI workloads before large-scale deployment",
+   "image": "https://th-i.thgim.com/public/incoming/7e0e0y/article71844558.ece/alternates/LANDSCAPE_1200/HCLTech-launcheG41GNMV9T.3.jpg.jpg",
+   "date": "2026-12-22T10:09:20+00:00",
+   "source": "The Hindu (Industry)"
+  },
+  {
    "title": "Apple launches new repair programs in India",
    "link": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece",
    "summary": "Self Service Repair is intended for individuals with the knowledge and experience to repair electronic devices.",
@@ -345,6 +353,22 @@
    "image": "https://th-i.thgim.com/public/business/iyaha2/article71824267.ece/alternates/LANDSCAPE_1200/Bima%20Sugam.jpg",
    "date": "2026-12-16T16:47:54+00:00",
    "source": "The Hindu (Industry)"
+  },
+  {
+   "title": "NASA seeks firms to save Hubble after 28-mile orbital drop",
+   "link": "https://timesofindia.indiatimes.com/science/space/nasas-hubble-space-telescope-has-dropped-28-miles-towards-earth-since-2022-and-faces-a-50-chance-of-falling-back-by-december-2033-agency-asks-private-space-companies-to-rescue-the-iconic-observatory/articleshow/136942859.cms",
+   "summary": "",
+   "image": "https://static.toiimg.com/photo/msid-136943006,imgsize-1074615.cms",
+   "date": "2026-12-22T16:44:12.324357+00:00",
+   "source": "Times of India (Science)"
+  },
+  {
+   "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+   "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+   "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deploy",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&amp;ssl=1",
+   "date": "2026-12-22T15:00:00+00:00",
+   "source": "SpaceNews"
   },
   {
    "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -400,14 +424,6 @@
    "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space D",
    "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&amp;ssl=1",
    "date": "2026-12-12T01:10:18+00:00",
-   "source": "SpaceNews"
-  },
-  {
-   "title": "Space Force targets budget and procurement rules in next phase of reforms",
-   "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-   "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on Sp",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&amp;ssl=1",
-   "date": "2026-12-10T15:36:06+00:00",
    "source": "SpaceNews"
   }
  ]
