@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T21:56:36.608716+00:00",
+ "updated": "2026-12-23T02:18:19.837139+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is t",
+   "image": "",
+   "date": "2026-12-22T22:28:49+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of t",
+   "image": "",
+   "date": "2026-12-22T21:57:06+00:00",
+   "source": "NASA"
+  },
   {
    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
    "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
@@ -51,20 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "image": "https://www.youtube.com/embed/CkgYbtpew7E",
-   "date": "2026-12-21T21:05:16+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+   "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+   "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) abo",
    "image": "",
-   "date": "2026-12-21T20:28:21+00:00",
-   "source": "NASA"
+   "date": "2026-12-22T23:26:38+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
@@ -120,14 +128,6 @@
    "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall",
    "image": "",
    "date": "2026-12-14T03:15:41+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-   "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST ",
-   "image": "",
-   "date": "2026-12-14T01:15:02+00:00",
    "source": "Spaceflight Now"
   },
   {
@@ -243,19 +243,19 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements - Adda247",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtwWEZpcGVqVVdvUXh0VmFtRzA4OU5XM1haWGhBLTE5cGZaeHFDWW9Hb1VkdFZNLUJETlFfMXpWOXNYaDhmVWFRTThmNHZXUldDU3FKSXE4cWpuWWg0dHliV0dmZzI4amdjSFNaYktIT3RMekZ4a2xZYlJmWWlnckJNRUNhNVZoT2lORXRxQzZUeTVRbmh5WXZIYlpSYjhMQUQtUHRHdmRhLTA?oc=5",
-   "summary": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements Adda247",
-   "image": "",
-   "date": "2026-12-21T12:45:54+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "India, South Korea Explore Wider Cooperation In Space Sector - Deccan Chronicle",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeENDT0ctdHZsalVpZm5sSGVvbDcyQU4zV015b1RkV3dDczA2aWZqa194X0tLc2R1RkIwUVBmUVhEZ3UwcjktM1gzTFQ4WDNwTHJqT2liV1k3YXM3dE9RQ2hHWkppVW5BWE92dGdkbzNKTl80ajJiV3RXUmlIYllZUGZEdktjNF9HcldLZnVqOG8xcWV1YlBISlRXMXZMQUE5OURobGU4c0l6Vjl6bzNqZUNETlhaMW94MEh4cmp2MGNTVGFuSHQ3WHVB0gHPAUFVX3lxTFBiYmFrMjUzbHlfVjdSWU12c2luMjVMLWFwWVdURURfZHo2LXl0WUYxMG5LWkoxc0tfeVA3czI0cXZacVlyMERnTWt2X0JUdU5NSjYyUVFkal8yYThkajZkdjJsMnJGR1FMeDZxWEdWa3c1bTVFVGFtaWJYSUEzY2VTVllrWUlCYllCU1NXd2M2NUJnQkkxbnlSNWxpbWJTc0dzQ2lVOVR3LWNLendzaDh1Mnd2cldsb25Db2I2eldBbE10THFpNk1oMzlYbUxJZw?oc=5",
    "summary": "India, South Korea Explore Wider Cooperation In Space Sector Deccan Chronicle",
    "image": "",
    "date": "2026-12-22T15:13:51+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements - Adda247",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtwWEZpcGVqVVdvUXh0VmFtRzA4OU5XM1haWGhBLTE5cGZaeHFDWW9Hb1VkdFZNLUJETlFfMXpWOXNYaDhmVWFRTThmNHZXUldDU3FKSXE4cWpuWWg0dHliV0dmZzI4amdjSFNaYktIT3RMekZ4a2xZYlJmWWlnckJNRUNhNVZoT2lORXRxQzZUeTVRbmh5WXZIYlpSYjhMQUQtUHRHdmRhLTA?oc=5",
+   "summary": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements Adda247",
+   "image": "",
+   "date": "2026-12-21T12:45:54+00:00",
    "source": "ISRO news"
   },
   {
@@ -272,6 +272,14 @@
    "summary": "The ISRO has developed the Crew Module Uprighting System to ensure the upright position of the Crew Module after its splashdown in sea waters, which is one of the important crew safety requirements for the Gaganyaan miss",
    "image": "https://th-i.thgim.com/public/incoming/5ao3ln/article71841233.ece/alternates/LANDSCAPE_1200/IMG_Gaganyaan_crew_modul_4_1_QIB357GC.jpg",
    "date": "2026-12-21T13:26:58+00:00",
+   "source": "The Hindu (Science)"
+  },
+  {
+   "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+   "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+   "summary": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
+   "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
+   "date": "2026-12-21T10:22:25+00:00",
    "source": "The Hindu (Science)"
   },
   {
@@ -312,14 +320,6 @@
    "summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
    "image": "https://th-i.thgim.com/public/incoming/y7m6yw/article71820901.ece/alternates/LANDSCAPE_1200/2025-02-13T115710Z_688319326_RC2PHAA18SVW_RTRMADP_3_INDIA-SPACE.jpg",
    "date": "2026-12-16T03:59:50+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
-   "title": "Resistance mounts to SpaceX Starmind megaconstellation of 1M satellites",
-   "link": "https://www.thehindu.com/sci-tech/science/resistance-mounts-to-spacex-starmind-megaconstellation-of-1m-satellites/article71798431.ece",
-   "summary": "The International Astronomical Union has warned that Starmind could undermine billions of dollars’ worth of public investments in astronomical facilities worldwide",
-   "image": "https://th-i.thgim.com/public/sci-tech/science/26pgu4/article71798438.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-10%20at%2010.43.46%E2%80%AFAM.png",
-   "date": "2026-12-10T05:24:25+00:00",
    "source": "The Hindu (Science)"
   },
   {
@@ -367,7 +367,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/nasas-hubble-space-telescope-has-dropped-28-miles-towards-earth-since-2022-and-faces-a-50-chance-of-falling-back-by-december-2033-agency-asks-private-space-companies-to-rescue-the-iconic-observatory/articleshow/136942859.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136943006,imgsize-1074615.cms",
-   "date": "2026-12-22T21:56:36.560221+00:00",
+   "date": "2026-12-23T02:18:19.742862+00:00",
    "source": "Times of India (Science)"
   },
   {
