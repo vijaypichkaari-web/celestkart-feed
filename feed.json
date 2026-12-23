@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:15:33.046700+00:00",
+ "updated": "2026-12-23T22:55:01.531752+00:00",
  "errors": [],
  "items": [
   {
@@ -75,9 +75,9 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+   "title": "Arianespace launch of Metop-SGB1 delayed to January",
    "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for Tuesday, Dec. 22, at 9:36 p.m. local time (7:36",
+   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. The launch was delayed to no earlier than early January.",
    "image": "",
    "date": "2026-12-20T23:40:59+00:00",
    "source": "Spaceflight Now"
@@ -131,6 +131,14 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
+   "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
+   "summary": "A tribute to a legendary actor and a big red dinosaur fulfill the film’s obligatory bonus content.",
+   "image": "https://cdn.mos.cms.futurecdn.net/BYQpSzT2FZkLA7w2mYMgd-1920-80.jpg",
+   "date": "2026-12-23T19:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
    "link": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
    "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
@@ -139,18 +147,18 @@
    "source": "Space.com"
   },
   {
-   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-   "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
-   "date": "2026-12-23T16:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
    "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
    "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
    "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
+   "date": "2026-12-23T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+   "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
    "date": "2026-12-23T16:00:00+00:00",
    "source": "Space.com"
   },
@@ -171,14 +179,6 @@
    "source": "Space.com"
   },
   {
-   "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-   "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-   "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
-   "date": "2026-12-23T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
    "link": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
    "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
@@ -187,11 +187,11 @@
    "source": "Space.com"
   },
   {
-   "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
-   "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
-   "summary": "In a complicated world, the morally gray 'Dune' is the ideal space opera for now",
-   "image": "https://cdn.mos.cms.futurecdn.net/CxmhmP3W9AUCswyFHkuFDS-1920-80.jpg",
-   "date": "2026-12-22T21:00:00+00:00",
+   "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+   "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+   "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
+   "date": "2026-12-23T11:00:00+00:00",
    "source": "Space.com"
   },
   {
@@ -219,14 +219,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "Yearender 2026 | ISRO & Indian private space sector push new frontiers - Deccan Herald",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnBoMzVCVmJPY3p3bGR0TzhBVzZLTFIwUmJ6UjR3elJFcWxmWHJ6b2syajZrZ005OVYxaDhPdUQxOG8tVlh6LTlkV3NXa1dVQ2VLVzh6VkY5REpTNlNZT2R0YTQzS185VXFZOElEUWxHS01yTFI1OTl4ZERoUXNmbFh2aS1IRkdSMHBySDhZbmJzTWp4ZW83Yk1VRno5Y204NjhUdE53bE1iWkN3Wm1ELVJOTXFIOFM2?oc=5",
-   "summary": "Yearender 2026 | ISRO & Indian private space sector push new frontiers Deccan Herald",
-   "image": "",
-   "date": "2026-12-23T12:12:09+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission - Swarajya",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEtIdUIwZFVsbkoyaEN3T0ctMWdaU2hibVl1M3R1NmM1clJqSURZRy1FeHpSVE5MTHQ3Zk1aTjZjUzd2SXhqZDFfWmFhZ2MwZktkTkhFWlN0dmRuVGR3djdZRmk1M2FIRFNKdHhOb3JaenJqQUpYYUZJRkNGd2ZmbWNSRzBscWRON3ZydlpQR19NZVdBUWJBMWlTeDRMVzBwNERvRlFJMFdmTFVOZFNuN2Q2dzdMY3hUYmM0R2d2cUJiclBuUnFsSHF30gHaAUFVX3lxTFBZMDdZX20tWGJuQjZmSmlmdUpLLXZVVHhmNUR1U1JKZFlZVEtuLW5zWEEwMzJLaG5pQi1NTXBOMlRRR1ptdnFJQUlZUi01SnRIQ2tTQ1pnUmVZVjk1N0o2LXJBdFVaODJyQTUyZHh0MmpSNjl4Wlc2V1hfakE1MHJpc2Z3RklDTmZQLUJFM0JnejFic2NVMHpRN2xCMTV3aUpLcGwyZ1pFd0hWWmZBbzloZ2Y3TDJBdC12aG1DUldCMWxHSUNTaWJwX05ISkx6a241dExaSTdaR2JB?oc=5",
    "summary": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission Swarajya",
@@ -243,11 +235,19 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO successfully tests Gaganyaan’s splashdown systems - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNtIBwwFBVV95cUxQQTZzMVVyd0tiQ0VWdno4blBnUDZsdkVkaGZ1WWcyWmhodjRYc3ZIWnBoM2FIVnZIVl9zVHNPS2NiU0Mza1ZTbUJCR0hWUjdPeUloODFvRlc5azVqci1rdU1jZl9iWERNZ3BZc0FfY1hGelRRLWtjV3ZQc3hvWUJZLW1jYXdpZVBUWExBV012OWFCdTVxYXBrZ2Q5NXRyOHI3bEJVZG9DS0pIUEM3MWVuVG1aWFQ1bzcwRkxtSnc5aU9VVTg?oc=5",
-   "summary": "ISRO successfully tests Gaganyaan’s splashdown systems The Indian Express",
+   "title": "ISRO's Gaganyaan launch pushed to at least April 2027 - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV2UzX001dmhwTVgtMVBlYktIMU1SNm1udDFDZ21qQTY2QjVlQnhLNERIdkJpRlVVVEY5Q29qdWpXMzFiX1JYZ25zRU1RX0xHMDhOeGdrVkFJTmRSazA0b2hvQkNrSVpoeGtqdE05RTlMMF8xOFZGZFFoSG5sVnZleXBZdFdxRldRejZfZkIwNVhBZ3BzMmhwS04wbWVsbUgwb2pj?oc=5",
+   "summary": "ISRO's Gaganyaan launch pushed to at least April 2027 NewsBytes",
    "image": "",
-   "date": "2026-12-21T12:17:31+00:00",
+   "date": "2026-12-23T11:14:10+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Yearender 2026 | ISRO & Indian private space sector push new frontiers - Deccan Herald",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnBoMzVCVmJPY3p3bGR0TzhBVzZLTFIwUmJ6UjR3elJFcWxmWHJ6b2syajZrZ005OVYxaDhPdUQxOG8tVlh6LTlkV3NXa1dVQ2VLVzh6VkY5REpTNlNZT2R0YTQzS185VXFZOElEUWxHS01yTFI1OTl4ZERoUXNmbFh2aS1IRkdSMHBySDhZbmJzTWp4ZW83Yk1VRno5Y204NjhUdE53bE1iWkN3Wm1ELVJOTXFIOFM2?oc=5",
+   "summary": "Yearender 2026 | ISRO & Indian private space sector push new frontiers Deccan Herald",
+   "image": "",
+   "date": "2026-12-23T12:12:09+00:00",
    "source": "ISRO news"
   },
   {
@@ -371,11 +371,11 @@
    "source": "The Hindu (Industry)"
   },
   {
-   "title": "NASA seeks firms to save Hubble after 28-mile orbital drop",
-   "link": "https://timesofindia.indiatimes.com/science/space/nasas-hubble-space-telescope-has-dropped-28-miles-towards-earth-since-2022-and-faces-a-50-chance-of-falling-back-by-december-2033-agency-asks-private-space-companies-to-rescue-the-iconic-observatory/articleshow/136942859.cms",
+   "title": "Earth microbes on Martian rock may have survived nine months in space",
+   "link": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
    "summary": "",
-   "image": "https://static.toiimg.com/photo/msid-136943006,imgsize-1074615.cms",
-   "date": "2026-12-23T17:15:33.018548+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136980633,imgsize-1458599.cms",
+   "date": "2026-12-23T22:55:01.462052+00:00",
    "source": "Times of India (Science)"
   },
   {
