@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T02:18:19.837139+00:00",
+ "updated": "2026-12-23T09:56:46.928274+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photo",
+   "image": "",
+   "date": "2026-12-23T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
    "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -56,14 +64,6 @@
    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base dev",
    "image": "",
    "date": "2026-12-21T22:06:50+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompani",
-   "image": "",
-   "date": "2026-12-21T21:27:20+00:00",
    "source": "NASA"
   },
   {
@@ -203,19 +203,19 @@
    "source": "ISRO news"
   },
   {
+   "title": "South Korea eyes Isro support for lunar landing, deep-space tracking - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGRWSHhyRmF1WVo1TzlWMzhLa3NrLUZaakV1TVlEN3lFSnVvUWpaUjQ3Y2hRcGlDVWQ3VGwwTUdsZmlhR3AwR1JsRzh0OEpmcjFJS3J0ZkxORGhfVHUtRmFERVNqaUQya2dlaEtVX25qT3NDWHdCOXZyYmtHZTFMR2R0M2FQVERHZVVPa09tUDI5QUtBTkxkeXdTbk52NWd4QWg2RHowWjJFMmtCRjlRZVptSU5Jc25HcFNTVE4tdjB1WkV5dE9UWDVCOFJQRms0dGkw0gHYAUFVX3lxTE1sVXd5VXNRTjhFbXh6TnNnZTNYZlpwNlZrRG9xMHZpX3JkZW5QUUx5Tk5vQkEwVlZfei1IeFZiVGFnRWt4VWJmYVNNOWhmQVljc1U1dk5DQmtGYnBETFk0N1c0ZXNsWG40UUtTOEE4MHNWZVBLVlRXRDNodWhJaGxIU0lZUkFwVExkdldkQVJObUZfY2s1OTBXQzBFOWdCYzBZM3NSOXhVZ0ZiWFpiaWxlUld3RUxpWUVHeDcySHZONFVZMTh6enFReDFoYXVaa2hrdElKUEJYSg?oc=5",
+   "summary": "South Korea eyes Isro support for lunar landing, deep-space tracking The Times of India",
+   "image": "",
+   "date": "2026-12-23T06:20:00+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
    "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
    "image": "",
    "date": "2026-12-21T12:54:14+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO successfully tests Gaganyaan’s splashdown systems - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNtIBwwFBVV95cUxQQTZzMVVyd0tiQ0VWdno4blBnUDZsdkVkaGZ1WWcyWmhodjRYc3ZIWnBoM2FIVnZIVl9zVHNPS2NiU0Mza1ZTbUJCR0hWUjdPeUloODFvRlc5azVqci1rdU1jZl9iWERNZ3BZc0FfY1hGelRRLWtjV3ZQc3hvWUJZLW1jYXdpZVBUWExBV012OWFCdTVxYXBrZ2Q5NXRyOHI3bEJVZG9DS0pIUEM3MWVuVG1aWFQ1bzcwRkxtSnc5aU9VVTg?oc=5",
-   "summary": "ISRO successfully tests Gaganyaan’s splashdown systems The Indian Express",
-   "image": "",
-   "date": "2026-12-21T12:17:31+00:00",
    "source": "ISRO news"
   },
   {
@@ -227,35 +227,35 @@
    "source": "ISRO news"
   },
   {
-   "title": "Before Choosing ISRO's Next Chief, India Must Change The Job - Swarajya",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmtSaUg0bU90Um1Fb1NDaGFNbm5mQ0VuX29TeXVMY2ptS1paQ3B5Vk1OZmI2NVg2UVNoSnFqNWl6ajVmRnhxWkxSTWxmR3BLZHVOckNzV0ROT1pocmE3VmNCbUtSZEZkM2puUmY1Zy1ScUpvSi1obURmMGgwSkR6UFJtZ0ZNTVlnemU5UVllWk_SAaABQVVfeXFMTTA2a2tBTU9oeW5Ydl9SdmhBaUd1VnE2a2J1ZWRYeWlXTUYyeTlPLWdxQUI3X1kydE54dkNsQW9LZHFMYmZ2Z2t6d044bk44UDJELWJ6bzNBTTZtZzNyLTh1RmxLazFRQ2NUcXZpN1JDdTkycmJhMWpRWm45UzFvcVVHc2JVUFJHWUZJMkFRcXJMRGs2QUxfU180N0hjZG5uUA?oc=5",
-   "summary": "Before Choosing ISRO's Next Chief, India Must Change The Job Swarajya",
+   "title": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEtIdUIwZFVsbkoyaEN3T0ctMWdaU2hibVl1M3R1NmM1clJqSURZRy1FeHpSVE5MTHQ3Zk1aTjZjUzd2SXhqZDFfWmFhZ2MwZktkTkhFWlN0dmRuVGR3djdZRmk1M2FIRFNKdHhOb3JaenJqQUpYYUZJRkNGd2ZmbWNSRzBscWRON3ZydlpQR19NZVdBUWJBMWlTeDRMVzBwNERvRlFJMFdmTFVOZFNuN2Q2dzdMY3hUYmM0R2d2cUJiclBuUnFsSHF30gHaAUFVX3lxTFBZMDdZX20tWGJuQjZmSmlmdUpLLXZVVHhmNUR1U1JKZFlZVEtuLW5zWEEwMzJLaG5pQi1NTXBOMlRRR1ptdnFJQUlZUi01SnRIQ2tTQ1pnUmVZVjk1N0o2LXJBdFVaODJyQTUyZHh0MmpSNjl4Wlc2V1hfakE1MHJpc2Z3RklDTmZQLUJFM0JnejFic2NVMHpRN2xCMTV3aUpLcGwyZ1pFd0hWWmZBbzloZ2Y3TDJBdC12aG1DUldCMWxHSUNTaWJwX05ISkx6a241dExaSTdaR2JB?oc=5",
+   "summary": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission Swarajya",
    "image": "",
-   "date": "2026-12-21T04:30:09+00:00",
+   "date": "2026-12-23T04:41:54+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "From repaying education loan during IISc days to ISRO Scientist: Annu Niraj from Bihar secures 4th rank in UPSC ESE 2026 - Education Times",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONDlnOXVYdmhNWWRzM1ViY25qRjZ5YVpxZ1NTME9mSnlydDQyZEFrR21mU0F5SV9JVVRfVlF4NzFpU1pTam1yLVBCVURiYVpNNDdtdjBTQXptc3l6YVdtX25XV2tiMWVSQkFSbExvZnIzRzUzX3N5dnVxVHQyNHJ0RkUtRDBEM0hTVHMwRm82NUxkTmJYY2ZlRUo5MzN5NlJiLVRqaHdZcHh3eldxZ3VCc1dlcF84aUNvZHVNVzhRUVpYWWdsRXlUZmZrVVZSR1oxSkdpWmloZzRRVmJFbkJmWGRLSHNaNVU1cXZZb0NYeVZvc3V3ek9pbm1nRlNyalVnS2hZZjVLb01qM2I3Y3lEZERrc9IBmAJBVV95cUxNMnVsdjg3eVR4REJ6MFJZMDh5bXVXUnlHdF9tRFFyaVRUVU9DR2tnaXN3ZHhkZTlZY1FvZ1pEclFKRnRMV1M2UVhKMTRZZHJ1bnZfVE5rbDZMYzc4Z1VMNnEtZjB0RmpIejhYakZZdlFjcEM4WEF1XzdMQzc2S1RiQ2Vha2F0MlZSWEpsVXRKVmtoRGJXRDJvUHI4czg5cTVTbkxJME02VDR5VDdId2FuX1lfei16Nl8xOTBGaWZhQUdFc29oN2FFaGwxOE1iQVRHZFhFTTZxckU5RVJYa2dQQzlDWGRVWU0xT0hPUmN4VGNtcU9nRF9wMHc5d1FhOUxYbE5VWmM4TlJKNlRSNHN0RVIyOFhDT0ty?oc=5",
-   "summary": "From repaying education loan during IISc days to ISRO Scientist: Annu Niraj from Bihar secures 4th rank in UPSC ESE 2026 Education Times",
+   "title": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQkNEb0lDV3dMWkMwQWpWOE02eTQ3VmMwSDdBblJFQWlkV3JGWEVjMTBUSlJjMzhpMnBjRmctSnJIWFNDUUhCaldWR1hwTlgwV2c4cUlpc0s4VnFvNGZwdHV5SDBLOUJGaWJqNnZLUmtoTEJjc1JabUdwUlpWZ3FHT1BXLVpTUHdNWktXbG5ZUUF5eV9DSjRqQ25OMC1jRG93RTlpVnZoU0dUd2k5ZWZkTm96ZjdEcE1Gc2NKdVZQMFRjT1drNWZpX3RWWmtobkt3ZzRCdkl5LVhLVERER1BmNUZybUJqallTaTAxcTZXSGpkaWJJRDYtR2ZRaUk5VUF6RFZub2VWNFFNeUtfYzhTQXBYWEN6a1M5SmVnRDVSVmpodU10aXRsVDl3ZEZ6YUp00gG2AkFVX3lxTE9OZDF2OEsxaUo0Uk1vWUlCMEpSc2ZmZUkxV2QyeENnakN5S2FpRUZuU0stckRyRG1rVFRXNTJ2eFFCbXNaRV9tU3FZSUJKVUtNaTlrdDREY0tjY2U0cUY0QzBOVUYzTVl2eU51S1lyRXZpSHVaVHlUUjdab2c2MHR0ZF9RV3oxZ1V2NWtvODBkQ0NHdWFJRHBUOW9FNHZ2aDFQQkhVX0JiOXAzYmNlbk5MWFZ5Sm12VjV2ZmtZOEtrbTBhWkM2cFMtM3lhdGo1Ni1lcGR0RnVTQXhuWkI2VnlUSkZLbEUtWS1oSFJfQU9XZF9Ec2dhNlJ4YlJfbEdXQVlZdGJ1eEZzUzIzblpCZVZySU55UVhzUEE5UVJDa0hwZ2g3X2NmZVBYVDNwUERxaGJNSFRBTmc?oc=5",
+   "summary": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... Moneycontrol.com",
    "image": "",
-   "date": "2026-12-21T15:21:00+00:00",
+   "date": "2026-12-22T08:04:45+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "India, South Korea Explore Wider Cooperation In Space Sector - Deccan Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeENDT0ctdHZsalVpZm5sSGVvbDcyQU4zV015b1RkV3dDczA2aWZqa194X0tLc2R1RkIwUVBmUVhEZ3UwcjktM1gzTFQ4WDNwTHJqT2liV1k3YXM3dE9RQ2hHWkppVW5BWE92dGdkbzNKTl80ajJiV3RXUmlIYllZUGZEdktjNF9HcldLZnVqOG8xcWV1YlBISlRXMXZMQUE5OURobGU4c0l6Vjl6bzNqZUNETlhaMW94MEh4cmp2MGNTVGFuSHQ3WHVB0gHPAUFVX3lxTFBiYmFrMjUzbHlfVjdSWU12c2luMjVMLWFwWVdURURfZHo2LXl0WUYxMG5LWkoxc0tfeVA3czI0cXZacVlyMERnTWt2X0JUdU5NSjYyUVFkal8yYThkajZkdjJsMnJGR1FMeDZxWEdWa3c1bTVFVGFtaWJYSUEzY2VTVllrWUlCYllCU1NXd2M2NUJnQkkxbnlSNWxpbWJTc0dzQ2lVOVR3LWNLendzaDh1Mnd2cldsb25Db2I2eldBbE10THFpNk1oMzlYbUxJZw?oc=5",
-   "summary": "India, South Korea Explore Wider Cooperation In Space Sector Deccan Chronicle",
+   "title": "ISRO bags 3 Sentinel Asia awards for contributions to disaster risk reduction - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNnlBeldVTEswTVhseG1nWE5lNktOY0s5a1RFOXd3VTBBOFRlSU5zQzRsZlQzQkJmNkNMTnFDai1UUnhCVUIxVVNCNW9xVktwRUhDUFRlVHBZQ3V6V0Q3dUtHQ2VmUVVucnJfN0ZtSHZGa0ppMjZidExMc2ZucDdScTZ3Ty1ocHdxUFJfWWQ5N2V2NzdIeG9UM2FHdHlWWlY0UElOWHZOOEVEY0R5QmVYUktVQ04wb2NlLWfSAb4BQVVfeXFMTlFXNDJoWmlHRGpsMXBTNEJMNkFLSEwxNVREZ2hXajd3aHNTYUR1N25FOXhwTEpuRUpiTGpncmd5N2JvMGs0TDRJLVd4UDJOY1NSdkU1bGtuUnk1azFRYUh5N0dGNkJXZS05V1l6S3haTEJSZzFMQ08zdVpxby10NGM1Tm40YVNJdXNIak9JdEZXdmFHdHFOd05zYXY4NFNMd0FYeWpvTFRQRjJ0Y2VtZnRmTHFCTEJTV1BwT3JlUQ?oc=5",
+   "summary": "ISRO bags 3 Sentinel Asia awards for contributions to disaster risk reduction The Tribune",
    "image": "",
-   "date": "2026-12-22T15:13:51+00:00",
+   "date": "2026-12-22T15:47:47+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements - Adda247",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtwWEZpcGVqVVdvUXh0VmFtRzA4OU5XM1haWGhBLTE5cGZaeHFDWW9Hb1VkdFZNLUJETlFfMXpWOXNYaDhmVWFRTThmNHZXUldDU3FKSXE4cWpuWWg0dHliV0dmZzI4amdjSFNaYktIT3RMekZ4a2xZYlJmWWlnckJNRUNhNVZoT2lORXRxQzZUeTVRbmh5WXZIYlpSYjhMQUQtUHRHdmRhLTA?oc=5",
-   "summary": "ISRO and Space Missions 2026: Major Launches, Satellites and Achievements Adda247",
+   "title": "Air Commodore Prasanth Balakrishnan Nair on ISRO's Gaganyaan Mission | Young Turks Reloaded - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSXNiWXRUUk5XZi1mSHlveThHOUdIUnpjRWc5MjhXX0xrXzVtaGdsTmFtZjFxbnB5LWxveHJ6RHhkQ3BzdzgyMnAwajJ5RVVwRmpUUUVZODFYQWRqV0NfSTk0T2VVYVJnblBpSjhTdG1DLVp0RElrY0kySHloM2t0X0pMWU1sbEk1cktrcTlLLU03S3JwWk9JUG5MUkJveGNWVHVYUmI0RG9PTjltNW9paTVnaU13V2MyRElXYmdTbTQyR0E0WkZEdC1FSEtjUzBvbGdGbzRrX2l4RjR3Q3FubEFLM3FYUEdheXp4R29pQXItelFNbnRFemw3ZmVyR1oweXhPYVFBZjk1djUzVlVn0gGUAkFVX3lxTFBPb3lTM0hQSlpYZ19FaVcyek1RV2FDUHpnN2JvSGJvamx3ZTVhVlEzUkt4T0I1SGR1R3dQRVB4MEoyUUJWM2FvQ1JVZ1VoYTlmbjhrSGlPSmZwUEVYUl91a0kyZnJVazVZc0liWm8xNmY3angzTGxiY013RkVWVzlHblV3bnBDZXR5WnNyVkstUDZPQ2puTmlQTzY4SGN3M1ZhMURPWmJMOWU5OWJOZHluWV9yelNNamhOR0pEbTl3N0RXMkYzMVdWTnQ0Vno3V0pqWjVYMENqSXpxYk96QUVFWTFCbGdYTkQ5X250SXROMURseXFCYWk2N0R2MnJJbG1hOG1wYXBNSmcyNkd6UWR6U19oeg?oc=5",
+   "summary": "Air Commodore Prasanth Balakrishnan Nair on ISRO's Gaganyaan Mission | Young Turks Reloaded CNBC TV18",
    "image": "",
-   "date": "2026-12-21T12:45:54+00:00",
+   "date": "2026-12-22T10:33:17+00:00",
    "source": "ISRO news"
   },
   {
@@ -367,7 +367,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/nasas-hubble-space-telescope-has-dropped-28-miles-towards-earth-since-2022-and-faces-a-50-chance-of-falling-back-by-december-2033-agency-asks-private-space-companies-to-rescue-the-iconic-observatory/articleshow/136942859.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136943006,imgsize-1074615.cms",
-   "date": "2026-12-23T02:18:19.742862+00:00",
+   "date": "2026-12-23T09:56:46.842204+00:00",
    "source": "Times of India (Science)"
   },
   {
