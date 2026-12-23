@@ -1,11 +1,35 @@
 {
- "updated": "2026-12-23T09:56:46.928274+00:00",
+ "updated": "2026-12-23T17:15:33.046700+00:00",
  "errors": [],
  "items": [
   {
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet ",
+   "image": "",
+   "date": "2026-12-23T17:00:09+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has o",
+   "image": "",
+   "date": "2026-12-23T16:02:41+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christma",
+   "image": "",
+   "date": "2026-12-23T15:53:02+00:00",
+   "source": "NASA"
+  },
+  {
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-   "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photo",
+   "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
    "image": "",
    "date": "2026-12-23T05:05:00+00:00",
    "source": "NASA"
@@ -40,30 +64,6 @@
    "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that ",
    "image": "",
    "date": "2026-12-22T15:57:10+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-22T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.",
-   "image": "",
-   "date": "2026-12-21T23:43:48+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base dev",
-   "image": "",
-   "date": "2026-12-21T22:06:50+00:00",
    "source": "NASA"
   },
   {
@@ -131,6 +131,62 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+   "link": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+   "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
+   "image": "https://cdn.mos.cms.futurecdn.net/AWPKig4Bpr8HM9oNtaandQ-1920-80.jpg",
+   "date": "2026-12-23T16:25:26+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+   "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
+   "date": "2026-12-23T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+   "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
+   "date": "2026-12-23T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026",
+   "summary": "On Dec. 23, 1672, Italian astronomer Giovanni Cassini discovered Rhea, Saturn's second-largest moon. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/MjCtGi49WSXbcm76k36zZQ-1920-80.jpg",
+   "date": "2026-12-23T15:32:14+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Watch the biggest full moon of the year today with this free supermoon livestream",
+   "link": "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream",
+   "summary": "The biggest full moon of 2026 is almost here, and you can catch a close-up view of the celestial spectacle from the comfort of home.",
+   "image": "https://cdn.mos.cms.futurecdn.net/PewarWfdaYUtpn5Fj4fsmV-1920-80.jpg",
+   "date": "2026-12-23T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+   "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+   "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
+   "date": "2026-12-23T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+   "link": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
+   "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+   "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
+   "date": "2026-12-23T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
    "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
    "summary": "In a complicated world, the morally gray 'Dune' is the ideal space opera for now",
@@ -139,60 +195,12 @@
    "source": "Space.com"
   },
   {
-   "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-   "link": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
-   "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
-   "image": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
-   "date": "2026-12-22T19:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026",
-   "summary": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/5AJ4gQNNdEQQjEMEExjpRG-1920-80.jpg",
-   "date": "2026-12-22T18:16:43+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
-   "link": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday",
-   "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universe",
-   "image": "https://cdn.mos.cms.futurecdn.net/BTmHfJFdxtsECChvkgXbsY-1920-80.png",
-   "date": "2026-12-22T16:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video",
-   "summary": "\"We’re in the endgame now. Again.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/5cdmzyw3J4GxatQVwWzQxS-1920-80.png",
-   "date": "2026-12-22T16:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
-   "link": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026",
-   "summary": "NASA's Terra satellite captured its last image of Earth in this snapshot, which shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta.",
-   "image": "https://cdn.mos.cms.futurecdn.net/YmrQMEiZURZVgH4RsZoxgk-1920-80.png",
-   "date": "2026-12-22T15:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
-   "link": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
-   "summary": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ccZFvW75weEn7haQvc4QUe-1920-80.jpg",
-   "date": "2026-12-22T14:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
-   "link": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
-   "summary": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
-   "image": "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-1920-80.png",
-   "date": "2026-12-22T13:00:00+00:00",
-   "source": "Space.com"
+   "title": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdnZxUEUteE5aT3U4VzRzNjlYUmdLOXljMm9ZUkRqOWJlUThhVjZrLXh6bndnZ0QxN2E0U0hKNTJEamR5ek1iVGVwTGJhRWprYm05QWRxNnBpSlBDdG9LOFItS2tjVmVlN0RTWnFLUUtmWmJVekZ5b01uZm5lMnlRNjBIaEswdUxYQTY0T253cFY0SThfVGZ4WUxsTEhydThuWHVscGRFSFkyYWF6UTk4cHFZVUxjZDY3UlV5VC1KSnh3YU04UmFWVWF6TElHWktMQ0dOOXhGLV9TSDlIQmd5THk5ODhiZnZQdUoyQ0xNNU12WG1FMkRJOEJ3SdIBggJBVV95cUxQMTZRYjQ0a0JPRlNxblUyM0lVazV2dGt4elktVkc3LUVoMWZNZldsNFlLTTVFYkhxNVlXT0UwZzhqeGxGbTlUY2pwV0xhekR6MWw4cklHdlJkVFprbWlvS014LXZIemJMN1NEbkNEM2JIUU1fRUpqYzhxbjlScVYxb0sxNUhER2x3UzdZQU00N3owYldkQmVqakkxZHB2ZW80TllzNUNzNnZKeVdUTjlBWi1BRGRYdGYzZG5VMm0wMWNoZjc3QTFqaG1TQ2RRM0ZpWUNLMmxqai1YN2gtY1ZhLXA2MlhlNzB0c1JKbUNOc0UwWWk5R1N4RTBmMU1WOWNlN1E?oc=5",
+   "summary": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee The Hindu",
+   "image": "",
+   "date": "2026-12-23T16:27:38+00:00",
+   "source": "ISRO news"
   },
   {
    "title": "ISRO's Cryogenic Engine Technology: How India Mastered What America Denied - NDTV",
@@ -211,19 +219,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
-   "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
+   "title": "Yearender 2026 | ISRO & Indian private space sector push new frontiers - Deccan Herald",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnBoMzVCVmJPY3p3bGR0TzhBVzZLTFIwUmJ6UjR3elJFcWxmWHJ6b2syajZrZ005OVYxaDhPdUQxOG8tVlh6LTlkV3NXa1dVQ2VLVzh6VkY5REpTNlNZT2R0YTQzS185VXFZOElEUWxHS01yTFI1OTl4ZERoUXNmbFh2aS1IRkdSMHBySDhZbmJzTWp4ZW83Yk1VRno5Y204NjhUdE53bE1iWkN3Wm1ELVJOTXFIOFM2?oc=5",
+   "summary": "Yearender 2026 | ISRO & Indian private space sector push new frontiers Deccan Herald",
    "image": "",
-   "date": "2026-12-21T12:54:14+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO tests Gaganyaan's splashdown systems - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWJLcU95QkNjWk51UzJmT2tmbUZaWlhXYlBMbmJlNTVVYVdRaUI5X2FTODBzUFpiT2FuS0tnTFNUdWZpLUxkNElhQVNOcXpOY1VlRkRiSDlWVkowODEyOENiZnJkZHZHai13ZnZZZUNDUTNDbHQ3bHhxMXNsd2NMUl9ZMlQ2OHV3SWg3a1Rua2VuMGk4SHJIU016YUNzTnRBZk40a9IBsgFBVV95cUxNcFZlcGluU1JsTkkxSWlndEVnQUxDTVdacG5UbGZvYnBPME1haFhIR05ESmVzSGhCOHdTWkdfR1ZMVmJwdGRmcHBOczBhSWRvcXhlLWtneUlMeEQ1NTRqel9PQ2hib0VxbnhqQ2txd25DMVZuNmYyM1BkcURXR0hTaHVsOEpGV2hYNlhCQl9NYU1UbkhEd2daZzhtWEItRlAxZFJCNHdveEhWVEJOSWwwTUNn?oc=5",
-   "summary": "ISRO tests Gaganyaan's splashdown systems The New Indian Express",
-   "image": "",
-   "date": "2026-12-22T02:25:26+00:00",
+   "date": "2026-12-23T12:12:09+00:00",
    "source": "ISRO news"
   },
   {
@@ -235,6 +235,22 @@
    "source": "ISRO news"
   },
   {
+   "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
+   "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
+   "image": "",
+   "date": "2026-12-21T12:54:14+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO successfully tests Gaganyaan’s splashdown systems - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNtIBwwFBVV95cUxQQTZzMVVyd0tiQ0VWdno4blBnUDZsdkVkaGZ1WWcyWmhodjRYc3ZIWnBoM2FIVnZIVl9zVHNPS2NiU0Mza1ZTbUJCR0hWUjdPeUloODFvRlc5azVqci1rdU1jZl9iWERNZ3BZc0FfY1hGelRRLWtjV3ZQc3hvWUJZLW1jYXdpZVBUWExBV012OWFCdTVxYXBrZ2Q5NXRyOHI3bEJVZG9DS0pIUEM3MWVuVG1aWFQ1bzcwRkxtSnc5aU9VVTg?oc=5",
+   "summary": "ISRO successfully tests Gaganyaan’s splashdown systems The Indian Express",
+   "image": "",
+   "date": "2026-12-21T12:17:31+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQkNEb0lDV3dMWkMwQWpWOE02eTQ3VmMwSDdBblJFQWlkV3JGWEVjMTBUSlJjMzhpMnBjRmctSnJIWFNDUUhCaldWR1hwTlgwV2c4cUlpc0s4VnFvNGZwdHV5SDBLOUJGaWJqNnZLUmtoTEJjc1JabUdwUlpWZ3FHT1BXLVpTUHdNWktXbG5ZUUF5eV9DSjRqQ25OMC1jRG93RTlpVnZoU0dUd2k5ZWZkTm96ZjdEcE1Gc2NKdVZQMFRjT1drNWZpX3RWWmtobkt3ZzRCdkl5LVhLVERER1BmNUZybUJqallTaTAxcTZXSGpkaWJJRDYtR2ZRaUk5VUF6RFZub2VWNFFNeUtfYzhTQXBYWEN6a1M5SmVnRDVSVmpodU10aXRsVDl3ZEZ6YUp00gG2AkFVX3lxTE9OZDF2OEsxaUo0Uk1vWUlCMEpSc2ZmZUkxV2QyeENnakN5S2FpRUZuU0stckRyRG1rVFRXNTJ2eFFCbXNaRV9tU3FZSUJKVUtNaTlrdDREY0tjY2U0cUY0QzBOVUYzTVl2eU51S1lyRXZpSHVaVHlUUjdab2c2MHR0ZF9RV3oxZ1V2NWtvODBkQ0NHdWFJRHBUOW9FNHZ2aDFQQkhVX0JiOXAzYmNlbk5MWFZ5Sm12VjV2ZmtZOEtrbTBhWkM2cFMtM3lhdGo1Ni1lcGR0RnVTQXhuWkI2VnlUSkZLbEUtWS1oSFJfQU9XZF9Ec2dhNlJ4YlJfbEdXQVlZdGJ1eEZzUzIzblpCZVZySU55UVhzUEE5UVJDa0hwZ2g3X2NmZVBYVDNwUERxaGJNSFRBTmc?oc=5",
    "summary": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... Moneycontrol.com",
@@ -243,20 +259,12 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO bags 3 Sentinel Asia awards for contributions to disaster risk reduction - The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNnlBeldVTEswTVhseG1nWE5lNktOY0s5a1RFOXd3VTBBOFRlSU5zQzRsZlQzQkJmNkNMTnFDai1UUnhCVUIxVVNCNW9xVktwRUhDUFRlVHBZQ3V6V0Q3dUtHQ2VmUVVucnJfN0ZtSHZGa0ppMjZidExMc2ZucDdScTZ3Ty1ocHdxUFJfWWQ5N2V2NzdIeG9UM2FHdHlWWlY0UElOWHZOOEVEY0R5QmVYUktVQ04wb2NlLWfSAb4BQVVfeXFMTlFXNDJoWmlHRGpsMXBTNEJMNkFLSEwxNVREZ2hXajd3aHNTYUR1N25FOXhwTEpuRUpiTGpncmd5N2JvMGs0TDRJLVd4UDJOY1NSdkU1bGtuUnk1azFRYUh5N0dGNkJXZS05V1l6S3haTEJSZzFMQ08zdVpxby10NGM1Tm40YVNJdXNIak9JdEZXdmFHdHFOd05zYXY4NFNMd0FYeWpvTFRQRjJ0Y2VtZnRmTHFCTEJTV1BwT3JlUQ?oc=5",
-   "summary": "ISRO bags 3 Sentinel Asia awards for contributions to disaster risk reduction The Tribune",
-   "image": "",
-   "date": "2026-12-22T15:47:47+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Air Commodore Prasanth Balakrishnan Nair on ISRO's Gaganyaan Mission | Young Turks Reloaded - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSXNiWXRUUk5XZi1mSHlveThHOUdIUnpjRWc5MjhXX0xrXzVtaGdsTmFtZjFxbnB5LWxveHJ6RHhkQ3BzdzgyMnAwajJ5RVVwRmpUUUVZODFYQWRqV0NfSTk0T2VVYVJnblBpSjhTdG1DLVp0RElrY0kySHloM2t0X0pMWU1sbEk1cktrcTlLLU03S3JwWk9JUG5MUkJveGNWVHVYUmI0RG9PTjltNW9paTVnaU13V2MyRElXYmdTbTQyR0E0WkZEdC1FSEtjUzBvbGdGbzRrX2l4RjR3Q3FubEFLM3FYUEdheXp4R29pQXItelFNbnRFemw3ZmVyR1oweXhPYVFBZjk1djUzVlVn0gGUAkFVX3lxTFBPb3lTM0hQSlpYZ19FaVcyek1RV2FDUHpnN2JvSGJvamx3ZTVhVlEzUkt4T0I1SGR1R3dQRVB4MEoyUUJWM2FvQ1JVZ1VoYTlmbjhrSGlPSmZwUEVYUl91a0kyZnJVazVZc0liWm8xNmY3angzTGxiY013RkVWVzlHblV3bnBDZXR5WnNyVkstUDZPQ2puTmlQTzY4SGN3M1ZhMURPWmJMOWU5OWJOZHluWV9yelNNamhOR0pEbTl3N0RXMkYzMVdWTnQ0Vno3V0pqWjVYMENqSXpxYk96QUVFWTFCbGdYTkQ5X250SXROMURseXFCYWk2N0R2MnJJbG1hOG1wYXBNSmcyNkd6UWR6U19oeg?oc=5",
-   "summary": "Air Commodore Prasanth Balakrishnan Nair on ISRO's Gaganyaan Mission | Young Turks Reloaded CNBC TV18",
-   "image": "",
-   "date": "2026-12-22T10:33:17+00:00",
-   "source": "ISRO news"
+   "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+   "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+   "summary": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
+   "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
+   "date": "2026-12-23T07:23:27+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
@@ -272,14 +280,6 @@
    "summary": "The ISRO has developed the Crew Module Uprighting System to ensure the upright position of the Crew Module after its splashdown in sea waters, which is one of the important crew safety requirements for the Gaganyaan miss",
    "image": "https://th-i.thgim.com/public/incoming/5ao3ln/article71841233.ece/alternates/LANDSCAPE_1200/IMG_Gaganyaan_crew_modul_4_1_QIB357GC.jpg",
    "date": "2026-12-21T13:26:58+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
-   "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
-   "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
-   "summary": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
-   "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
-   "date": "2026-12-21T10:22:25+00:00",
    "source": "The Hindu (Science)"
   },
   {
@@ -321,6 +321,14 @@
    "image": "https://th-i.thgim.com/public/incoming/y7m6yw/article71820901.ece/alternates/LANDSCAPE_1200/2025-02-13T115710Z_688319326_RC2PHAA18SVW_RTRMADP_3_INDIA-SPACE.jpg",
    "date": "2026-12-16T03:59:50+00:00",
    "source": "The Hindu (Science)"
+  },
+  {
+   "title": "‘Tech leaders’ 2027 priority: Funding AI with measurable returns and controls’",
+   "link": "https://www.thehindu.com/business/Industry/tech-leaders-2027-priority-funding-ai-with-measurable-returns-and-controls/article71848622.ece",
+   "summary": "Enterprises will benefit from space services such as Earth observation intelligence, space-based communication and last-mile connectivity, integrated to suit the unique needs of each industry.",
+   "image": "https://th-i.thgim.com/public/business/fdjl9g/article71848683.ece/alternates/LANDSCAPE_1200/Sandhya%20Arun.jpg",
+   "date": "2026-12-23T13:56:01+00:00",
+   "source": "The Hindu (Industry)"
   },
   {
    "title": "Aditya Birla Group completes ₹17,200 crore Sprng Energy acquisition from Shell",
@@ -367,7 +375,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/nasas-hubble-space-telescope-has-dropped-28-miles-towards-earth-since-2022-and-faces-a-50-chance-of-falling-back-by-december-2033-agency-asks-private-space-companies-to-rescue-the-iconic-observatory/articleshow/136942859.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136943006,imgsize-1074615.cms",
-   "date": "2026-12-23T09:56:46.842204+00:00",
+   "date": "2026-12-23T17:15:33.018548+00:00",
    "source": "Times of India (Science)"
   },
   {
