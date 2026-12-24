@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T22:55:01.531752+00:00",
+ "updated": "2026-12-24T03:14:46.524570+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of ho",
+   "image": "",
+   "date": "2026-12-23T22:42:08+00:00",
+   "source": "NASA"
+  },
   {
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
    "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
@@ -59,12 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "Space Out in the Large Magellanic Cloud",
-   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that ",
+   "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+   "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+   "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response ",
    "image": "",
-   "date": "2026-12-22T15:57:10+00:00",
-   "source": "NASA"
+   "date": "2026-12-24T01:34:58+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
@@ -120,14 +128,6 @@
    "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. ES",
    "image": "",
    "date": "2026-12-16T00:39:49+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-   "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-   "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall",
-   "image": "",
-   "date": "2026-12-14T03:15:41+00:00",
    "source": "Spaceflight Now"
   },
   {
@@ -375,7 +375,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136980633,imgsize-1458599.cms",
-   "date": "2026-12-23T22:55:01.462052+00:00",
+   "date": "2026-12-24T03:14:46.504513+00:00",
    "source": "Times of India (Science)"
   },
   {
