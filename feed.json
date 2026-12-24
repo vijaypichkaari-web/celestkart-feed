@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T10:34:29.983639+00:00",
+ "updated": "2026-12-24T17:43:19.025869+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "image": "",
+   "date": "2026-12-24T10:00:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
@@ -59,12 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of t",
+   "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+   "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+   "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two cool",
    "image": "",
-   "date": "2026-12-22T21:57:06+00:00",
-   "source": "NASA"
+   "date": "2026-12-24T13:35:32+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
@@ -123,12 +131,52 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-   "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. ES",
-   "image": "",
-   "date": "2026-12-16T00:39:49+00:00",
-   "source": "Spaceflight Now"
+   "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
+   "link": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
+   "summary": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
+   "image": "https://cdn.mos.cms.futurecdn.net/fmoGA6mRZMGa5H4Y4UVL7a-1920-80.jpg",
+   "date": "2026-12-24T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+   "link": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+   "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/yugRDabbw3goczbUF2rHsX-1920-80.jpg",
+   "date": "2026-12-24T15:24:19+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
+   "summary": "\"From the very beginning, it's always been a show made with the utmost detail and respect and creativity.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/d5DMj3wsG3X5yV9DisfBa8-1920-80.jpg",
+   "date": "2026-12-24T14:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
+   "summary": "On Dec. 24, 1978, the Soviet Union's Venera 11 probe landed on Venus. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/F8zhaUkF2n4DfbBvhuMLzV-1920-80.png",
+   "date": "2026-12-24T13:21:05+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "6 skywatching highlights that made 2026 unforgettable",
+   "link": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
+   "summary": "Here are our six favorite skywatching memories of 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ccRi6WdNK9qVVphWd2nMbY-1920-80.jpg",
+   "date": "2026-12-24T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+   "link": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
+   "summary": "See gorgeous photos of the December full moon captured from around the world.",
+   "image": "https://cdn.mos.cms.futurecdn.net/8HfYucM9oLaLUXWjjpacvT-1920-80.jpg",
+   "date": "2026-12-24T11:30:37+00:00",
+   "source": "Space.com"
   },
   {
    "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
@@ -147,67 +195,11 @@
    "source": "Space.com"
   },
   {
-   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-   "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
-   "date": "2026-12-23T16:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-   "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
-   "date": "2026-12-23T16:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026",
-   "summary": "On Dec. 23, 1672, Italian astronomer Giovanni Cassini discovered Rhea, Saturn's second-largest moon. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/MjCtGi49WSXbcm76k36zZQ-1920-80.jpg",
-   "date": "2026-12-23T15:32:14+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Watch the biggest full moon of the year today with this free supermoon livestream",
-   "link": "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream",
-   "summary": "The biggest full moon of 2026 is almost here, and you can catch a close-up view of the celestial spectacle from the comfort of home.",
-   "image": "https://cdn.mos.cms.futurecdn.net/PewarWfdaYUtpn5Fj4fsmV-1920-80.jpg",
-   "date": "2026-12-23T13:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-   "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-   "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
-   "date": "2026-12-23T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-   "link": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
-   "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-   "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
-   "date": "2026-12-23T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdnZxUEUteE5aT3U4VzRzNjlYUmdLOXljMm9ZUkRqOWJlUThhVjZrLXh6bndnZ0QxN2E0U0hKNTJEamR5ek1iVGVwTGJhRWprYm05QWRxNnBpSlBDdG9LOFItS2tjVmVlN0RTWnFLUUtmWmJVekZ5b01uZm5lMnlRNjBIaEswdUxYQTY0T253cFY0SThfVGZ4WUxsTEhydThuWHVscGRFSFkyYWF6UTk4cHFZVUxjZDY3UlV5VC1KSnh3YU04UmFWVWF6TElHWktMQ0dOOXhGLV9TSDlIQmd5THk5ODhiZnZQdUoyQ0xNNU12WG1FMkRJOEJ3SdIBggJBVV95cUxQMTZRYjQ0a0JPRlNxblUyM0lVazV2dGt4elktVkc3LUVoMWZNZldsNFlLTTVFYkhxNVlXT0UwZzhqeGxGbTlUY2pwV0xhekR6MWw4cklHdlJkVFprbWlvS014LXZIemJMN1NEbkNEM2JIUU1fRUpqYzhxbjlScVYxb0sxNUhER2x3UzdZQU00N3owYldkQmVqakkxZHB2ZW80TllzNUNzNnZKeVdUTjlBWi1BRGRYdGYzZG5VMm0wMWNoZjc3QTFqaG1TQ2RRM0ZpWUNLMmxqai1YN2gtY1ZhLXA2MlhlNzB0c1JKbUNOc0UwWWk5R1N4RTBmMU1WOWNlN1E?oc=5",
    "summary": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee The Hindu",
    "image": "",
    "date": "2026-12-23T16:27:38+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission - Swarajya",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEtIdUIwZFVsbkoyaEN3T0ctMWdaU2hibVl1M3R1NmM1clJqSURZRy1FeHpSVE5MTHQ3Zk1aTjZjUzd2SXhqZDFfWmFhZ2MwZktkTkhFWlN0dmRuVGR3djdZRmk1M2FIRFNKdHhOb3JaenJqQUpYYUZJRkNGd2ZmbWNSRzBscWRON3ZydlpQR19NZVdBUWJBMWlTeDRMVzBwNERvRlFJMFdmTFVOZFNuN2Q2dzdMY3hUYmM0R2d2cUJiclBuUnFsSHF30gHaAUFVX3lxTFBZMDdZX20tWGJuQjZmSmlmdUpLLXZVVHhmNUR1U1JKZFlZVEtuLW5zWEEwMzJLaG5pQi1NTXBOMlRRR1ptdnFJQUlZUi01SnRIQ2tTQ1pnUmVZVjk1N0o2LXJBdFVaODJyQTUyZHh0MmpSNjl4Wlc2V1hfakE1MHJpc2Z3RklDTmZQLUJFM0JnejFic2NVMHpRN2xCMTV3aUpLcGwyZ1pFd0hWWmZBbzloZ2Y3TDJBdC12aG1DUldCMWxHSUNTaWJwX05ISkx6a241dExaSTdaR2JB?oc=5",
-   "summary": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission Swarajya",
-   "image": "",
-   "date": "2026-12-23T04:41:54+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,11 +211,19 @@
    "source": "ISRO news"
   },
   {
-   "title": "After only 2 successful Isro launches in 2026, Gaganyaan mission likely in 2027 - The Indian Express",
+   "title": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027 - The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1ZBalJvaWNzOGdwS3JsRk84WXlsVTF4LTg0Umx3Nk1PaFJES0VVYTdBZjJNUUlpNWFNeE1hX05WYUlySU13ZUJMWThHZTZaWjNKZmMxSHFlcG9PSkdWMEE1cEJxQzFhUVhOczB0eFNrc2lBanpiRlZ1bERrYTNhWWkxMkkzRGp4VlF3MWNtajZRcndzczFLM0Z6WnZNaHV4M2VzRFZZS2ZjR0ZRZ1JGd1dPd1ljMDZYRUHSAcABQVVfeXFMUHRNUFRmSWQyUnZSYnF6WjVIel9ZeTc2bkN3OWxpdWlqU0g3VHktYlhTNVlDRnFCSHBiby0wdHJWM2toNW1vVDlBUDdlTGNaWXk4Z3c5UEdyWW9iYV9makxibDYwRnc3MjVkcVM5ZzdRSmhjS2tUbUNWVC1WaTJKU3JiUzRERHJUaHBNRU81RVo4N0Q3YnZZZUVnUjA4UTIyY3VCM3BSbHJjUXNEZ3FTSWowZmxfdXFWSUtURmIyanE5?oc=5",
-   "summary": "After only 2 successful Isro launches in 2026, Gaganyaan mission likely in 2027 The Indian Express",
+   "summary": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027 The Indian Express",
    "image": "",
    "date": "2026-12-24T07:45:19+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Gaganyaan Mission: Rs 6,709 Crore Spent, ISRO Targets 2028 For First Crewed Flight - News18",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkN0bTdPa2hoUXRvY1o5cDFXOFk4UndQWmpiakdFWWVacXhRd0oxWlZzelBQTjVmUXJsSk05dS1heG9zeTVHS213dFNTR0wtcHVDQ1h1d1k1bjdENmtoX1BDc1NtZ0tFMUZjUWVWU3BQbkpiTmFsMl8ydHVXZ1VtdmtCZXNEU21YSUVNX3lCbTA3LWJhbkFCTDQ0bUdqWFJIcjRnQ0Mwd3ozRnhzT0N6VzZOdHVqWXFEN2Y5ekdqcXVRWlF0WTVz0gHMAUFVX3lxTE9DYmhMSG5xLXVMT3BWdS1GRm5hYkhsWjdmRnB4ZkVReElmQXh2bDQ3T1VEb09VZjRhWWZmdEgxTVRiLWNjRUZYYmxzR1lQZFZMay1mWTlQY1U2aS15S2JpOG1jc2JzUzBVUExOaUxrVkdFcTA0dGJGX1hOR2RJbzdhdWlWbUZHNmNhX3pBUDBIel9JWTNlb0JLM1lfT2xDZnlZd0s2LXpEa1d0ZGF3aERtazlFQUtiZkhvT1BjM3EzcTdGR25hMl94V0VwSw?oc=5",
+   "summary": "Gaganyaan Mission: Rs 6,709 Crore Spent, ISRO Targets 2028 For First Crewed Flight News18",
+   "image": "",
+   "date": "2026-12-24T04:35:10+00:00",
    "source": "ISRO news"
   },
   {
@@ -251,11 +251,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "India’s moon triumph now lights Korea's path - The Week",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmtFODVGY2ZVN3pUbkZnT0lobFNZT1h5NExQaTh2cGZxd2FTeGVnY2wwWjF4UmhpUWdfckctLW90WUZSeE5UUF9UWWFKZk0zZkxqLTNLUndvNU1rVTdzdW0zOXBSRDdHdEJkRXhjNkdhRVNHVVJMbnk5cUhmaEM2TW01RWYzV19vU0d5RjZyMjBaQ0NFZ2kwYdIBngFBVV95cUxOV0hpbTAwc1ZScWlWczRSSHlGUEtLMWh0S1Y1c29GbG0wczNGcXVZT0hiMktKUTRSN2g3WnFod0tuZk14RUtzVksyTzdia0tPTWg3anQ1QzFGOWMzZ1dfenhVNlhPeXpwVnlpengwY3RRdXlUaXZoVVMwN05fanhVT3VRVXlteUlUQjIxbXZ2NlFZalRIUjh0LWpMLURFZw?oc=5",
-   "summary": "India’s moon triumph now lights Korea's path The Week",
+   "title": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQkNEb0lDV3dMWkMwQWpWOE02eTQ3VmMwSDdBblJFQWlkV3JGWEVjMTBUSlJjMzhpMnBjRmctSnJIWFNDUUhCaldWR1hwTlgwV2c4cUlpc0s4VnFvNGZwdHV5SDBLOUJGaWJqNnZLUmtoTEJjc1JabUdwUlpWZ3FHT1BXLVpTUHdNWktXbG5ZUUF5eV9DSjRqQ25OMC1jRG93RTlpVnZoU0dUd2k5ZWZkTm96ZjdEcE1Gc2NKdVZQMFRjT1drNWZpX3RWWmtobkt3ZzRCdkl5LVhLVERER1BmNUZybUJqallTaTAxcTZXSGpkaWJJRDYtR2ZRaUk5VUF6RFZub2VWNFFNeUtfYzhTQXBYWEN6a1M5SmVnRDVSVmpodU10aXRsVDl3ZEZ6YUp00gG2AkFVX3lxTE9OZDF2OEsxaUo0Uk1vWUlCMEpSc2ZmZUkxV2QyeENnakN5S2FpRUZuU0stckRyRG1rVFRXNTJ2eFFCbXNaRV9tU3FZSUJKVUtNaTlrdDREY0tjY2U0cUY0QzBOVUYzTVl2eU51S1lyRXZpSHVaVHlUUjdab2c2MHR0ZF9RV3oxZ1V2NWtvODBkQ0NHdWFJRHBUOW9FNHZ2aDFQQkhVX0JiOXAzYmNlbk5MWFZ5Sm12VjV2ZmtZOEtrbTBhWkM2cFMtM3lhdGo1Ni1lcGR0RnVTQXhuWkI2VnlUSkZLbEUtWS1oSFJfQU9XZF9Ec2dhNlJ4YlJfbEdXQVlZdGJ1eEZzUzIzblpCZVZySU55UVhzUEE5UVJDa0hwZ2g3X2NmZVBYVDNwUERxaGJNSFRBTmc?oc=5",
+   "summary": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... Moneycontrol.com",
    "image": "",
-   "date": "2026-12-24T09:54:16+00:00",
+   "date": "2026-12-22T08:04:45+00:00",
    "source": "ISRO news"
   },
   {
@@ -375,7 +375,7 @@
    "link": "https://timesofindia.indiatimes.com/science/wildlife/conservationists-reshaped-more-than-40000-cubic-metres-of-sand-on-an-australian-island-to-give-green-turtles-more-room-to-nest-12-years-on-an-estimated-six-million-extra-hatchlings-have-reached-the-ocean/articleshow/137001587.cms",
    "summary": "At Raine Island, twelve years of conservation efforts have helped an estimated six million more green turtle hatchlings make it to the ocean. Teams reshaped beaches to create nesting space and limit high-tide losses, ins",
    "image": "https://static.toiimg.com/photo/msid-137001599,imgsize-1543257.cms",
-   "date": "2026-12-24T10:34:29.928183+00:00",
+   "date": "2026-12-24T17:43:18.933914+00:00",
    "source": "Times of India (Science)"
   },
   {
@@ -383,7 +383,7 @@
    "link": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136980633,imgsize-1458599.cms",
-   "date": "2026-12-24T10:34:29.929090+00:00",
+   "date": "2026-12-24T17:43:18.934485+00:00",
    "source": "Times of India (Science)"
   },
   {
