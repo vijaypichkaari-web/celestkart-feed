@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T03:14:46.524570+00:00",
+ "updated": "2026-12-24T10:34:29.983639+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogr",
+   "image": "",
+   "date": "2026-12-24T05:05:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
@@ -56,14 +64,6 @@
    "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of t",
    "image": "",
    "date": "2026-12-22T21:57:06+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also annou",
-   "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
-   "date": "2026-12-22T20:29:55+00:00",
    "source": "NASA"
   },
   {
@@ -147,18 +147,18 @@
    "source": "Space.com"
   },
   {
-   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-   "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
-   "date": "2026-12-23T16:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
    "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
    "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
+   "date": "2026-12-23T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+   "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
    "date": "2026-12-23T16:00:00+00:00",
    "source": "Space.com"
   },
@@ -179,18 +179,18 @@
    "source": "Space.com"
   },
   {
-   "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-   "link": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
-   "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-   "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
-   "date": "2026-12-23T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
    "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
    "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
+   "date": "2026-12-23T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+   "link": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
+   "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+   "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
    "date": "2026-12-23T11:00:00+00:00",
    "source": "Space.com"
   },
@@ -200,6 +200,30 @@
    "summary": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee The Hindu",
    "image": "",
    "date": "2026-12-23T16:27:38+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEtIdUIwZFVsbkoyaEN3T0ctMWdaU2hibVl1M3R1NmM1clJqSURZRy1FeHpSVE5MTHQ3Zk1aTjZjUzd2SXhqZDFfWmFhZ2MwZktkTkhFWlN0dmRuVGR3djdZRmk1M2FIRFNKdHhOb3JaenJqQUpYYUZJRkNGd2ZmbWNSRzBscWRON3ZydlpQR19NZVdBUWJBMWlTeDRMVzBwNERvRlFJMFdmTFVOZFNuN2Q2dzdMY3hUYmM0R2d2cUJiclBuUnFsSHF30gHaAUFVX3lxTFBZMDdZX20tWGJuQjZmSmlmdUpLLXZVVHhmNUR1U1JKZFlZVEtuLW5zWEEwMzJLaG5pQi1NTXBOMlRRR1ptdnFJQUlZUi01SnRIQ2tTQ1pnUmVZVjk1N0o2LXJBdFVaODJyQTUyZHh0MmpSNjl4Wlc2V1hfakE1MHJpc2Z3RklDTmZQLUJFM0JnejFic2NVMHpRN2xCMTV3aUpLcGwyZ1pFd0hWWmZBbzloZ2Y3TDJBdC12aG1DUldCMWxHSUNTaWJwX05ISkx6a241dExaSTdaR2JB?oc=5",
+   "summary": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission Swarajya",
+   "image": "",
+   "date": "2026-12-23T04:41:54+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Gaganyaan was meant to take off in 2022. Now, ISRO’s first crewed flight likely in 2028 - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlgxbG9QanpCQS02amFvdUhZVmZmSkhYMnhsOWx3SHZUNE9QS1VWVXFGSElPSHJJN3FwWjNZbDVPcmFUaGU1SUdmS1hjRGV5OUJSWGkxbldGRnhmdFBzN012eU5HNXZxR2U2Z0NySzViLUV2WTJpRDVUNWtPZ1dTRk9OTWdvaXpIQzZv0gGQAUFVX3lxTE5hRGxwNldLZnVVRjIyVDNwM2hoeTRjazJOR2tuclRXbFZ3cHlxVkZ1NHM3OHpYQnBMWGFvRkxMS1FQNWtlNmN1bjlFeVRtN3I5U2VjRGNKTnYxNW1Fb3BvQlRCTjB3MkMyQ3p3aFpiZ0dFbFd0aFEwWTlVU3RTMV9xZWNic1V0MVJQWDBnVjdUaA?oc=5",
+   "summary": "Gaganyaan was meant to take off in 2022. Now, ISRO’s first crewed flight likely in 2028 ThePrint",
+   "image": "",
+   "date": "2026-12-24T05:07:16+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "After only 2 successful Isro launches in 2026, Gaganyaan mission likely in 2027 - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1ZBalJvaWNzOGdwS3JsRk84WXlsVTF4LTg0Umx3Nk1PaFJES0VVYTdBZjJNUUlpNWFNeE1hX05WYUlySU13ZUJMWThHZTZaWjNKZmMxSHFlcG9PSkdWMEE1cEJxQzFhUVhOczB0eFNrc2lBanpiRlZ1bERrYTNhWWkxMkkzRGp4VlF3MWNtajZRcndzczFLM0Z6WnZNaHV4M2VzRFZZS2ZjR0ZRZ1JGd1dPd1ljMDZYRUHSAcABQVVfeXFMUHRNUFRmSWQyUnZSYnF6WjVIel9ZeTc2bkN3OWxpdWlqU0g3VHktYlhTNVlDRnFCSHBiby0wdHJWM2toNW1vVDlBUDdlTGNaWXk4Z3c5UEdyWW9iYV9makxibDYwRnc3MjVkcVM5ZzdRSmhjS2tUbUNWVC1WaTJKU3JiUzRERHJUaHBNRU81RVo4N0Q3YnZZZUVnUjA4UTIyY3VCM3BSbHJjUXNEZ3FTSWowZmxfdXFWSUtURmIyanE5?oc=5",
+   "summary": "After only 2 successful Isro launches in 2026, Gaganyaan mission likely in 2027 The Indian Express",
+   "image": "",
+   "date": "2026-12-24T07:45:19+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,30 +243,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission - Swarajya",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEtIdUIwZFVsbkoyaEN3T0ctMWdaU2hibVl1M3R1NmM1clJqSURZRy1FeHpSVE5MTHQ3Zk1aTjZjUzd2SXhqZDFfWmFhZ2MwZktkTkhFWlN0dmRuVGR3djdZRmk1M2FIRFNKdHhOb3JaenJqQUpYYUZJRkNGd2ZmbWNSRzBscWRON3ZydlpQR19NZVdBUWJBMWlTeDRMVzBwNERvRlFJMFdmTFVOZFNuN2Q2dzdMY3hUYmM0R2d2cUJiclBuUnFsSHF30gHaAUFVX3lxTFBZMDdZX20tWGJuQjZmSmlmdUpLLXZVVHhmNUR1U1JKZFlZVEtuLW5zWEEwMzJLaG5pQi1NTXBOMlRRR1ptdnFJQUlZUi01SnRIQ2tTQ1pnUmVZVjk1N0o2LXJBdFVaODJyQTUyZHh0MmpSNjl4Wlc2V1hfakE1MHJpc2Z3RklDTmZQLUJFM0JnejFic2NVMHpRN2xCMTV3aUpLcGwyZ1pFd0hWWmZBbzloZ2Y3TDJBdC12aG1DUldCMWxHSUNTaWJwX05ISkx6a241dExaSTdaR2JB?oc=5",
-   "summary": "ISRO Successfully Tests Crew Module Uprighting System Ahead Of First Test Flight Of Gaganyaan Mission Swarajya",
-   "image": "",
-   "date": "2026-12-23T04:41:54+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5",
-   "summary": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters The Hindu",
-   "image": "",
-   "date": "2026-12-21T12:54:14+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO's Gaganyaan launch pushed to at least April 2027 - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV2UzX001dmhwTVgtMVBlYktIMU1SNm1udDFDZ21qQTY2QjVlQnhLNERIdkJpRlVVVEY5Q29qdWpXMzFiX1JYZ25zRU1RX0xHMDhOeGdrVkFJTmRSazA0b2hvQkNrSVpoeGtqdE05RTlMMF8xOFZGZFFoSG5sVnZleXBZdFdxRldRejZfZkIwNVhBZ3BzMmhwS04wbWVsbUgwb2pj?oc=5",
-   "summary": "ISRO's Gaganyaan launch pushed to at least April 2027 NewsBytes",
-   "image": "",
-   "date": "2026-12-23T11:14:10+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "Yearender 2026 | ISRO & Indian private space sector push new frontiers - Deccan Herald",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnBoMzVCVmJPY3p3bGR0TzhBVzZLTFIwUmJ6UjR3elJFcWxmWHJ6b2syajZrZ005OVYxaDhPdUQxOG8tVlh6LTlkV3NXa1dVQ2VLVzh6VkY5REpTNlNZT2R0YTQzS185VXFZOElEUWxHS01yTFI1OTl4ZERoUXNmbFh2aS1IRkdSMHBySDhZbmJzTWp4ZW83Yk1VRno5Y204NjhUdE53bE1iWkN3Wm1ELVJOTXFIOFM2?oc=5",
    "summary": "Yearender 2026 | ISRO & Indian private space sector push new frontiers Deccan Herald",
@@ -251,11 +251,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQkNEb0lDV3dMWkMwQWpWOE02eTQ3VmMwSDdBblJFQWlkV3JGWEVjMTBUSlJjMzhpMnBjRmctSnJIWFNDUUhCaldWR1hwTlgwV2c4cUlpc0s4VnFvNGZwdHV5SDBLOUJGaWJqNnZLUmtoTEJjc1JabUdwUlpWZ3FHT1BXLVpTUHdNWktXbG5ZUUF5eV9DSjRqQ25OMC1jRG93RTlpVnZoU0dUd2k5ZWZkTm96ZjdEcE1Gc2NKdVZQMFRjT1drNWZpX3RWWmtobkt3ZzRCdkl5LVhLVERER1BmNUZybUJqallTaTAxcTZXSGpkaWJJRDYtR2ZRaUk5VUF6RFZub2VWNFFNeUtfYzhTQXBYWEN6a1M5SmVnRDVSVmpodU10aXRsVDl3ZEZ6YUp00gG2AkFVX3lxTE9OZDF2OEsxaUo0Uk1vWUlCMEpSc2ZmZUkxV2QyeENnakN5S2FpRUZuU0stckRyRG1rVFRXNTJ2eFFCbXNaRV9tU3FZSUJKVUtNaTlrdDREY0tjY2U0cUY0QzBOVUYzTVl2eU51S1lyRXZpSHVaVHlUUjdab2c2MHR0ZF9RV3oxZ1V2NWtvODBkQ0NHdWFJRHBUOW9FNHZ2aDFQQkhVX0JiOXAzYmNlbk5MWFZ5Sm12VjV2ZmtZOEtrbTBhWkM2cFMtM3lhdGo1Ni1lcGR0RnVTQXhuWkI2VnlUSkZLbEUtWS1oSFJfQU9XZF9Ec2dhNlJ4YlJfbEdXQVlZdGJ1eEZzUzIzblpCZVZySU55UVhzUEE5UVJDa0hwZ2g3X2NmZVBYVDNwUERxaGJNSFRBTmc?oc=5",
-   "summary": "She used her IISc stipend to repay an education loan, now secures AIR 4 in UPSC ESE: Meet ISRO scientist... Moneycontrol.com",
+   "title": "India’s moon triumph now lights Korea's path - The Week",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmtFODVGY2ZVN3pUbkZnT0lobFNZT1h5NExQaTh2cGZxd2FTeGVnY2wwWjF4UmhpUWdfckctLW90WUZSeE5UUF9UWWFKZk0zZkxqLTNLUndvNU1rVTdzdW0zOXBSRDdHdEJkRXhjNkdhRVNHVVJMbnk5cUhmaEM2TW01RWYzV19vU0d5RjZyMjBaQ0NFZ2kwYdIBngFBVV95cUxOV0hpbTAwc1ZScWlWczRSSHlGUEtLMWh0S1Y1c29GbG0wczNGcXVZT0hiMktKUTRSN2g3WnFod0tuZk14RUtzVksyTzdia0tPTWg3anQ1QzFGOWMzZ1dfenhVNlhPeXpwVnlpengwY3RRdXlUaXZoVVMwN05fanhVT3VRVXlteUlUQjIxbXZ2NlFZalRIUjh0LWpMLURFZw?oc=5",
+   "summary": "India’s moon triumph now lights Korea's path The Week",
    "image": "",
-   "date": "2026-12-22T08:04:45+00:00",
+   "date": "2026-12-24T09:54:16+00:00",
    "source": "ISRO news"
   },
   {
@@ -263,7 +263,7 @@
    "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
    "summary": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
    "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
-   "date": "2026-12-23T07:23:27+00:00",
+   "date": "2026-12-24T03:43:50+00:00",
    "source": "The Hindu (Science)"
   },
   {
@@ -371,11 +371,19 @@
    "source": "The Hindu (Industry)"
   },
   {
+   "title": "Turtle Hatchlings Reach Ocean: Restoration aids 6 million; $3.5m more pledged",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/conservationists-reshaped-more-than-40000-cubic-metres-of-sand-on-an-australian-island-to-give-green-turtles-more-room-to-nest-12-years-on-an-estimated-six-million-extra-hatchlings-have-reached-the-ocean/articleshow/137001587.cms",
+   "summary": "At Raine Island, twelve years of conservation efforts have helped an estimated six million more green turtle hatchlings make it to the ocean. Teams reshaped beaches to create nesting space and limit high-tide losses, ins",
+   "image": "https://static.toiimg.com/photo/msid-137001599,imgsize-1543257.cms",
+   "date": "2026-12-24T10:34:29.928183+00:00",
+   "source": "Times of India (Science)"
+  },
+  {
    "title": "Earth microbes on Martian rock may have survived nine months in space",
    "link": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
    "summary": "",
    "image": "https://static.toiimg.com/photo/msid-136980633,imgsize-1458599.cms",
-   "date": "2026-12-24T03:14:46.504513+00:00",
+   "date": "2026-12-24T10:34:29.929090+00:00",
    "source": "Times of India (Science)"
   },
   {
