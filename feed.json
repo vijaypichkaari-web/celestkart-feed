@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:45:17.969573+00:00",
+ "updated": "2026-12-27T23:51:02.677071+00:00",
  "errors": [],
  "items": [
   {
@@ -67,6 +67,22 @@
    "source": "NASA"
   },
   {
+   "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+   "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+   "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+   "image": "",
+   "date": "2026-12-27T21:16:14+00:00",
+   "source": "Spaceflight Now"
+  },
+  {
+   "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "link": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+   "image": "",
+   "date": "2026-12-27T20:55:45+00:00",
+   "source": "Spaceflight Now"
+  },
+  {
    "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
    "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
    "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. ",
@@ -112,22 +128,6 @@
    "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
    "image": "",
    "date": "2026-12-20T14:24:25+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "SpaceX launches Amazon Leo satellites from Florida",
-   "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-   "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
-   "image": "",
-   "date": "2026-12-18T22:46:37+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-   "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-   "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
-   "image": "",
-   "date": "2026-12-18T02:17:01+00:00",
    "source": "Spaceflight Now"
   },
   {
@@ -227,14 +227,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO Wins Three Sentinel Asia Awards 2026 for Disaster Management - Adda247",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN2h1ZXJTT3VkWGIwNXFteXlJWEVZb1FUbTJUTGYwMXM2b245dDhIa3FyeC1XOUFLN2tacm5mRVJsWmVGQ19fVDlReFBxSUl4XzR0WVY3YzNYUlo2eVBLSVRZQnlHZW52WTU5bWREOHdJaFJGdnZ2Mml4MlB3cWhQS2ZncG5HTmN4cnRBWDhrM3JJRVVoLWoxbXNHNE1CSGU4YVhz?oc=5",
-   "summary": "ISRO Wins Three Sentinel Asia Awards 2026 for Disaster Management Adda247",
-   "image": "",
-   "date": "2026-12-24T12:45:15+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5",
    "summary": "Applied mathematics and computation drive technological innovation, says ISRO scientist The Hindu",
@@ -256,6 +248,14 @@
    "summary": "ISRO invites Indian industry to develop human spaceflight analog simulation facility The Hindu",
    "image": "",
    "date": "2026-11-28T08:00:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Achievements of Department of Space - 2026 - ISRO",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5",
+   "summary": "Achievements of Department of Space - 2026 ISRO",
+   "image": "",
+   "date": "2026-12-25T19:41:55+00:00",
    "source": "ISRO news"
   },
   {
