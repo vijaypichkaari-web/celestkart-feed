@@ -1,71 +1,9 @@
 {
- "updated": "2026-12-27T23:51:02.677071+00:00",
- "errors": [],
+ "updated": "2026-12-28T06:27:50.238449+00:00",
+ "errors": [
+  "NASA: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
-  {
-   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-   "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph",
-   "image": "",
-   "date": "2026-12-27T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-26T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-25T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "image": "",
-   "date": "2026-12-24T10:00:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogr",
-   "image": "",
-   "date": "2026-12-24T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of ho",
-   "image": "",
-   "date": "2026-12-23T22:42:08+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet ",
-   "image": "",
-   "date": "2026-12-23T17:00:09+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has o",
-   "image": "",
-   "date": "2026-12-23T16:02:41+00:00",
-   "source": "NASA"
-  },
   {
    "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
    "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
@@ -227,11 +165,27 @@
    "source": "ISRO news"
   },
   {
-   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5",
-   "summary": "Applied mathematics and computation drive technological innovation, says ISRO scientist The Hindu",
+   "title": "ISRO delays 1st uncrewed Gaganyaan mission to early 2027 - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0lZRlBNcDBaTm04ZXRpVEhJN1hfelR4Um1ER09yY1cxRjNTMk1FQ1E1OEdBTE5zU2IxekJNU3RpeHpZdlFsMFFpRENLeUp2VzNyc3pZOFFocTdCUHcwbTlHVzNQY1FYeGdrZmJ3dVdtblhIanRyWTBob3FCZll6SE9KOEF2TWxkMzIzb2pTSFBGMEd2UWtzMGhuRnhfOFd2YmdrZlh3?oc=5",
+   "summary": "ISRO delays 1st uncrewed Gaganyaan mission to early 2027 NewsBytes",
    "image": "",
-   "date": "2026-12-19T08:00:00+00:00",
+   "date": "2026-12-28T06:18:47+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "With key launches, Gangayaan mission tests, ISR… - United News of India",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNExnT0RLVmZ3WjBnbEROSDlHYmVoRWhaWWRnV2pSbnFReVRoZTBSRFpuRjg5b3BNMEg1dnlDYnFlVWNjakc2NGYwcHZaakxsT1Y4U216WkhRbUJQWkdSclZodTZITmRtdGR6OFlhQ2RLOENhQlFjQW5yemhNZTdqT05GaWY4SHBFQTlqRmprVUVDc1haYlY2bzVwd1ZWd3dMcnl6cGVoc2xBcDRiU1BWb0FfdDA2YmN4ZkUzN3pzUXF0bjA?oc=5",
+   "summary": "With key launches, Gangayaan mission tests, ISR… United News of India",
+   "image": "",
+   "date": "2026-12-26T14:01:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Gaganyaan Mission is delayed: Here's how Isro inched closer to launch in 2026 - India Today",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdE5hUS1yNjFQN1k1VDZEbGV1Yl9nSXJCVUlRUVdhREhXa1J5dHFpbGs3blVFWG54YlNjQ25iODRaUENzd2Z1MGhnbHBEeU85RndKSHN5QlRSZVozWGYwZ0Jfc0gzUTM3OE9rX3podkhwRkljX251blJRejFpcVk0QWRGVkNJUURQbHdxRUZud2lxS1FrM3dmc2NDdHprR19nQ1AzWno0VDlVSHEza1lrQW5kRFRzNWdhcHh2b1pxb25ldmtYbnpSbEYwTTI4YmvSAdQBQVVfeXFMT1pmS2owM2lCemZnZGRNbm1ERGNLRzNFZTdBd21RaGVZZEVnQk1Qa2hJWVVBQkhTNkhUN1c0U3hmaGFyZHEyNWdMRjZieEtjVUo4NXNPWnd6cWdOT04tQXpDNjgtMmlpVlFCaXFfcEJwbW42M1lmWG1YM1NXYjMyM0YxOGU1ZENqX2RzR3JlMS1kQVliaEpfZEZZZVRwU1U2NmJidzM5TjJ0NXpZeHd1anZoSFNxa1BEUnVZaS16RFpUTXdfczM2N1RlRFRhY0N2WU8xWVQ?oc=5",
+   "summary": "Gaganyaan Mission is delayed: Here's how Isro inched closer to launch in 2026 India Today",
+   "image": "",
+   "date": "2026-12-28T06:01:23+00:00",
    "source": "ISRO news"
   },
   {
@@ -243,20 +197,12 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5",
-   "summary": "ISRO invites Indian industry to develop human spaceflight analog simulation facility The Hindu",
-   "image": "",
-   "date": "2026-11-28T08:00:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Achievements of Department of Space - 2026 - ISRO",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5",
-   "summary": "Achievements of Department of Space - 2026 ISRO",
-   "image": "",
-   "date": "2026-12-25T19:41:55+00:00",
-   "source": "ISRO news"
+   "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+   "link": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+   "summary": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The",
+   "image": "https://th-i.thgim.com/public/sci-tech/science/p2q185/article71861493.ece/alternates/LANDSCAPE_1200/Valhalla_crater_on_Callisto.jpg",
+   "date": "2026-12-27T07:28:24+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
@@ -312,14 +258,6 @@
    "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the ne",
    "image": "https://th-i.thgim.com/public/incoming/dt8xch/article71832586.ece/alternates/LANDSCAPE_1200/AFP_D8NT663.jpg",
    "date": "2026-12-19T01:13:55+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
-   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
-   "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
-   "summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
-   "image": "https://th-i.thgim.com/public/incoming/y7m6yw/article71820901.ece/alternates/LANDSCAPE_1200/2025-02-13T115710Z_688319326_RC2PHAA18SVW_RTRMADP_3_INDIA-SPACE.jpg",
-   "date": "2026-12-16T03:59:50+00:00",
    "source": "The Hindu (Science)"
   },
   {
