@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T17:59:09.981763+00:00",
+ "updated": "2026-12-29T23:36:16.463588+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders ha",
+   "image": "",
+   "date": "2026-12-29T21:05:59+00:00",
+   "source": "NASA"
+  },
   {
    "title": "Dramatic, Colorful Scene in Orion A",
    "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
@@ -59,12 +67,20 @@
    "source": "NASA"
   },
   {
-   "title": "Counting Down to 2027: Four",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-   "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "title": "Successful spacewalk complete; replacement coolant pump up and running",
+   "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+   "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they",
    "image": "",
-   "date": "2026-12-28T05:01:00+00:00",
-   "source": "NASA"
+   "date": "2026-12-29T22:00:53+00:00",
+   "source": "Spaceflight Now"
+  },
+  {
+   "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+   "link": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+   "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
+   "image": "",
+   "date": "2026-12-29T21:47:58+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
@@ -115,20 +131,12 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-   "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) abo",
-   "image": "",
-   "date": "2026-12-22T23:26:38+00:00",
-   "source": "Spaceflight Now"
-  },
-  {
-   "title": "Arianespace launch of Metop-SGB1 delayed to January",
-   "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. The launch was delayed to no earlier than early January.",
-   "image": "",
-   "date": "2026-12-20T23:40:59+00:00",
-   "source": "Spaceflight Now"
+   "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+   "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/orF5taD8wvqrjFwGEwgnx7-1920-80.jpg",
+   "date": "2026-12-29T20:11:35+00:00",
+   "source": "Space.com"
   },
   {
    "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
@@ -155,10 +163,10 @@
    "source": "Space.com"
   },
   {
-   "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
+   "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
    "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-   "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/KHc5bXH9pTAj9eDZ8asaWJ-1920-80.jpg",
+   "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg",
    "date": "2026-12-29T11:00:00+00:00",
    "source": "Space.com"
   },
@@ -184,14 +192,6 @@
    "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
    "image": "https://cdn.mos.cms.futurecdn.net/4AuaZu2bDVZe98HLNHBvPk-1920-80.jpg",
    "date": "2026-12-28T14:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "AI agents helped researchers beat human competitors in top cosmology contest",
-   "link": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
-   "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
-   "image": "https://cdn.mos.cms.futurecdn.net/v546oEtSo3Rh93VhtRqEzE-1920-80.jpg",
-   "date": "2026-12-28T13:00:00+00:00",
    "source": "Space.com"
   },
   {
@@ -221,9 +221,25 @@
   {
    "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSTlsMU9VTjBRRWgxbUJidnNsNDVHYkxoZk1NcHRHSDBXOVlWYVBUSlRwRmdpNGVBVHFwb0Zodm8xSzlodDN4NGEtczk0RG5jV1pGelRaV3lDUElXTEJHZE1oaVR4WnhRMHR5OVN2MkZFOFJyOEVZTUVRVkswN2VKT0NLc21oSnVXYkF6WXNKNktQb0NFeGhoOTNJNGI2dkdIOUtnZkdKTVdUekRsMHF5T3pRTmNFV3Bqd3c4LU9WMlZaU29j0gHLAUFVX3lxTE5sazUxUzUyOFJHeUdkVzdLWGpjTHY2cEI5TzBMWTg3QkRpM3BLODZzaHRNVERybGhab3NrVjJCN1ZXRWE4OEFwOFlmVEVoTnFjNWRSUmh0Q0Q2QnljTnpKelJQaWQ2d0k1dWJRUEFuVjJfeUxLUUpNQ2phVVVIdHlHdjEtT3VadUpTcTdmWG52WmllU1RmaUNXVGtVdVctUkQ1cTBLcld6S2dEUUxpdGRRbmU2ZlphQ3NHVUxTa0JLaUI1TGlublNvM2F3?oc=5",
-   "summary": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module The Hindu Orbital Module of Gaganyaan-1 clears environmental tests The Indian Express ISRO conducts environ tests for Orbital Module for Gaganyaan G1 miss",
+   "summary": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module The Hindu",
    "image": "",
    "date": "2026-12-28T13:46:50+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO conducts environ tests for Orbital Module for Gaganyaan G1 mission - ET Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTVYOG5PVWlPVEMxV281ZDhacGVCMVU0LW1TVUZHaGN1Mkw2T2NJTzdiQU5TdC0xdHpDbi1WTWpfRFlGbmFibHExekljMlNHUEFBRkNGQzA0cWFOX09PNzhuMUxQMUJyVDB5MUJMNXZUSHRRdlVIQlpkZ2U0NkI2WXpZdTRFUUxCUC1XckJQblJXYlYyZWhNLUxaay1RenprMmUzNkVMREtNb2l2VERsR1RMV1ZqM1VxWlNQUGowZE9nd016YWxYcGdBaDl2X1dVVHgzX04xSENVVEs0WDM2YzZaSGFlaU9DVHNr0gHwAUFVX3lxTFBZSS1LUUJ1bGxpSWJ5d1hFYTRSSGI3emszdkNaYk1MLXhDZEhSWUo0dERiSUdMVEhjeG1ISGFiSng3TjJQM2JwYzVBbHJkUzV5ZnRBeUlPdWtZbXp1ZVJYX0hSQlNMQ2I3UTY1T2tpZl9pOHZGVkdDb2hvNkpOaEZ6LTlxR2dKblJuYTMzNXZseFBPaTloaXZabGFYQzhpbjVPNGR2dkFZZTdPeU1HNE12VUluUWVqYnBXcW5zanowVWpxZk51ejhGYmlGazduc0g0MkRreF9xd0Y2VkxITmsyZVVHcl9iN0xWZ1pheWVSTw?oc=5",
+   "summary": "ISRO conducts environ tests for Orbital Module for Gaganyaan G1 mission ET Manufacturing",
+   "image": "",
+   "date": "2026-12-29T07:56:24+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Orbital Module of Gaganyaan-1 clears environmental tests - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVVBVHNGUlQxQjQ2SlZQbDJPeTlMUEU5SEJtOW5qSkp4Zno5VzNIUzhSNFFjdko4Z290a1l6OHJwVUQ4ZDdxTTEwUV81M3p1bDJDbE9VcWVlZjBlcXdhN05nclBXZUg1VWVnQzg1aHFxam5Hb3piT2haTTZZOF9hOEswQzFjMGtfYlg3NkxzSlg0QlBHWkhGNldRdw?oc=5",
+   "summary": "Orbital Module of Gaganyaan-1 clears environmental tests The Indian Express",
+   "image": "",
+   "date": "2026-12-28T23:50:47+00:00",
    "source": "ISRO news"
   },
   {
@@ -235,27 +251,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "Vikram-I Makes History As ISRO Navigates A Challenging Year - Deccan Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVFiUDZDcDlyNTV6QVQwSWFkMXc2czNvQTIxOHNLN1RFMEppM2wxbjNyNlRYLWZLeUUxSEprdUZubEVtdjI5cU8wOURrUkFnb0s2bVlOWHZ5ODBWNV9MY2NXWFJ5QTR1LVIxSDlJTHVwSFpXSFdtUExTZmY1d1luTGdmb2dnbDJSYld4SmRwcmt0Vmt0OHQ3cnJNWTNPY2szVzdYYU5OaXk1WVFNUXFWVTVGVEg4Q19mRXFIQWhZSHNMaDhBQldZUFBR0gHPAUFVX3lxTE1teTVXakdYcnRmWGE0SWhMZ2RMRTNaTlVKQjB5bUllbF9tbzlyV0FwMV9KMzh4eHZxVzQ5U0hyejRybVN0SzdrSkllb0NKWm16Mml5cEVORGloMm5qRUk5cWppNzlibEFsMTdrSWJ4ZUhFUHZCRng4d2Q5WHU4OEtodDNfMllkWld3N3ZtSVRtNklfWTVDdjYya2FpWUNmU0kxZm5SaFJyNXRXQ3ZvWnZYeExFcHdreVpNN04yMzVyTEVURUFfNjFtMktrQlpRRQ?oc=5",
-   "summary": "Vikram-I Makes History As ISRO Navigates A Challenging Year Deccan Chronicle",
+   "title": "Isro begins stacking PSLV, but modified 3rd stage awaits test; TDS-1 satellite will test e-propulsion, qu - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOUMxdE93VmkyQnpVZHhNMzFqblAta3BYQmhLU1pjbnpxY01wbWNZNEd1ZFFWeld3cThmSFBGUnhHV3JRWS1MYlpvSmVreXd2R3Q3UWlJZlRNaGxvZTUyWldyekptVE9xY3pCSGJueGx2em9abk5iQVVZSFhYbVVCdHVTYmoxYjMtWHNkU05lRjJNYngzdDM5cmcxdDBNajVJOVlDYnBoQzBTMFNqNmNtTUJqeHYwSXktX1pzSHA1X29uLTYxRjd1R1dTV2JfUHZTaGpiNkJpZzZPUklXdlFuSFZMcW1pQ3QtUUptVmNDa1JQOFEzT2NTemV6QVgxd1BwUkZxdmExcy04cDJET1o3My1yVlpRbUZjU2xRWWNKWG5GNUtVUDlTS3ZlUmwxUGJxay0ybNIBugJBVV95cUxPMFRCWlJIY1k3aVEzSzRjZy1fcktFbVR5Y0haZGJnd0p5VjFUbEJUanRvY3ZTY0UyTjQxR0ZKc0hKbmxKakZseEFsQkZzZlk4Y2RwZlNPS0VZOGpsX0JBZy0zUFVGci1fSzRIaXBQMmRwcHhpZEZTbnA3WmRMZmhROHE4emFhZ2VUYlUyWEpUckJzY0tFU1RkcFAxdzRrdVMzSHFTbnBHeWRvWWtXbVFFNDR3TGh1TXJHdkxWUFdENmx2cWdKMHlYX0JBckt2RUNDX3dKOWFVR0pFeEx3Z0wzX1RkVExfTG1QU3RVcDhMOWJ1RllzY3hSUXRDb0RnNG9xOEdQWXhGUDItb0hjZFl6elBsSU94a1MweVJLNkIyM0pfdjRkRlJTNUJ3SVAwVGNCbF9CdUF3b0F1QQ?oc=5",
+   "summary": "Isro begins stacking PSLV, but modified 3rd stage awaits test; TDS-1 satellite will test e-propulsion, qu The Times of India",
    "image": "",
-   "date": "2026-12-29T16:40:26+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Isro approves 2 new SpaDeX docking missions for Chandrayaan-4 - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmplOVZtc05McTdhVVYxN2FnUEdBQXFUb2ZCekVhNk90Q3lZNWxWTGFXSW15czR3M2VfVjRtMlpmWWJNVU5KVkU3c211aDhaeTdxbUZwcTA5RnB2dmhfWFdzZnU0a2tmQ0c4cmRzZG02bHYyWkVMVjhDaTdvaUdUWGZ3T0o2QW5CTWpzSVRCa2U5aFc3WTRidHEwcDFhOUlRVFZ5dVZwaC1fanR3?oc=5",
-   "summary": "Isro approves 2 new SpaDeX docking missions for Chandrayaan-4 NewsBytes",
-   "image": "",
-   "date": "2026-12-29T06:29:52+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Isro needs autonomy, not another layer of bureaucracy - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1ZVbkt5ZUFLWUpieXBxZkFWb3poaTdydG1qeWczWmd2SHZVdUxtOU1PdWt1MlhxSkhDa04wR01lVGxSSWpHTzZ1ZHBNazlfSUFGTkROam9XNDJvY1hHUE9abFYwN3hrUFpCaGtpSzJ0WTdtcHdUMVRlVGpWQV9BVXZwMU1aT0N3aHlPRks5S0lWYnV6MDliNEllV0x5QUVuUmlWSUpvYUZ6S1BMbVlwUVFtMUMwSzBfay13UzJrWQ?oc=5",
-   "summary": "Isro needs autonomy, not another layer of bureaucracy The Times of India",
-   "image": "",
-   "date": "2026-12-27T05:03:00+00:00",
+   "date": "2026-12-29T18:01:00+00:00",
    "source": "ISRO news"
   },
   {
