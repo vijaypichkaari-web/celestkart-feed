@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T09:32:40.049261+00:00",
+ "updated": "2026-12-29T17:59:09.981763+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (Euro",
+   "image": "",
+   "date": "2026-12-29T15:23:02+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
@@ -59,12 +67,12 @@
    "source": "NASA"
   },
   {
-   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-   "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph",
+   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. E",
    "image": "",
-   "date": "2026-12-27T05:05:00+00:00",
-   "source": "NASA"
+   "date": "2026-12-29T17:56:06+00:00",
+   "source": "Spaceflight Now"
   },
   {
    "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -123,12 +131,44 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
-   "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
-   "image": "",
-   "date": "2026-12-20T14:24:25+00:00",
-   "source": "Spaceflight Now"
+   "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+   "link": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+   "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/LqDA66AUw3hsxHgnuQwZQP-1920-80.jpg",
+   "date": "2026-12-29T14:47:07+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+   "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
+   "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
+   "image": "https://cdn.mos.cms.futurecdn.net/LfoVFGePJaTywHjSYnt3fQ-1920-80.jpg",
+   "date": "2026-12-29T14:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+   "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+   "image": "https://cdn.mos.cms.futurecdn.net/pcyXAuvMqimhzD5t4bbwRa-1920-80.jpg",
+   "date": "2026-12-29T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
+   "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+   "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/KHc5bXH9pTAj9eDZ8asaWJ-1920-80.jpg",
+   "date": "2026-12-29T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "The top 10 astronomical discoveries of 2026",
+   "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+   "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+   "date": "2026-12-29T11:00:00+00:00",
+   "source": "Space.com"
   },
   {
    "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
@@ -155,51 +195,19 @@
    "source": "Space.com"
   },
   {
-   "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
-   "link": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
-   "summary": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
-   "image": "https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png",
-   "date": "2026-12-28T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
-   "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
-   "summary": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
-   "image": "https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg",
-   "date": "2026-12-28T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-   "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-   "image": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
-   "date": "2026-12-27T16:30:24+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Our 6 favorite astrophotos of 2026, captured by you",
-   "link": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-   "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
-   "image": "https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg",
-   "date": "2026-12-27T13:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
-   "link": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-   "summary": "Two astronauts continued their work restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/dSgvraL9w7i8Hk3EtS7fzi-1920-80.jpg",
-   "date": "2026-12-27T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "What ISRO's Next Chairman Must Fix Before Aiming For The Moon - Swarajya",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE5XdmJRX25mRUpLMEVnTTNwNXNxSC0zcEJoZ2QzYllxUVFKaHNicTZvRVg0WTBQb0g2QzdEdWMwTmZ0YW5aUTBjRWV3VHQycUdNakRXWTFqTGVGV2VoUndmZkFfTGI2RjZjaVpmRzBvRFlIdHFwSDdFcGhwdGVFaDFNNnR1QVJXNTJNTEVCbl9rUk9tMlJ6eGM3WdIBqwFBVV95cUxNeTFIVS1zcUZqYkJtX1AybEF2b013SmxPZlZKdkdST3lzMjJvbUtRSmQ1VDExLVQxWHpHVDlud255ZEd5RVFUNWFNaUJTcjdKUmZ0cjFDWEJqcDMyc0wybFFSV21qUmNVWWlma0lXZ21xLUM2bTBrVW1CaVZHZHdZc2o3ZkVqN1JlN2NtWmt1NFF5S0pmMFJaQVlQenN3VFRKdkxVWVZZMmdJZFk?oc=5",
    "summary": "What ISRO's Next Chairman Must Fix Before Aiming For The Moon Swarajya",
    "image": "",
    "date": "2026-12-28T04:08:19+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme - Scroll.in",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3V5bEpFQkJvaDZhYWNoc010UUFNcUtSdG5naVplYjJDWXRxU3ZNLXhjX3JTVWE0OUlSVVMyTUFrbF9QTDExc19JMkZfamJldXFsN1Q3MFl1dHh5RFZPcllaRm1nZUJNVkRaY1VXcklseUpobG5LbldfZFlfVFpnbk02b0VodnhSU2V0eEhVM282YndCWjkteU1YZ3BaT003WWJMa3RpWHk2Z0I1anIyWk40Rzh2LUVGOFZ0cDVrMmpYbWJGWWU3UVhn0gHPAUFVX3lxTE9IYWIzbjA4SnlTU0VLTXZUNWlyQlNkWlhrQnAwQ0ZweGRWUEVuYXkzQmg0Y3ktTmNxVVM0SmpHWEd1LVk4V1V0WklDOU02anZFUUxxWldXSU1HUG1UT0xXakJsdy1wNVRzR0lQXzRKYmRjUnlKeXFvNE9qUHlBeFNSQ09hSHFocTQyaGItZlFCa1hDSHhlNHNoZ2JXYzFHaEhoUkRDbVJWQUhXU25qQ3JzRmJOU0hWSHdmamxjOEtOOVAzREZfajFwS0NZbEdnQQ?oc=5",
+   "summary": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme Scroll.in",
+   "image": "",
+   "date": "2026-12-29T03:00:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -213,17 +221,9 @@
   {
    "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSTlsMU9VTjBRRWgxbUJidnNsNDVHYkxoZk1NcHRHSDBXOVlWYVBUSlRwRmdpNGVBVHFwb0Zodm8xSzlodDN4NGEtczk0RG5jV1pGelRaV3lDUElXTEJHZE1oaVR4WnhRMHR5OVN2MkZFOFJyOEVZTUVRVkswN2VKT0NLc21oSnVXYkF6WXNKNktQb0NFeGhoOTNJNGI2dkdIOUtnZkdKTVdUekRsMHF5T3pRTmNFV3Bqd3c4LU9WMlZaU29j0gHLAUFVX3lxTE5sazUxUzUyOFJHeUdkVzdLWGpjTHY2cEI5TzBMWTg3QkRpM3BLODZzaHRNVERybGhab3NrVjJCN1ZXRWE4OEFwOFlmVEVoTnFjNWRSUmh0Q0Q2QnljTnpKelJQaWQ2d0k1dWJRUEFuVjJfeUxLUUpNQ2phVVVIdHlHdjEtT3VadUpTcTdmWG52WmllU1RmaUNXVGtVdVctUkQ1cTBLcld6S2dEUUxpdGRRbmU2ZlphQ3NHVUxTa0JLaUI1TGlublNvM2F3?oc=5",
-   "summary": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module The Hindu ISRO completes Gaganyaan G1 Orbital Module environmental tests The Economic Times ISRO conducts environ tests for Orbital Module for Gaganyaan G",
+   "summary": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module The Hindu Orbital Module of Gaganyaan-1 clears environmental tests The Indian Express ISRO conducts environ tests for Orbital Module for Gaganyaan G1 miss",
    "image": "",
    "date": "2026-12-28T13:46:50+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme - Scroll.in",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3V5bEpFQkJvaDZhYWNoc010UUFNcUtSdG5naVplYjJDWXRxU3ZNLXhjX3JTVWE0OUlSVVMyTUFrbF9QTDExc19JMkZfamJldXFsN1Q3MFl1dHh5RFZPcllaRm1nZUJNVkRaY1VXcklseUpobG5LbldfZFlfVFpnbk02b0VodnhSU2V0eEhVM282YndCWjkteU1YZ3BaT003WWJMa3RpWHk2Z0I1anIyWk40Rzh2LUVGOFZ0cDVrMmpYbWJGWWU3UVhn0gHPAUFVX3lxTE9IYWIzbjA4SnlTU0VLTXZUNWlyQlNkWlhrQnAwQ0ZweGRWUEVuYXkzQmg0Y3ktTmNxVVM0SmpHWEd1LVk4V1V0WklDOU02anZFUUxxWldXSU1HUG1UT0xXakJsdy1wNVRzR0lQXzRKYmRjUnlKeXFvNE9qUHlBeFNSQ09hSHFocTQyaGItZlFCa1hDSHhlNHNoZ2JXYzFHaEhoUkRDbVJWQUhXU25qQ3JzRmJOU0hWSHdmamxjOEtOOVAzREZfajFwS0NZbEdnQQ?oc=5",
-   "summary": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme Scroll.in",
-   "image": "",
-   "date": "2026-12-29T03:00:00+00:00",
    "source": "ISRO news"
   },
   {
@@ -232,6 +232,14 @@
    "summary": "ISRO URSC Admit Card 2026 Out, Download Hall Ticket For 61 Technician-B & Driver Posts Adda247",
    "image": "",
    "date": "2026-12-28T11:41:41+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "Vikram-I Makes History As ISRO Navigates A Challenging Year - Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVFiUDZDcDlyNTV6QVQwSWFkMXc2czNvQTIxOHNLN1RFMEppM2wxbjNyNlRYLWZLeUUxSEprdUZubEVtdjI5cU8wOURrUkFnb0s2bVlOWHZ5ODBWNV9MY2NXWFJ5QTR1LVIxSDlJTHVwSFpXSFdtUExTZmY1d1luTGdmb2dnbDJSYld4SmRwcmt0Vmt0OHQ3cnJNWTNPY2szVzdYYU5OaXk1WVFNUXFWVTVGVEg4Q19mRXFIQWhZSHNMaDhBQldZUFBR0gHPAUFVX3lxTE1teTVXakdYcnRmWGE0SWhMZ2RMRTNaTlVKQjB5bUllbF9tbzlyV0FwMV9KMzh4eHZxVzQ5U0hyejRybVN0SzdrSkllb0NKWm16Mml5cEVORGloMm5qRUk5cWppNzlibEFsMTdrSWJ4ZUhFUHZCRng4d2Q5WHU4OEtodDNfMllkWld3N3ZtSVRtNklfWTVDdjYya2FpWUNmU0kxZm5SaFJyNXRXQ3ZvWnZYeExFcHdreVpNN04yMzVyTEVURUFfNjFtMktrQlpRRQ?oc=5",
+   "summary": "Vikram-I Makes History As ISRO Navigates A Challenging Year Deccan Chronicle",
+   "image": "",
+   "date": "2026-12-29T16:40:26+00:00",
    "source": "ISRO news"
   },
   {
@@ -248,14 +256,6 @@
    "summary": "Isro needs autonomy, not another layer of bureaucracy The Times of India",
    "image": "",
    "date": "2026-12-27T05:03:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Near ISRO's Sriharikota, 150-acre facility to develop India's reusable Razor Crest MK 1 in Andra... - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQci1XVWVYN2dVUWNYV0xtb1hQN1pGT0J6eU5Ib1VBME5YME1EUV8zS1ZNSk9UTHZOM1k1cGVSWHN0UFZEYzFoc1Njd2psUE9PcjdRQmdzS3dMTkhIZ1RPUmliUUFRRlhnUUFqeGpuZVVhQWRpNWJsNHNuLUR2UEtmNkNlUS03VFJqb0hrdDF0SmZTTUg1WXd1NF8xWGthcGl2cDVQbC1yWTVKQjBwRTlqaTBtSHloZmpxc0Z6LURuUGk3Zy03OXhKNlpnUUplcTBZTHl6ZjB6Y3ZSMXZSckRvbGNOamlBV3RickZqaks3Z1Q2Z9IB9wFBVV95cUxOQndpbllBY3FTNXlPNUR4aldzampHUHo2Z3BXQlhNRlhKUXlGZk1mTlpmOU1QbFJoeURFVDRRXy1Sd3RXenBfTGkyRzd5Zm52UjYtZ2Fsd1RzTjNwandBeUZPcTN6UUFwSXZEazBBdGFJR2dTSEx2V09OS283MDFNYnhjZy1CdS10eGdiZUhjSGNrLUFoVEwxRFN5T2dMYmxyT2F6ZnJVODE2Q0xLR0xVM0IzaVdqbzQzS3Iwckdlc05ldjBLUmFsOENLZnNFNFlYb1VlQ1NKalpJdDNCSVRjWmE5Zl9ESWkzNGVZSEdqeXp3S3dJS1Vv?oc=5",
-   "summary": "Near ISRO's Sriharikota, 150-acre facility to develop India's reusable Razor Crest MK 1 in Andra... Moneycontrol.com",
-   "image": "",
-   "date": "2026-12-27T05:02:12+00:00",
    "source": "ISRO news"
   },
   {
