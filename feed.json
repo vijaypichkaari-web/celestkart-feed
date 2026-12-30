@@ -1,71 +1,9 @@
 {
- "updated": "2026-12-30T06:22:05.877574+00:00",
- "errors": [],
+ "updated": "2026-12-30T15:07:22.209705+00:00",
+ "errors": [
+  "NASA: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
-  {
-   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-30T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Counting Down to 2027: Two",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-   "image": "",
-   "date": "2026-12-30T05:00:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders ha",
-   "image": "",
-   "date": "2026-12-29T21:05:59+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (Euro",
-   "image": "",
-   "date": "2026-12-29T15:23:02+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photo",
-   "image": "",
-   "date": "2026-12-29T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Counting Down to 2027: Three",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-   "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-   "image": "",
-   "date": "2026-12-29T05:00:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds o",
-   "image": "",
-   "date": "2026-12-28T20:58:44+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "image": "",
-   "date": "2026-12-28T15:25:51+00:00",
-   "source": "NASA"
-  },
   {
    "title": "Successful spacewalk complete; replacement coolant pump up and running",
    "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
@@ -131,6 +69,30 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
+   "link": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
+   "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
+   "image": "https://cdn.mos.cms.futurecdn.net/M6HyHigGBTAmverCifLT3m-1920-80.jpg",
+   "date": "2026-12-30T14:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
+   "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more",
+   "summary": "Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/kEwH8YDfCYSq7PGBQ6YgmF-1920-80.jpg",
+   "date": "2026-12-30T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+   "link": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+   "summary": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
+   "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
+   "date": "2026-12-30T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
    "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
@@ -163,14 +125,6 @@
    "source": "Space.com"
   },
   {
-   "title": "The top 10 astronomical discoveries of 2026",
-   "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-   "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-   "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
-   "date": "2026-12-29T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
    "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
    "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
@@ -179,27 +133,35 @@
    "source": "Space.com"
   },
   {
-   "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
-   "link": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
-   "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/MRc36MGxSMhPzwzEwB23eH-1920-80.jpg",
-   "date": "2026-12-28T14:22:49+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
-   "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
-   "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
-   "image": "https://cdn.mos.cms.futurecdn.net/4AuaZu2bDVZe98HLNHBvPk-1920-80.jpg",
-   "date": "2026-12-28T14:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "Chairman of ISRO to retire in January-who will make it? - Whispers in the Corridors",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlYyektxR1Z0RGlXOU9wV054QXl4MUxZMDFfbnZ1LTVZU3pxUHltN2VNTWRBSVBHX2w1d2c2bjY0RncwUW9WeEF2WnNyRk1xTjIzenFTZENXbE1ObkZnTlRZbTdmQTI3U2trdXJ1cFplenZtUGFpenRZRmdtdW9jaUxrdXNST2FMejZHcHV6cE9ZS2taTGJMVA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWFlR0wxS05Ma2hQS3p5cUU1REU3Vzg1NV9VWDJNTDBnV2NKekFtM0NVR2VPWUZkeVNqUTRrcnNLQ3hmZC00dnVoRWdMVkF2d2tTZEVyS0Z0RnByRTBlSkFvNkotemdNQjdnLVRaMTN5aUhFay1Tb3pqcm1temZBMkVTeGE5TDB5dEtfWHVRbFVFTm9fb1hSYmN3?oc=5",
    "summary": "Chairman of ISRO to retire in January-who will make it? Whispers in the Corridors",
    "image": "",
    "date": "2026-12-30T04:57:42+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmZXaUZpUGlScWR6YkE5X2J0NzU5VWtxZG9yMnA1T3pXWlJYWnpjUEdmTDFPanJtc3gySC1qOERRN0dwa2ZGX0g0TWxlcnV4TmVJNnllUmFnSmhfWjdPaUVVZXpKSnk5ZUhSdnVsdHo3bXc0cHljb282X2VCUXZfNEVTNmdGdWRpdGNjSjBKMWFMempFTTFULTQ5NW51N25qTmFSaGpLZjNXQ3NqTE91ZTQtSdIBugFBVV95cUxObk9MMHJQUlQ0cXNvWmRUcTR2X2ZhS2dCcDhuX1I4VzhIbVA1ZVNNcGZiMjlIYXdLZUc5RVpOTkF6bU5CMkpYMzhlWnhXV2s2RHNXb2JoWlRRT0ZrN25KcEw3U1hvWXRYVHVUd3AyVkptZUxnVWFvWmRWcDVpd3dCY3p1dUhPMm1DVW56Ujhvb1E5WlFORXdXR3R0Tjd0WUpPSE9Xd21qZDhrbmZBdGtXR2x4czNKUzV6RFE?oc=5",
+   "summary": "ISRO plans 14 launches in 2027: Minister Jitendra Singh The Hindu ISRO eyes 14 launches in 2027 as Centre says private sector entry has strengthened space programme The New Indian Express Tharoor questions ISRO's gap bet",
+   "image": "",
+   "date": "2026-12-30T11:23:01+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme - Scroll.in",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3V5bEpFQkJvaDZhYWNoc010UUFNcUtSdG5naVplYjJDWXRxU3ZNLXhjX3JTVWE0OUlSVVMyTUFrbF9QTDExc19JMkZfamJldXFsN1Q3MFl1dHh5RFZPcllaRm1nZUJNVkRaY1VXcklseUpobG5LbldfZFlfVFpnbk02b0VodnhSU2V0eEhVM282YndCWjkteU1YZ3BaT003WWJMa3RpWHk2Z0I1anIyWk40Rzh2LUVGOFZ0cDVrMmpYbWJGWWU3UVhn0gHPAUFVX3lxTE9IYWIzbjA4SnlTU0VLTXZUNWlyQlNkWlhrQnAwQ0ZweGRWUEVuYXkzQmg0Y3ktTmNxVVM0SmpHWEd1LVk4V1V0WklDOU02anZFUUxxWldXSU1HUG1UT0xXakJsdy1wNVRzR0lQXzRKYmRjUnlKeXFvNE9qUHlBeFNSQ09hSHFocTQyaGItZlFCa1hDSHhlNHNoZ2JXYzFHaEhoUkRDbVJWQUhXU25qQ3JzRmJOU0hWSHdmamxjOEtOOVAzREZfajFwS0NZbEdnQQ?oc=5",
+   "summary": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme Scroll.in",
+   "image": "",
+   "date": "2026-12-29T03:00:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO completes environmental tests of Gaganyaan G1 mission module | Gaganyaan G1 mission to be launched in 2027 | Inshorts - Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEJoVG40YU11ak9XU2lKb0YwaWJSUnQxLTRxN1E4ejktM1J5b2NWd3ZYNzZPTjRvWVFkQWZEeEl4dkJhck1mMjFzbHRzVGVZbWJLb05KQ2pONTJrd0J4NnR1Z2x6ZmRXVE9XT1hRMjFXVktTTTJ0NjZSS0dmZlZPbUdwTWxWMDhIM08xOUtMSERYbkVlUlhSNjFoLTlsV1NNalNMUUtPa3FXQ0d60gGyAUFVX3lxTE9Nd2k5NFFNM1p4T185V0lKRlVadGxqanJmLUtlLUNhcWNRajVvblAyRjEzck5FV3FRTXdXNVFQV3ZBMjlialh5aTY0TEVZN1l3NTVUeUNUd0RGbWNua2l0c09TUHFaVVJHTU9YeUdxRWRMSUs1ZVZJLTBmWExxY0FKNklfVUNPdDBVb3RoQlpTUnpUZHEwU1YtRGE3MWRhV2ljc3EzUDBhdldtVWhnekRwTnc?oc=5",
+   "summary": "ISRO completes environmental tests of Gaganyaan G1 mission module | Gaganyaan G1 mission to be launched in 2027 | Inshorts Inshorts",
+   "image": "",
+   "date": "2026-12-29T10:38:24+00:00",
    "source": "ISRO news"
   },
   {
@@ -219,22 +181,6 @@
    "source": "ISRO news"
   },
   {
-   "title": "Orbital Module of Gaganyaan-1 clears environmental tests - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVVBVHNGUlQxQjQ2SlZQbDJPeTlMUEU5SEJtOW5qSkp4Zno5VzNIUzhSNFFjdko4Z290a1l6OHJwVUQ4ZDdxTTEwUV81M3p1bDJDbE9VcWVlZjBlcXdhN05nclBXZUg1VWVnQzg1aHFxam5Hb3piT2haTTZZOF9hOEswQzFjMGtfYlg3NkxzSlg0QlBHWkhGNldRdw?oc=5",
-   "summary": "Orbital Module of Gaganyaan-1 clears environmental tests The Indian Express",
-   "image": "",
-   "date": "2026-12-28T23:50:47+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme - Scroll.in",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3V5bEpFQkJvaDZhYWNoc010UUFNcUtSdG5naVplYjJDWXRxU3ZNLXhjX3JTVWE0OUlSVVMyTUFrbF9QTDExc19JMkZfamJldXFsN1Q3MFl1dHh5RFZPcllaRm1nZUJNVkRaY1VXcklseUpobG5LbldfZFlfVFpnbk02b0VodnhSU2V0eEhVM282YndCWjkteU1YZ3BaT003WWJMa3RpWHk2Z0I1anIyWk40Rzh2LUVGOFZ0cDVrMmpYbWJGWWU3UVhn0gHPAUFVX3lxTE9IYWIzbjA4SnlTU0VLTXZUNWlyQlNkWlhrQnAwQ0ZweGRWUEVuYXkzQmg0Y3ktTmNxVVM0SmpHWEd1LVk4V1V0WklDOU02anZFUUxxWldXSU1HUG1UT0xXakJsdy1wNVRzR0lQXzRKYmRjUnlKeXFvNE9qUHlBeFNSQ09hSHFocTQyaGItZlFCa1hDSHhlNHNoZ2JXYzFHaEhoUkRDbVJWQUhXU25qQ3JzRmJOU0hWSHdmamxjOEtOOVAzREZfajFwS0NZbEdnQQ?oc=5",
-   "summary": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme Scroll.in",
-   "image": "",
-   "date": "2026-12-29T03:00:00+00:00",
-   "source": "ISRO news"
-  },
-  {
    "title": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test - ThePrint",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNWpXeWFyVTFPbFRJYlI3RV84cXR3djM1N2J4TXUwWk93c0p2OWc1dF9raU82cW5LZDR5TTZQNlZibGszYVpVaW9YQzJrTTJCcTFqVTh5aXFpUkNjYnFsdVNtNzU5Njl3VGfSAW9BVV95cUxOQk11UEhvenk4Z0w1VUZUanplWE5rMHpUOGYzbk1FaWx1WWpNUmdTVDRqeUE5REtmZlBCUjMyOGczVHRENllXUHVBemVqR0Z3WGJsc3ZZbldOeW9hR0ZKdUpEdlJZM3lGbWltbGxmZzQ?oc=5",
    "summary": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test ThePrint",
@@ -243,20 +189,20 @@
    "source": "ISRO news"
   },
   {
-   "title": "India’s Space Economy: Growth, ISRO Challenges and Space Programme in 2026 - Vajiram & Ravi",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1YkFRNEZBSjJlWTRNUXlJQlJodnl2aUxFOFJrMWFMekc1WXZmUHI2YncxVnZTMGNPd2xOTnNIektyakQ5RGJPLVB4MmZOTmhkeUdhVmptNjFrUWdVbVVtSzBtSi1xNlhYSjFGTDlQbnBJR0pyNFRvam14TQ?oc=5",
-   "summary": "India’s Space Economy: Growth, ISRO Challenges and Space Programme in 2026 Vajiram & Ravi",
+   "title": "Vikram-I Makes History As ISRO Navigates A Challenging Year - Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVFiUDZDcDlyNTV6QVQwSWFkMXc2czNvQTIxOHNLN1RFMEppM2wxbjNyNlRYLWZLeUUxSEprdUZubEVtdjI5cU8wOURrUkFnb0s2bVlOWHZ5ODBWNV9MY2NXWFJ5QTR1LVIxSDlJTHVwSFpXSFdtUExTZmY1d1luTGdmb2dnbDJSYld4SmRwcmt0Vmt0OHQ3cnJNWTNPY2szVzdYYU5OaXk1WVFNUXFWVTVGVEg4Q19mRXFIQWhZSHNMaDhBQldZUFBR0gHPAUFVX3lxTE1teTVXakdYcnRmWGE0SWhMZ2RMRTNaTlVKQjB5bUllbF9tbzlyV0FwMV9KMzh4eHZxVzQ5U0hyejRybVN0SzdrSkllb0NKWm16Mml5cEVORGloMm5qRUk5cWppNzlibEFsMTdrSWJ4ZUhFUHZCRng4d2Q5WHU4OEtodDNfMllkWld3N3ZtSVRtNklfWTVDdjYya2FpWUNmU0kxZm5SaFJyNXRXQ3ZvWnZYeExFcHdreVpNN04yMzVyTEVURUFfNjFtMktrQlpRRQ?oc=5",
+   "summary": "Vikram-I Makes History As ISRO Navigates A Challenging Year Deccan Chronicle",
    "image": "",
-   "date": "2026-12-29T06:10:59+00:00",
+   "date": "2026-12-29T16:40:26+00:00",
    "source": "ISRO news"
   },
   {
-   "title": "Isro begins stacking PSLV, but modified 3rd stage awaits test; TDS-1 satellite will test e-propulsion, qu - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOUMxdE93VmkyQnpVZHhNMzFqblAta3BYQmhLU1pjbnpxY01wbWNZNEd1ZFFWeld3cThmSFBGUnhHV3JRWS1MYlpvSmVreXd2R3Q3UWlJZlRNaGxvZTUyWldyekptVE9xY3pCSGJueGx2em9abk5iQVVZSFhYbVVCdHVTYmoxYjMtWHNkU05lRjJNYngzdDM5cmcxdDBNajVJOVlDYnBoQzBTMFNqNmNtTUJqeHYwSXktX1pzSHA1X29uLTYxRjd1R1dTV2JfUHZTaGpiNkJpZzZPUklXdlFuSFZMcW1pQ3QtUUptVmNDa1JQOFEzT2NTemV6QVgxd1BwUkZxdmExcy04cDJET1o3My1yVlpRbUZjU2xRWWNKWG5GNUtVUDlTS3ZlUmwxUGJxay0ybNIBugJBVV95cUxPMFRCWlJIY1k3aVEzSzRjZy1fcktFbVR5Y0haZGJnd0p5VjFUbEJUanRvY3ZTY0UyTjQxR0ZKc0hKbmxKakZseEFsQkZzZlk4Y2RwZlNPS0VZOGpsX0JBZy0zUFVGci1fSzRIaXBQMmRwcHhpZEZTbnA3WmRMZmhROHE4emFhZ2VUYlUyWEpUckJzY0tFU1RkcFAxdzRrdVMzSHFTbnBHeWRvWWtXbVFFNDR3TGh1TXJHdkxWUFdENmx2cWdKMHlYX0JBckt2RUNDX3dKOWFVR0pFeEx3Z0wzX1RkVExfTG1QU3RVcDhMOWJ1RllzY3hSUXRDb0RnNG9xOEdQWXhGUDItb0hjZFl6elBsSU94a1MweVJLNkIyM0pfdjRkRlJTNUJ3SVAwVGNCbF9CdUF3b0F1QQ?oc=5",
-   "summary": "Isro begins stacking PSLV, but modified 3rd stage awaits test; TDS-1 satellite will test e-propulsion, qu The Times of India",
-   "image": "",
-   "date": "2026-12-29T18:01:00+00:00",
-   "source": "ISRO news"
+   "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+   "link": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+   "summary": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+   "image": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg",
+   "date": "2026-12-30T11:23:03+00:00",
+   "source": "The Hindu (Science)"
   },
   {
    "title": "In 2026, India’s space economy fell out of step with the space programme",
@@ -315,14 +261,6 @@
    "source": "The Hindu (Science)"
   },
   {
-   "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-   "link": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
-   "summary": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
-   "image": "https://th-i.thgim.com/public/incoming/bsygue/article71839207.ece/alternates/LANDSCAPE_1200/APTOPIX_SpaceX_Starship_Launch_88518.jpg",
-   "date": "2026-12-20T21:55:40+00:00",
-   "source": "The Hindu (Science)"
-  },
-  {
    "title": "‘Tech leaders’ 2027 priority: Funding AI with measurable returns and controls’",
    "link": "https://www.thehindu.com/business/Industry/tech-leaders-2027-priority-funding-ai-with-measurable-returns-and-controls/article71848622.ece",
    "summary": "Enterprises will benefit from space services such as Earth observation intelligence, space-based communication and last-mile connectivity, integrated to suit the unique needs of each industry.",
@@ -336,14 +274,6 @@
    "summary": "The transaction, announced on July 13, 2026, valued Sprng Energy at an enterprise value of ₹17,200 crore. Shell separately confirmed that it received $1.6 billion in cash proceeds upon completion",
    "image": "https://th-i.thgim.com/public/incoming/eubdsl/article71846543.ece/alternates/LANDSCAPE_1200/Capital-allocatGC8GLJL9F.4.jpg.jpg",
    "date": "2026-12-22T17:26:22+00:00",
-   "source": "The Hindu (Industry)"
-  },
-  {
-   "title": "HCLTech, AMD launch AI infrastructure testing hub in Chennai",
-   "link": "https://www.thehindu.com/business/Industry/hcltech-amd-launch-ai-infrastructure-testing-hub-in-chennai/article71844392.ece",
-   "summary": "The facility will combine AMD’s GPUs, CPUs and open-source software ecosystem with HCLTech’s AI Factory platform, allowing businesses to evaluate AI workloads before large-scale deployment",
-   "image": "https://th-i.thgim.com/public/incoming/7e0e0y/article71844558.ece/alternates/LANDSCAPE_1200/HCLTech-launcheG41GNMV9T.3.jpg.jpg",
-   "date": "2026-12-22T10:09:20+00:00",
    "source": "The Hindu (Industry)"
   },
   {
