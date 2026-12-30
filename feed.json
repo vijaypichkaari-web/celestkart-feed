@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T23:36:16.463588+00:00",
+ "updated": "2026-12-30T06:22:05.877574+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
+   "image": "",
+   "date": "2026-12-30T05:05:00+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Counting Down to 2027: Two",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+   "image": "",
+   "date": "2026-12-30T05:00:00+00:00",
+   "source": "NASA"
+  },
   {
    "title": "NASA Awards Program Analysis, Support Services Contract",
    "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
@@ -51,22 +67,6 @@
    "source": "NASA"
   },
   {
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of",
-   "image": "",
-   "date": "2026-12-28T15:13:01+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-   "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-28T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
    "title": "Successful spacewalk complete; replacement coolant pump up and running",
    "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
    "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they",
@@ -83,9 +83,9 @@
    "source": "Spaceflight Now"
   },
   {
-   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
    "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-   "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. E",
+   "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
    "image": "",
    "date": "2026-12-29T17:56:06+00:00",
    "source": "Spaceflight Now"
@@ -163,18 +163,18 @@
    "source": "Space.com"
   },
   {
-   "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
-   "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-   "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg",
-   "date": "2026-12-29T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
    "title": "The top 10 astronomical discoveries of 2026",
    "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
    "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
    "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+   "date": "2026-12-29T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+   "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+   "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg",
    "date": "2026-12-29T11:00:00+00:00",
    "source": "Space.com"
   },
@@ -195,27 +195,11 @@
    "source": "Space.com"
   },
   {
-   "title": "What ISRO's Next Chairman Must Fix Before Aiming For The Moon - Swarajya",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE5XdmJRX25mRUpLMEVnTTNwNXNxSC0zcEJoZ2QzYllxUVFKaHNicTZvRVg0WTBQb0g2QzdEdWMwTmZ0YW5aUTBjRWV3VHQycUdNakRXWTFqTGVGV2VoUndmZkFfTGI2RjZjaVpmRzBvRFlIdHFwSDdFcGhwdGVFaDFNNnR1QVJXNTJNTEVCbl9rUk9tMlJ6eGM3WdIBqwFBVV95cUxNeTFIVS1zcUZqYkJtX1AybEF2b013SmxPZlZKdkdST3lzMjJvbUtRSmQ1VDExLVQxWHpHVDlud255ZEd5RVFUNWFNaUJTcjdKUmZ0cjFDWEJqcDMyc0wybFFSV21qUmNVWWlma0lXZ21xLUM2bTBrVW1CaVZHZHdZc2o3ZkVqN1JlN2NtWmt1NFF5S0pmMFJaQVlQenN3VFRKdkxVWVZZMmdJZFk?oc=5",
-   "summary": "What ISRO's Next Chairman Must Fix Before Aiming For The Moon Swarajya",
+   "title": "Chairman of ISRO to retire in January-who will make it? - Whispers in the Corridors",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlYyektxR1Z0RGlXOU9wV054QXl4MUxZMDFfbnZ1LTVZU3pxUHltN2VNTWRBSVBHX2w1d2c2bjY0RncwUW9WeEF2WnNyRk1xTjIzenFTZENXbE1ObkZnTlRZbTdmQTI3U2trdXJ1cFplenZtUGFpenRZRmdtdW9jaUxrdXNST2FMejZHcHV6cE9ZS2taTGJMVA?oc=5",
+   "summary": "Chairman of ISRO to retire in January-who will make it? Whispers in the Corridors",
    "image": "",
-   "date": "2026-12-28T04:08:19+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme - Scroll.in",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3V5bEpFQkJvaDZhYWNoc010UUFNcUtSdG5naVplYjJDWXRxU3ZNLXhjX3JTVWE0OUlSVVMyTUFrbF9QTDExc19JMkZfamJldXFsN1Q3MFl1dHh5RFZPcllaRm1nZUJNVkRaY1VXcklseUpobG5LbldfZFlfVFpnbk02b0VodnhSU2V0eEhVM282YndCWjkteU1YZ3BaT003WWJMa3RpWHk2Z0I1anIyWk40Rzh2LUVGOFZ0cDVrMmpYbWJGWWU3UVhn0gHPAUFVX3lxTE9IYWIzbjA4SnlTU0VLTXZUNWlyQlNkWlhrQnAwQ0ZweGRWUEVuYXkzQmg0Y3ktTmNxVVM0SmpHWEd1LVk4V1V0WklDOU02anZFUUxxWldXSU1HUG1UT0xXakJsdy1wNVRzR0lQXzRKYmRjUnlKeXFvNE9qUHlBeFNSQ09hSHFocTQyaGItZlFCa1hDSHhlNHNoZ2JXYzFHaEhoUkRDbVJWQUhXU25qQ3JzRmJOU0hWSHdmamxjOEtOOVAzREZfajFwS0NZbEdnQQ?oc=5",
-   "summary": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme Scroll.in",
-   "image": "",
-   "date": "2026-12-29T03:00:00+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test - ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNWpXeWFyVTFPbFRJYlI3RV84cXR3djM1N2J4TXUwWk93c0p2OWc1dF9raU82cW5LZDR5TTZQNlZibGszYVpVaW9YQzJrTTJCcTFqVTh5aXFpUkNjYnFsdVNtNzU5Njl3VGfSAW9BVV95cUxOQk11UEhvenk4Z0w1VUZUanplWE5rMHpUOGYzbk1FaWx1WWpNUmdTVDRqeUE5REtmZlBCUjMyOGczVHRENllXUHVBemVqR0Z3WGJsc3ZZbldOeW9hR0ZKdUpEdlJZM3lGbWltbGxmZzQ?oc=5",
-   "summary": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test ThePrint",
-   "image": "",
-   "date": "2026-12-28T12:58:36+00:00",
+   "date": "2026-12-30T04:57:42+00:00",
    "source": "ISRO news"
   },
   {
@@ -243,11 +227,27 @@
    "source": "ISRO news"
   },
   {
-   "title": "ISRO URSC Admit Card 2026 Out, Download Hall Ticket For 61 Technician-B & Driver Posts - Adda247",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rOWNVT3paZDd3OXJ5MTNPTThod2lSVVZNSHBKcFUwY0Qta0d0Z0ZuUGhTLUJiOWZ4U2dEVVFwREY3ay1OMkJydmtBRktDNkNGU181VHVrRE9lUUNCUkdUMF8yVGY3UnhTdEtCZWZDZlNZNlFN?oc=5",
-   "summary": "ISRO URSC Admit Card 2026 Out, Download Hall Ticket For 61 Technician-B & Driver Posts Adda247",
+   "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme - Scroll.in",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3V5bEpFQkJvaDZhYWNoc010UUFNcUtSdG5naVplYjJDWXRxU3ZNLXhjX3JTVWE0OUlSVVMyTUFrbF9QTDExc19JMkZfamJldXFsN1Q3MFl1dHh5RFZPcllaRm1nZUJNVkRaY1VXcklseUpobG5LbldfZFlfVFpnbk02b0VodnhSU2V0eEhVM282YndCWjkteU1YZ3BaT003WWJMa3RpWHk2Z0I1anIyWk40Rzh2LUVGOFZ0cDVrMmpYbWJGWWU3UVhn0gHPAUFVX3lxTE9IYWIzbjA4SnlTU0VLTXZUNWlyQlNkWlhrQnAwQ0ZweGRWUEVuYXkzQmg0Y3ktTmNxVVM0SmpHWEd1LVk4V1V0WklDOU02anZFUUxxWldXSU1HUG1UT0xXakJsdy1wNVRzR0lQXzRKYmRjUnlKeXFvNE9qUHlBeFNSQ09hSHFocTQyaGItZlFCa1hDSHhlNHNoZ2JXYzFHaEhoUkRDbVJWQUhXU25qQ3JzRmJOU0hWSHdmamxjOEtOOVAzREZfajFwS0NZbEdnQQ?oc=5",
+   "summary": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme Scroll.in",
    "image": "",
-   "date": "2026-12-28T11:41:41+00:00",
+   "date": "2026-12-29T03:00:00+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNWpXeWFyVTFPbFRJYlI3RV84cXR3djM1N2J4TXUwWk93c0p2OWc1dF9raU82cW5LZDR5TTZQNlZibGszYVpVaW9YQzJrTTJCcTFqVTh5aXFpUkNjYnFsdVNtNzU5Njl3VGfSAW9BVV95cUxOQk11UEhvenk4Z0w1VUZUanplWE5rMHpUOGYzbk1FaWx1WWpNUmdTVDRqeUE5REtmZlBCUjMyOGczVHRENllXUHVBemVqR0Z3WGJsc3ZZbldOeW9hR0ZKdUpEdlJZM3lGbWltbGxmZzQ?oc=5",
+   "summary": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test ThePrint",
+   "image": "",
+   "date": "2026-12-28T12:58:36+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "India’s Space Economy: Growth, ISRO Challenges and Space Programme in 2026 - Vajiram & Ravi",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1YkFRNEZBSjJlWTRNUXlJQlJodnl2aUxFOFJrMWFMekc1WXZmUHI2YncxVnZTMGNPd2xOTnNIektyakQ5RGJPLVB4MmZOTmhkeUdhVmptNjFrUWdVbVVtSzBtSi1xNlhYSjFGTDlQbnBJR0pyNFRvam14TQ?oc=5",
+   "summary": "India’s Space Economy: Growth, ISRO Challenges and Space Programme in 2026 Vajiram & Ravi",
+   "image": "",
+   "date": "2026-12-29T06:10:59+00:00",
    "source": "ISRO news"
   },
   {
