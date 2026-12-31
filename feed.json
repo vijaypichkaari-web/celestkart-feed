@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T10:52:25.063341+00:00",
+ "updated": "2026-12-31T18:43:56.819066+00:00",
  "errors": [],
  "items": [
+  {
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights",
+   "image": "",
+   "date": "2026-12-31T17:00:05+00:00",
+   "source": "NASA"
+  },
+  {
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Cen",
+   "image": "",
+   "date": "2026-12-31T15:38:20+00:00",
+   "source": "NASA"
+  },
   {
    "title": "APOD: 2026 December 31 – A Year of Launches",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
@@ -48,22 +64,6 @@
    "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little K",
    "image": "",
    "date": "2026-12-30T16:33:12+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp",
-   "image": "",
-   "date": "2026-12-30T05:05:00+00:00",
-   "source": "NASA"
-  },
-  {
-   "title": "Counting Down to 2027: Two",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-   "image": "",
-   "date": "2026-12-30T05:00:00+00:00",
    "source": "NASA"
   },
   {
@@ -131,6 +131,46 @@
    "source": "Spaceflight Now"
   },
   {
+   "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+   "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+   "summary": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
+   "date": "2026-12-31T16:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+   "link": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+   "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+   "image": "https://cdn.mos.cms.futurecdn.net/aPctXRhVV6RR6og4RcHZV-1920-80.jpg",
+   "date": "2026-12-31T15:52:16+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/mSFbQZis6rbsGLNVd5AiZb-1920-80.jpg",
+   "date": "2026-12-31T15:07:30+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+   "link": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+   "summary": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
+   "image": "https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg",
+   "date": "2026-12-31T13:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
+   "title": "Travel through cosmic time with the best astronomy images of 2026",
+   "link": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+   "summary": "Let's take a cosmic walk down memory lane.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+   "date": "2026-12-31T11:00:00+00:00",
+   "source": "Space.com"
+  },
+  {
    "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
    "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
@@ -155,56 +195,16 @@
    "source": "Space.com"
   },
   {
-   "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
-   "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
-   "image": "https://cdn.mos.cms.futurecdn.net/M6HyHigGBTAmverCifLT3m-1920-80.jpg",
-   "date": "2026-12-30T14:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
-   "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more",
-   "summary": "Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/kEwH8YDfCYSq7PGBQ6YgmF-1920-80.jpg",
-   "date": "2026-12-30T13:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
-   "link": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
-   "summary": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
-   "date": "2026-12-30T11:00:00+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
-   "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/orF5taD8wvqrjFwGEwgnx7-1920-80.jpg",
-   "date": "2026-12-29T20:11:35+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
-   "link": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-   "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/LqDA66AUw3hsxHgnuQwZQP-1920-80.jpg",
-   "date": "2026-12-29T14:47:07+00:00",
-   "source": "Space.com"
-  },
-  {
-   "title": "ISRO plans 14 launches in 2027; no disruptions in space sector: Union minister Jitendra Singh in LS - DD News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0xqTGJnQjhkWDB6a1ZDcUhWUGFEQU5MTnhybXUza2hmTlJrRkhxUmVhQnR6UnhoQlRudElBV3dPN05sWnoyaEhvVDhCcTU5MmpsbXh5UlI5TmlxamI0MWMtSHhCOU5GR0VWeDBsUW9Lblo0TFVqWk1TZ3hZNm5aWG4yZEZOeFhmQ2NDQjZYQmxUZmxOQjhoOExuSHRaMUs4UU1XYUxkcVhjUDFkdXd6S0swZFotc010MVJlNXF3T28?oc=5",
-   "summary": "ISRO plans 14 launches in 2027; no disruptions in space sector: Union minister Jitendra Singh in LS DD News Our capacity limited, pvt players needed to meet growing demand: Isro chief Business Standard ISRO plans 14 laun",
+   "title": "ISRO plans 14 launches in 2027 with focus on national missions | Akashvani News - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWFRRUxIamZrbVIyYUNrbHV3XzZqdnVxQmZRZEttcEh6REx5bTRteUxiTjY5SzgyNDdTbmNZZTdOTm9DZXhvVm5vd0RzNG55bEFXc2U2OTdCSmNFcWppT3pHSWhTTjhaZmhaTVVGNHZTYUcwRk95YWNNaGt0dXJORUFCX3RHR1ktQnZaOEl4bFhudw?oc=5",
+   "summary": "ISRO plans 14 launches in 2027 with focus on national missions | Akashvani News News On AIR ISRO plans 14 launches in 2027; no disruptions in space sector: Union minister Jitendra Singh in LS DD News Gaganyaan crewed mis",
    "image": "",
-   "date": "2026-12-30T09:58:00+00:00",
+   "date": "2026-12-31T02:43:56+00:00",
    "source": "ISRO news"
   },
   {
    "title": "Chairman of ISRO to retire in January-who will make it? - Whispers in the Corridors",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWFlR0wxS05Ma2hQS3p5cUU1REU3Vzg1NV9VWDJNTDBnV2NKekFtM0NVR2VPWUZkeVNqUTRrcnNLQ3hmZC00dnVoRWdMVkF2d2tTZEVyS0Z0RnByRTBlSkFvNkotemdNQjdnLVRaMTN5aUhFay1Tb3pqcm1temZBMkVTeGE5TDB5dEtfWHVRbFVFTm9fb1hSYmN3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlYyektxR1Z0RGlXOU9wV054QXl4MUxZMDFfbnZ1LTVZU3pxUHltN2VNTWRBSVBHX2w1d2c2bjY0RncwUW9WeEF2WnNyRk1xTjIzenFTZENXbE1ObkZnTlRZbTdmQTI3U2trdXJ1cFplenZtUGFpenRZRmdtdW9jaUxrdXNST2FMejZHcHV6cE9ZS2taTGJMVA?oc=5",
    "summary": "Chairman of ISRO to retire in January-who will make it? Whispers in the Corridors",
    "image": "",
    "date": "2026-12-30T04:57:42+00:00",
@@ -227,6 +227,22 @@
    "source": "ISRO news"
   },
   {
+   "title": "ISRO's 500-post expansion proposal awaits nod as 2,766 vacancies remain across Department of Space - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeEp6Qy01MkJ2c1ZVZ2E1Slo3WFhFTGwwbTdvWFlkLWZBb0xoVW5odWxoSlMzd3pjS0hDSkt0Y3dpQzNuNDdIeTZ2MV9KQUgtNi16S1ZGOXU3amFwa0thVTJnaFdqOG12M0lONzE1RzYxVGt0TEV1ZU5qN3lPcDZJNWx1bWg3MnFYcHhOMEtPZzlXWTZsajNZellILU82aW9MZXZxTktWQ1NtbFdiOThfMTdCd21DSWo5S2pRN1Nyc0hCWU4zOEsyVnIwaTAzOEJMdFY4QkoxRkZZdVNRT0FmWjZhRldaY0x6cmpIVnozdW9SV0RrVl84RjNDONIBgAJBVV95cUxPR2FoUUZ6ZDN1WUpmTl9xRUtqNjBUbUhnWXJhTlVGOVVxeFIzSno2ekx0d2NsUm5yYXFnaVkybVFabmRuOUNITUMtVlFiSXFMYVVVRjVBSkxCMWRCRllEdjZKZG1FcllRT0VIS1I5dDg5VVJHQ2twdkY3eWdkNzVFQk5FdWxVTHhpTzZfMm9nbDU4RklkM1hMYTU1ZUMyOFJ1MUw1UUF6TnVCWUxVT3NCNVNBdlRUMWdvc09QRkVQWVJ4VzdSc2VNS1VOMHVzMWpMRGI2U3FnZGRKajJnVVhaM05Qa3E0SUVsbVR4NXlKNDMtMnN0bDVKRDFUSzdFQ3Bl?oc=5",
+   "summary": "ISRO's 500-post expansion proposal awaits nod as 2,766 vacancies remain across Department of Space The Economic Times",
+   "image": "",
+   "date": "2026-12-31T12:08:27+00:00",
+   "source": "ISRO news"
+  },
+  {
+   "title": "ISRO Won’t Privatize, Seeks Private Support for 1,000 Satellites - The Avenue Mail",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3kxRDFTa2FzUTJvTlVsR2hMVndBMkJETW16SzZFcDF2dkdzRldzZEJwN1o1VzFwYUs4R1lrdGR2b1l5ZDNqNVdRT2RVa0NKc2xkQVE0VHFzbmFYMnpnZ0pCVkc0UFVJNW9XLW1PbmFJVWhnOHJteExZaFpKUjY3WFpwT016Q0NTdk5xVdIBkgFBVV95cUxNY0JDZl9jVFFkMHM2dDhuRV91NV9UVEpnOUV4b29mb3FOekxiYXpva3NxeEZHNDZ2OU1fdmduSWZScVZiaVZHSnZuWjRxSjdGaGFZWHVoS0hEZTVlSWxjU3VfWlZ1THh1Ml9OckE2RDZjVlI3NlI5RWVZVWw5NHBrT2xOdmN2Z0NoRmJDRHpOZVRsUQ?oc=5",
+   "summary": "ISRO Won’t Privatize, Seeks Private Support for 1,000 Satellites The Avenue Mail",
+   "image": "",
+   "date": "2026-12-31T15:12:42+00:00",
+   "source": "ISRO news"
+  },
+  {
    "title": "ISRO plans 14 launches in 2027 as space sector expands - tele.net",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHloWjI1RmY2Z195NVlQOEg3bk9ZRHJlVmMyUVlXMk13bk50WXpWckZMaWdQNldlVG1USWgyN09XSm5KdGw1WmJaa3M0cG9VZ0o5Rks3ZGZ6aFhIOUQ0MGdvNHlKSENLdWVEV2MzdGk5VlVRT1J6eU83eTJnQmIwc3BkX0w0ZU9vZ2JJTGxkQkhLc1VzcnV5OUZCdlpCZw?oc=5",
    "summary": "ISRO plans 14 launches in 2027 as space sector expands tele.net",
@@ -235,27 +251,11 @@
    "source": "ISRO news"
   },
   {
-   "title": "Our capacity limited, private entities needed in space sector to meet growing demands: ISRO chief - ET Telecom",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOd3dwX1pJMDNhVkp0R2lXa25mYkZ5T2tSblBEbTktSDZlN25aSWw5TFVyak1iems0SDdLcnpzZlVpWlg4NFlzdjZpTUxIZlBLQ1lLMU0yanFIUTNaTUNWTzB0ZTRDaWt3clZCY0dkSmM0WDlhOHNkRnN0N2FNV05PRExDQ1kwTkcxdEdJN2RSX2paSVdRclNxNkRldmNXWU5PX04tcF9IZFlHMmRxWTNLUnRTTUpUZnpEMGN5WUJWZ3VOeS1YRThkc0Z0UlIwbHZmdmQ2V3JBaE05WGc3R3hGRk90SVB0UkV1YU9YdUwyOXlETTZ1US1EWXF30gH6AUFVX3lxTE53d3BfWkkwM2FWSnRHaVdrbmZiRnlPa1JuUERtOS1INmU3blpJbDlMVXJqTWJ6azRIN0tyenNmVWlaWDg0WXN2NmlNTEhmUEtDWUsxTTJqcUhRM1pNQ1ZPMHRlNENpa3dyVkJjR2RKYzRYOWE4c2RGc3Q3YU1XTk9ETENDWTBORzF0R0k3ZFJfalpJV1FyU3E2RGV2Y1dZTk9fTi1wX0hkWUcyZHFZM0tSdFNNSlRmekQwY3lZQlZndU55LVhFOGRzRnRSUjBsdmZ2ZDZXckFoTTlYZzdHeEZGT3RJUHRSRXVhT1h1TDI5eURNNnVRLURZcXc?oc=5",
-   "summary": "Our capacity limited, private entities needed in space sector to meet growing demands: ISRO chief ET Telecom",
+   "title": "What ISRO's Next Chairman Must Fix Before Aiming For The Moon - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE5XdmJRX25mRUpLMEVnTTNwNXNxSC0zcEJoZ2QzYllxUVFKaHNicTZvRVg0WTBQb0g2QzdEdWMwTmZ0YW5aUTBjRWV3VHQycUdNakRXWTFqTGVGV2VoUndmZkFfTGI2RjZjaVpmRzBvRFlIdHFwSDdFcGhwdGVFaDFNNnR1QVJXNTJNTEVCbl9rUk9tMlJ6eGM3WdIBqwFBVV95cUxNeTFIVS1zcUZqYkJtX1AybEF2b013SmxPZlZKdkdST3lzMjJvbUtRSmQ1VDExLVQxWHpHVDlud255ZEd5RVFUNWFNaUJTcjdKUmZ0cjFDWEJqcDMyc0wybFFSV21qUmNVWWlma0lXZ21xLUM2bTBrVW1CaVZHZHdZc2o3ZkVqN1JlN2NtWmt1NFF5S0pmMFJaQVlQenN3VFRKdkxVWVZZMmdJZFk?oc=5",
+   "summary": "What ISRO's Next Chairman Must Fix Before Aiming For The Moon Swarajya",
    "image": "",
-   "date": "2026-12-31T08:09:40+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "Shashi Tharoor questions Isro over staff exits, fewer launches in 2026 - India Today",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDlHal9DenNWQUltTUhzTW1rTzNjVzI4NGE4Rm5CTXc3enV1dGMtNXZaaVYzZGgyQ1IwQTV0N19KY1phNC10ak44WjlSdlpsM3F5enVwSEwwNVg1bmJxOUtGS3VYeElDTEdVX2l4aVYyOXRtRklMdXBIYVdzT0dnWlFzSV9xcGRtMF9CaExFZGtmZTZKWk9UZkhqbi1qMU5XSkdoRnJNT2JxUGt4NldrZzVFSdIBuAFBVV95cUxQQ1JoRWhJUDZZSkRQemtiZXlQWTBiTC1XYUhpM00zQUkxVVVuaDdHal9pTTV6TDNjeG5vdllvcnhvbDdZRFZZNnRTc20xQ080MFZ5X2t4TFVPdWRDbG5LN2otMjVoT05sT0FHWEE2VzM3VDdaX2xIZ0lBaWJwMHVNYTVEVDJTX2RZVDhaSmZpOWhMaVFJYk5kUHdGMExfMlpaUEdwWXl5dTlRSmptWmpxY3ZzdlJyM2FQ?oc=5",
-   "summary": "Shashi Tharoor questions Isro over staff exits, fewer launches in 2026 India Today",
-   "image": "",
-   "date": "2026-12-31T06:51:06+00:00",
-   "source": "ISRO news"
-  },
-  {
-   "title": "ISRO chief admits private entities needed in space sector to meet growing demands - The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0VHbUNwQTdRZE1Iek9OaS1KTDZuX08tdlhQNGN0UHI0UldCd0ItZ2oxWVJpSWlaN2VZR29ibGJEWWJIU1ktQ3J6TFFnVjRxT0JZSWxSdVhZYU5ON2syOHdWMGVSQ3AwQkpmVGctNWdRQ0QzNGtaaE1ERll3SWp0M1A1NU5tejl2QV9nM29EZEVHYXNpbk53MUNuWndUZkRiVWN2MFY5VWhFLWFqYmM2b0dFcHNtZ0U2QUloWDZTRdIBwwFBVV95cUxPeEt3Q3kyclZqeFVpVGNLTnd1cmc1YVd3VlpYdlFSekVuTWpLLXI3Vy1pdkMxYTBpMlBZZkRYenJOX2RqY3ZHNUw1c053X1kxUGY2a3l0cjU3VGtlbDlnTmY5bUtmM1lwdlZtanNTRFh1a0ZkcGZPRF9jb1I1ZnhYTXpJZTdyS1JzN2lwUnF2NlNzaVl2WVA3NDRwWHU2UFRqQXhNcUVscDhXYzQzOFFsREh2ZHR0cjRqbzU5YXdlbzBvWms?oc=5",
-   "summary": "ISRO chief admits private entities needed in space sector to meet growing demands The Tribune",
-   "image": "",
-   "date": "2026-12-31T08:10:13+00:00",
+   "date": "2026-12-28T04:08:19+00:00",
    "source": "ISRO news"
   },
   {
@@ -321,14 +321,6 @@
    "image": "https://th-i.thgim.com/public/incoming/5ao3ln/article71841233.ece/alternates/LANDSCAPE_1200/IMG_Gaganyaan_crew_modul_4_1_QIB357GC.jpg",
    "date": "2026-12-21T13:26:58+00:00",
    "source": "The Hindu (Science)"
-  },
-  {
-   "title": "‘Tech leaders’ 2027 priority: Funding AI with measurable returns and controls’",
-   "link": "https://www.thehindu.com/business/Industry/tech-leaders-2027-priority-funding-ai-with-measurable-returns-and-controls/article71848622.ece",
-   "summary": "Enterprises will benefit from space services such as Earth observation intelligence, space-based communication and last-mile connectivity, integrated to suit the unique needs of each industry.",
-   "image": "https://th-i.thgim.com/public/business/fdjl9g/article71848683.ece/alternates/LANDSCAPE_1200/Sandhya%20Arun.jpg",
-   "date": "2026-12-23T13:56:01+00:00",
-   "source": "The Hindu (Industry)"
   },
   {
    "title": "Italian startup Space Industries maps growth plans for new factory",
